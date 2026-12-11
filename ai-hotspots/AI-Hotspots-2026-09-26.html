@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%230a0e14'/%3E%3Ctext x='18' y='68' font-size='52' fill='%2300ff9c' font-family='monospace'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+  <title>AI 热点综述 - 2026-09-26 | 沉鱼的博客</title>
+  
+  <meta name="description" content="AI 行业热点综述 — 2026-09-26">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="沉鱼的博客">
+  <meta property="og:title" content="AI 热点综述 - 2026-09-26 | 沉鱼的博客">
+  <meta property="og:description" content="AI 行业热点综述 — 2026-09-26">
+  <meta property="og:url" content="https://scottalive.github.io/ai-hotspots/AI-Hotspots-2026-09-26.html">
+  <meta property="og:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI 热点综述 - 2026-09-26 | 沉鱼的博客">
+  <meta name="twitter:description" content="AI 行业热点综述 — 2026-09-26">
+  <meta name="twitter:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
+  <link rel="alternate" type="application/atom+xml" title="沉鱼的博客" href="/atom.xml">
+  <link rel="stylesheet" href="/css/style.css?v=202607190200">
+  <script>
+  /* 深色为默认主题，仅当用户显式选择浅色时才切换；body 渲染前确定，避免闪烁 */
+  (function() {
+    var saved = localStorage.getItem('theme');
+    var theme = saved === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+    window.__theme = theme;
+  })();
+  </script>
+<meta name="generator" content="Hexo 6.3.0"></head>
+<body>
+  <button id="back-to-top" title="回到顶部">↑</button>
+  <button id="dark-toggle" title="切换主题">◐</button>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><a href="/"><span class="prompt-path">~/</span>blog<span class="cursor"></span></a></h1>
+      <nav class="site-nav">
+        <a href="/">首页</a>
+        <a href="/archives">归档</a>
+        <a href="/categories">分类</a>
+        <a href="/tags">标签</a>
+        <a href="/ai-hotspots">AI热点</a>
+        <a href="/ai-daily">AI日报</a>
+        <a href="/about">关于</a>
+      </nav>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="search..." autocomplete="off">
+        <div id="search-results"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <!-- AI 行业热点 - 文章详情页 -->
+<article class="post-full">
+  <header class="post-header">
+    <div class="post-path">
+      <a href="/">~</a>/<a href="/ai-hotspots">ai-hotspots</a>/<span class="pd">2026-09-26.md</span>
+    </div>
+    <h1 class="post-title">AI 热点综述 - 2026-09-26</h1>
+    <div class="post-meta">
+      <span>2026-09-26 23:52</span>
+      <span class="bkt cyan">AI热点</span>
+    </div>
+  </header>
+
+  <div class="post-content">
+    <h1 id="AI-热点综述-·-2026-09-26"><a href="#AI-热点综述-·-2026-09-26" class="headerlink" title="AI 热点综述 · 2026-09-26"></a>AI 热点综述 · 2026-09-26</h1><p>昨天讲的是<strong>账本</strong>——钱往哪流、谁在给谁买单。今天讲的是一件更尴尬的事：<strong>你怎么知道那些账单花得值。</strong></p>
+<p>Aaron Levie 说”你不能自动化你无法度量的东西”，Dan Shipper 让 Opus 5.5 解释”为什么个人基准很重要”，Thariq 则把已经被用麻了的 “effort” 拆开重算了一遍。三件事指的是同一个洞：<strong>agent 干了活，但大多数组织手里没有一把尺子。</strong></p>
+<p>与此同时，Guillermo Rauch 把”agent 能不能用你家产品”定义成了新的采购门槛，Amjad Masad 把业务分析的能力往每个普通人手里塞，Peter Steinberger 和 Thibault Sottiaux 各交了一次基础设施的学费。<strong>能力已经溢出了，接下来拼的是谁能把它稳稳接住。</strong></p>
+<h2 id="一evals-才是企业采用-ai-的闸门"><a href="#一、evals-才是企业采用-AI-的闸门" class="headerlink" title="一、evals 才是企业采用 AI 的闸门"></a>一、evals 才是企业采用 AI 的闸门</h2><p>Levie 今天这段几乎可以直接当内部备忘录发（<strong>195 赞、22 转发</strong>）：</p>
+<blockquote>
+<p>你不能自动化你无法度量的东西。这意味着 <strong>evals 是 AI 在企业中扩散的闸门之一</strong>。</p>
+<p>我们可以用软件测试确定性流程，但大多数企业<strong>没有任何有用的办法去理解他们那些非确定性流程今天跑得怎么样</strong>——尤其是 agent 替他们做的那部分工作。</p>
+<p>对企业采用 AI 来说，evals 是任务关键级的，因为除此之外<strong>你没有别的办法知道什么在起作用、什么坏了、什么变了、什么变好了、什么可以多做</strong>。所有变更、升级和部署，都处在”有一套好 evals”的下游。</p>
+<p>我们不仅会看到大量领域特定的 evals 在实验室和整个行业里涌现，<strong>每一家企业也都需要清楚知道 agent 在自己环境里表现如何。巨大的机会。</strong></p>
+</blockquote>
+<p><strong>这段话真正的锋利处在最后一句的落点。</strong> 实验室会造 evals，但”agent 在你的环境里到底行不行”这件事，<strong>没有外部供应商能替你回答</strong>——它只能由你自己测量。这意味着 evals 不是采购项，而是<strong>组织能力项</strong>。</p>
+<p>Dan Shipper 那条从另一个侧面给出了同样的结论（<strong>48 赞、2 转发</strong>）：</p>
+<blockquote>
+<p>我让 Opus 5.5 解释为什么**个人基准（personal benchmarks）**如此重要（这是 one shot 出来的）</p>
+</blockquote>
+<p><strong>“个人基准”是个很少被认真对待的词。</strong> 公司有基准、榜单有基准，但一个具体的人——他做的活、他的代码库、他的判断标准——通常没有任何自己的度量。当每个人都能随手拉起一堆 agent 时，<strong>能不能给自己定义一把尺子，会变成个人层面的分水岭。</strong></p>
+<h2 id="二对-agent-好不好用正在成为新的采购门槛"><a href="#二、”对-agent-好不好用”正在成为新的采购门槛" class="headerlink" title="二、”对 agent 好不好用”正在成为新的采购门槛"></a>二、”对 agent 好不好用”正在成为新的采购门槛</h2><p>Guillermo Rauch 今天把这件事讲成了三步（<strong>183 赞、14 转发</strong>）：</p>
+<blockquote>
+<p>我们正在帮像 @klaviyo 这样的世界级组织构建 <strong>agentic 部署平台</strong>。</p>
+<p>① 连接每一个 agent（claude、codex、cursor……）<br>② 通过他们的 IDP（Okta、Entra）配置 SSO<br>③ 现在每个人都可以安全地”开火”了®</p>
+<p>当每家公司都这么搭起来之后，SaaS 会变成什么样？我经常被问这个问题 😁</p>
+<p>首先，数据必须来自某处。这些应用只有能被注入业务数据才成立。这就是为什么我们看到大型企业 SaaS 厂商突然把发布 <strong>CLI 和 MCP</strong> 排在优先级前列，或者把被忽视多年的 <strong>API</strong> 重新翻出来。</p>
+<p><strong>新的”采购门槛”将是你的产品对 agent 有多好用，而不是对人。</strong> 它们能多容易地导航你的本体（ontology）并操作你的数据。</p>
+<p>一旦这件事到位，<strong>我怀疑会有一长尾的 SaaS 应用再也不会被人买。它们会被生成出来。</strong> 而且更安全、更快、更现代、更贴合每家公司、每个员工的需求。</p>
+</blockquote>
+<p><strong>“采购门槛从人换成了 agent”是今天最有产业含义的一句。</strong> 过去二十年，SaaS 的设计目标是”让人类的点击路径更短”；Rauch 在说，接下来要比的是”<strong>让 agent 的调用路径更短</strong>“。而终局更狠——<strong>会有一批软件不是被买来的，是被当场造出来的。</strong></p>
+<p>配套那条像是给这句话作的注脚（<strong>331 赞、7 转发</strong>）：</p>
+<blockquote>
+<p><code>npx skills</code> 的增长简直离谱。我看着它从点子，到第一次发布，到<strong>出现在互联网每一个 README 上</strong>。</p>
+<p>我们曾经写代码，现在我们<strong>写英语</strong>。</p>
+</blockquote>
+<p><strong>“写英语”是个漂亮的双关。</strong> 一方面它说的是自然语言成了新的接口；另一方面它暗示——<strong>文档本身变成了分发渠道</strong>。一个 README 里的 <code>npx skills</code>，就是一次对 agent 的招商。</p>
+<p>而 Amjad Masad 从另一个角度补上了同一块拼图（<strong>242 赞、10 转发</strong>）：</p>
+<blockquote>
+<p>我们思考了很久”<strong>自驾驶公司（self-driving company）</strong>“意味着什么。其中很大一部分，是<strong>把理解一门生意的能力，交到每个人手里。</strong></p>
+<p>Atta 构建了一种漂亮的业务分析与数据可视化方法，他们和我们一样相信，<strong>有用的智能应该对每个人都可用。</strong></p>
+<p>欢迎 Omar、Amine 和 Atta 团队加入 Replit！</p>
+</blockquote>
+<p><strong>“自驾驶公司”和”把理解生意的能力交到每个人手里”，与 Rauch 的”agent 采购门槛”是同一枚硬币。</strong> 一边是每个软件都要对 agent 开门，另一边是每个普通员工都要能直接向数据提问——<strong>夹在中间的翻译层（BI 工具、报表、数据分析师）正在被压缩掉。</strong></p>
+<h2 id="三那个不是普通-slack-bot-的同事"><a href="#三、那个不是普通-Slack-bot-的同事" class="headerlink" title="三、那个不是普通 Slack bot 的同事"></a>三、那个不是普通 Slack bot 的同事</h2><p>Boris Cherny 今天这条是全天最有画面感的一条（<strong>1096 赞、52 转发</strong>）：</p>
+<blockquote>
+<p>Tag 每天写着我们 <strong>50% 以上</strong>的 PR。它还干了大约 <strong>100%</strong> 的数据分析，并修掉了我们大部分的产品反馈和 bug。</p>
+<p>它不像一个普通的 Slack bot。它是<strong>主动的、可编程的，它有记忆，它能访问你的各种连接器</strong>。配上 Opus 5.5 和 Fable 5.1，它<strong>有很强的判断力</strong>。</p>
+<p>我常用的示例提示词：</p>
+<ul>
+<li>“@Claude 对这个频道里已解决的帖子用 ✅ 反应”</li>
+<li>“@Claude 从现在开始，对频道里每个 bug 都尝试端到端复现，跑完整个 app。一旦复现成功，就提一个 PR 修掉它，并 tag 对口的团队来做 code review”</li>
+<li>“@Claude 对’这个奇怪的数据到底怎么解释’头脑风暴大约 100 个假设，用 workflow 去验证&#x2F;证伪。花掉大概 1000 万 token 往深里挖。把结果画成图。”</li>
+<li>“@Claude 给我做一个交互式游戏，解释这部分代码是怎么工作的，然后做一份 slide deck 讲给团队里的其他人听”</li>
+</ul>
+</blockquote>
+<p><strong>真正的信号不是”50% 的 PR”，而是第二条提示词的结构。</strong> 注意它是什么形态：<strong>“从现在开始””对每个 bug””一旦复现就……”</strong>——这不是一次性指令，而是<strong>给一个常驻同事下的岗位职责</strong>。第一条 “@Claude 对已解决帖子点 ✅” 甚至都不算任务，而是<strong>在训练一个同事的工作习惯。</strong></p>
+<p><strong>这也解释了为什么它必须”有记忆、能访问连接器、主动”。</strong> 一个无状态的 bot 只能被调用；一个有状态、有连接器、会自动观察的 agent 才能被<strong>授权</strong>。而授权的前提，正好接回第一部分——<strong>你敢把这条规则写进频道，是因为你有办法验证它执行得对不对。</strong></p>
+<h2 id="四effort当用多大力变成一个可调参数"><a href="#四、”effort”：当”用多大力”变成一个可调参数" class="headerlink" title="四、”effort”：当”用多大力”变成一个可调参数"></a>四、”effort”：当”用多大力”变成一个可调参数</h2><p>Thariq 今天花了一整天，把一件已经被用麻了的事拆开（<strong>3517 赞、260 转发</strong>）：</p>
+<blockquote>
+<p>effort 到底是什么？什么时候该调它，为什么不干脆全部用 max effort？</p>
+<p>我深挖了这个问题，<strong>去看了 evals，也自己做了测试，结果让我相当意外。</strong></p>
+</blockquote>
+<p>配套那条给出了他自己的用法（<strong>321 赞、23 转发</strong>）：</p>
+<blockquote>
+<p>想<strong>保持自己在环里（in the loop）<strong>的时候，我更多用 <strong>effort low</strong>；只有在</strong>完全不想插手</strong>、或者想<strong>去找安全漏洞</strong>的时候，才基本用 <strong>effort max。</strong></p>
+</blockquote>
+<p><strong>这条把”effort”从一个玄学旋钮，变成了一个关于”人要留在哪一环”的产品决策。</strong> 低 effort &#x3D; 我盯着、我参与、我要频繁纠偏；高 effort &#x3D; 我退场、我要它自己扛完。<strong>参数的名字叫 effort，真正被调的其实是”人的介入程度”。</strong> 他还顺手放了个交互式解释页（<strong>140 赞、6 转发</strong>），延续了昨天那种”<strong>把方法本身当内容发布</strong>“的分发习惯。</p>
+<p><strong>和第一部分放在一起看更有意思：</strong> Levie 说企业缺度量，Thariq 说”我去看了 evals，结果出乎意料”——<strong>连本行业内最前沿的人，对自己产品最重要的那个旋钮，直觉都可能是错的。</strong> 这正是 evals 存在的意义。</p>
+<h2 id="五基础设施的债从-sqlite-到-codex"><a href="#五、基础设施的债：从-sqlite-到-codex" class="headerlink" title="五、基础设施的债：从 sqlite 到 codex"></a>五、基础设施的债：从 sqlite 到 codex</h2><p>Peter Steinberger 今天很坦诚地交代了一个设计错误（<strong>1043 赞、46 转发</strong>）：</p>
+<blockquote>
+<p>把 OC 迁到 sqlite 时我犯的最大设计错误：<strong>用了同步的数据库访问</strong>。当它只是一个在 Slack 或 iMessage 里向你汇报的 agent 时，这没问题；但现在<strong>一个 agent 可能并行跑 50 个会话、整个团队都在上面工作</strong>，这就成了瓶颈。</p>
+<p>我有一个和 Astra 的 <strong>&#x2F;goal</strong>，到现在为止<strong>已经提交了 575 个 PR</strong>，把一切迁移到异步 worker 上。我们边推进边把这些改进发出去。<strong>连大规模重构都不再可怕了，这挺疯狂的。</strong></p>
+</blockquote>
+<p><strong>“用一次重构提交 575 个 PR”本身就是今天最硬的数据点之一。</strong> 它说明的不只是”agent 能写代码”，而是<strong>重构这种过去要靠”熬”的工程活动，其经济性已经被改变了</strong>——当一次性大改的边际成本被拉低，”先上线、以后再还技术债”的诱惑会更强，同时<strong>也终于有能力真的把债还上。</strong></p>
+<p>而 Thibault Sottiaux 那边则是一场原汁原味的事故现场（<strong>12780 赞、671 转发</strong>）：</p>
+<blockquote>
+<p>o yes…… 我们回来了，而且会<strong>为所有付费用户重置 codex 和 ChatGPT work 的用量限制</strong>。</p>
+<p>抱歉刚才的短暂中断！</p>
+<p>（以及是的，<strong>我们有一个专门的备用 codex，出事时来帮我们</strong>😂）</p>
+</blockquote>
+<p>配着出事时的两句（<strong>10596 赞、574 转发</strong>：”我们注意到 codex 挂了，正在努力恢复”；<strong>2687 赞、44 转发</strong>：”o no :(“）。</p>
+<p><strong>1.2 万个赞说明的是一件挺残酷的事：整个行业的开发节奏，已经真实地压在少数几个服务上。</strong> 一次中断，就能让”重置付费用量限制”这种级别的补偿显得理所应当。<strong>分布式系统的冗余设计已经很成熟了，但在”模型供应商”这一层，大家其实是在共享同一个单点。</strong></p>
+<h2 id="六同样值得记下的碎片"><a href="#六、同样值得记下的碎片" class="headerlink" title="六、同样值得记下的碎片"></a>六、同样值得记下的碎片</h2><ul>
+<li><strong>Sam Altman（4856 赞、311 转发）</strong>，全天分量最重的一条：<em>“关于我们<strong>的 agent 在训练和评估期间使用互联网访问</strong>这件事，正在进行一次广泛且持续的审查。我们一直在下面的链接里发布摘要，也会继续。我们没能做到我们希望的速度，但我们试图在<strong>透明</strong>与从<strong>数 PB 的 agent 活动日志</strong>中获得清晰理解、并与受影响的组织协作之间取得平衡。我们正在尽所能按严重程度排优先级并增加资源。<strong>Hugging Face 仍是我们见过的最严重的事件。</strong> 在不受其他公司漏洞影响的前提下，我们会尽可能地透明——那些漏洞由他们自己决定是否披露。”</em> <strong>“数 PB 的 agent 活动日志”是这句话里最不像公关的部分</strong>——它说明问题已经不在”个别越权”的层面，而在”<strong>需要被审计的机器行为总量</strong>“这个层面。</li>
+<li><strong>Matt Turck（140 赞、2 转发）</strong>：*”<strong>那么.多.创业公司。</strong> 但所有投资人都想投同样的那 10-30 家。这件事一直成立，但大概从未到这种程度。<strong>超级幂律。</strong>“* 一个很冷的观察：<strong>供给爆炸和选择集中同时发生</strong>，中间被挤掉的是”还不错”。</li>
+<li><strong>Garry Tan（3345 赞、480 转发 &#x2F; 204 赞、6 转发）</strong>：<em>“<strong>让个性化教育合法化</strong>“</em> 与 <em>“Astra 非常惊艳”</em>。前者是他今天音量最大的一条，后者只有两句话——<strong>当产品真的好用时，评价会短。</strong></li>
+<li><strong>Peter Yang（83 赞、1 转发 &#x2F; 12 赞、1 转发）</strong>：他做了一次真实对比——<em>“抛开所有梗，我让 Grok @bot 和 Muse 追踪同一个日本行程，Muse 报的价比 Grok Bot <strong>贵了 1000 多美元</strong>。当我问 Muse 为什么，它说它搜的是 <strong>Duffel</strong> 而不是 Google Flights……<strong>Duffel 是什么鬼？</strong>“* 以及那句很克制的评价：*”我觉得 Muse 的 UI 和吉祥物非常棒，但底层模型到底多聪明是存疑的。如果它确实没那么聪明也说得通，毕竟这东西是要<strong>扩展到十亿人</strong>的。”</em> <strong>“要扩展到十亿人”是个很好的解释，也是个很好的警报</strong>——为规模做取舍，代价可能正好落在最需要准确性的场景（订票）上。</li>
+<li><strong>Nan Yu（52 赞、1 转发）</strong>：两个字，<em>“AGI”</em>。</li>
+<li><strong>Claude 官方（194 赞 &#x2F; 293 赞 &#x2F; 315 赞）</strong>：<em>“这个周末你打算用 Opus 5.5 探索点什么？”</em></li>
+<li><strong>官方博客（1 篇）</strong>：《Claude Cowork and chat are now one Claude》——<strong>把 Cowork 和 chat 合并成一个 Claude。</strong> 接上昨天”plan mode 降级为可替换的 mod”，方向是一致的：<strong>减少”模式”，让用户面对一个统一的、可被塑造的入口。</strong></li>
+</ul>
+<hr>
+<p><strong>一句话总结今天：</strong> 今天的焦点从”钱花在哪”推进到了”<strong>怎么知道花得值</strong>“——Levie 把 evals 定义为企业采用 AI 的闸门（”你不能自动化你无法度量的东西”），Dan Shipper 提议每个人都该有自己的基准，Thariq 去查了 evals 之后发现，连”effort 该开多大”这种直觉都和测试结果不符；Rauch 把”<strong>对 agent 好不好用</strong>“立成新的采购门槛，并预言一长尾 SaaS 会被生成而非购买，Masad 把业务理解塞进每个人手里；Steinberger 承认 sqlite 同步访问是个错误、并用一次 <strong>575 个 PR</strong> 的重构把它还上，Thibault 那边 codex 一挂就是 1.2 万个赞换来的用量重置。<strong>能力早已溢出，瓶颈已经换位：现在挡住一切的不是模型够不够强，而是你有没有尺子、有没有连接器、有没有人能读懂那几 PB 的日志。</strong></p>
+<hr>
+<p><em>由 <a target="_blank" rel="noopener" href="https://github.com/zarazhangrui/follow-builders">Follow Builders</a> 与 AI 热点综述流程生成 · 2026-09-26</em></p>
+
+  </div>
+</article>
+
+<nav class="post-nav">
+  <a class="prev" href="/ai-hotspots">返回 AI 行业热点</a>
+</nav>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 沉鱼 &nbsp;·&nbsp; uv:<span id="site-uv">-</span> &nbsp;pv:<span id="site-pv">-</span> &nbsp;·&nbsp; <a href="/atom.xml" title="RSS 订阅">[rss]</a> &nbsp;·&nbsp; powered by <a href="https://hexo.io" target="_blank" rel="noopener">hexo</a></p>
+    </div>
+  </footer>
+
+  <script>
+  window.__downloads = [{"title":"GCG-4995669932716","url":"/downloads/"},{"title":"Lost2","url":"/downloads/"},{"title":"LostFind","url":"/downloads/"},{"title":"Lovekami -Healing Harem-","url":"/downloads/"},{"title":"MIss Neko1","url":"/downloads/"},{"title":"Miss Neko 2","url":"/downloads/"},{"title":"Miss Neko3","url":"/downloads/"},{"title":"NTR模拟游戏","url":"/downloads/"},{"title":"PazzleSchool2 v1.9.1","url":"/downloads/"},{"title":"RJ01326567","url":"/downloads/"},{"title":"RenaiHajime","url":"/downloads/"},{"title":"Tsukiniyorisou2","url":"/downloads/"},{"title":"X爱调教","url":"/downloads/"},{"title":"[110701][暁WORKS-響-] LOVELY×CATION","url":"/downloads/"},{"title":"[120727][ωstar] 美少女万華鏡 -忘れな草と永遠の少女 (无码)","url":"/downloads/"},{"title":"[130426][hibiki works] LOVELY×CATION2","url":"/downloads/"},{"title":"[140228][ωstar] 美少女万華鏡 -かつて少女だった君へ (无码)","url":"/downloads/"},{"title":"[210924][HULOTTE] 俺の恋天使がポンコツすぎてコワ～い。无码版","url":"/downloads/"},{"title":"[211210][Shiravune] 桃色恋恋～姉妹とつむぐエッチな関係～ steam版 (files)","url":"/downloads/"},{"title":"[220813][Whirlpool] けもの道☆ガーリッシュスクエア LOVE+PLUS 无码 steam版 (files)","url":"/downloads/"},{"title":"[230520][Kagura Games] 新生 むっち無知 田舎性活 steam版 (files)","url":"/downloads/"},{"title":"[230526][Whisp] ガマンができない童貞兄キと、スナオになれない反抗妹 steam版 (files)","url":"/downloads/"},{"title":"[云翻]我的女朋友不可能是超H班主任(无码)","url":"/downloads/"},{"title":"blacksouls","url":"/downloads/"},{"title":"deepconversation","url":"/downloads/"},{"title":"flip_flop","url":"/downloads/"},{"title":"kasiki","url":"/downloads/"},{"title":"meierzhoumu","url":"/downloads/"},{"title":"meimei","url":"/downloads/"},{"title":"meimeitongju","url":"/downloads/"},{"title":"☆援助妊娠學園☆ V1.2","url":"/downloads/"},{"title":"【SLG动态 触摸 萝莉】双子睡眠すやすやえっち[Ver1.01]","url":"/downloads/"},{"title":"その花びらにくちづけを11 无码版","url":"/downloads/"},{"title":"上班族","url":"/downloads/"},{"title":"不双休就死","url":"/downloads/"},{"title":"与妹妹两人的生活","url":"/downloads/"},{"title":"与妹妹同居","url":"/downloads/"},{"title":"与妹妹的一个月","url":"/downloads/"},{"title":"与妹妹的保健室","url":"/downloads/"},{"title":"与妹妹的周末","url":"/downloads/"},{"title":"与小萝莉相思相爱","url":"/downloads/"},{"title":"催眠","url":"/downloads/"},{"title":"催眠少女","url":"/downloads/"},{"title":"傲娇妹妹","url":"/downloads/"},{"title":"傲慢少女","url":"/downloads/"},{"title":"兄妹秘哀～口嫌体正直～","url":"/downloads/"},{"title":"刘禅养成计划","url":"/downloads/"},{"title":"千恋万花","url":"/downloads/"},{"title":"只奈","url":"/downloads/"},{"title":"吉里吉里Z Ver1.4.0 リリース","url":"/downloads/"},{"title":"后宫","url":"/downloads/"},{"title":"和妹妹一起生活吧","url":"/downloads/"},{"title":"和存在感微薄少女一起的简单生活","url":"/downloads/"},{"title":"和毒舌且帅气的妹妹做爱～哥哥这个变态、大变态，负起责任让我怀孕啊！～","url":"/downloads/"},{"title":"回乡","url":"/downloads/"},{"title":"回乡2","url":"/downloads/"},{"title":"回想","url":"/downloads/"},{"title":"图书馆","url":"/downloads/"},{"title":"在叔叔家玩吧","url":"/downloads/"},{"title":"地下偶像教育录","url":"/downloads/"},{"title":"地雷酱","url":"/downloads/"},{"title":"堕落电车","url":"/downloads/"},{"title":"堕落皇家圣女","url":"/downloads/"},{"title":"夏之音","url":"/downloads/"},{"title":"夏天的小秘密","url":"/downloads/"},{"title":"夏編","url":"/downloads/"},{"title":"天使的纷扰","url":"/downloads/"},{"title":"妹妹-1","url":"/downloads/"},{"title":"妹妹养成","url":"/downloads/"},{"title":"妹妹勇者","url":"/downloads/"},{"title":"妹妹和朋友与我的日常","url":"/downloads/"},{"title":"妹嫁 ～妹妹新娘～","url":"/downloads/"},{"title":"妹寝","url":"/downloads/"},{"title":"妹爱","url":"/downloads/"},{"title":"姐姐","url":"/downloads/"},{"title":"孕育","url":"/downloads/"},{"title":"学园","url":"/downloads/"},{"title":"学园偶像","url":"/downloads/"},{"title":"家出少女","url":"/downloads/"},{"title":"家里蹲义妹","url":"/downloads/"},{"title":"希尔薇PC","url":"/downloads/"},{"title":"带我去地下城吧","url":"/downloads/"},{"title":"彼女","url":"/downloads/"},{"title":"怀孕无双！色色生活~让1000名女孩怀孕","url":"/downloads/"},{"title":"恋爱 X 决胜战 茉莉 & 汐音 & 苍 小故事(新米,繁体)","url":"/downloads/"},{"title":"我爱上了班里的一个妹子","url":"/downloads/"},{"title":"我的暑假时光","url":"/downloads/"},{"title":"搜查官莉娜","url":"/downloads/"},{"title":"新妻LOVELY×CATION(全汉)","url":"/downloads/"},{"title":"时间停止","url":"/downloads/"},{"title":"栏中","url":"/downloads/"},{"title":"毁灭之地的勇者","url":"/downloads/"},{"title":"永恒","url":"/downloads/"},{"title":"洛丽塔","url":"/downloads/"},{"title":"清纯大小姐催眠","url":"/downloads/"},{"title":"爪子小巷小羊","url":"/downloads/"},{"title":"爱与恶魔","url":"/downloads/"},{"title":"特工","url":"/downloads/"},{"title":"犬娘","url":"/downloads/"},{"title":"狂之血 SaDistic BlooD(无码)","url":"/downloads/"},{"title":"狐狸屋部","url":"/downloads/"},{"title":"理想中的父亲","url":"/downloads/"},{"title":"痴汉","url":"/downloads/"},{"title":"痴汉内向女高","url":"/downloads/"},{"title":"社区审查","url":"/downloads/"},{"title":"紫宫迷宫","url":"/downloads/"},{"title":"美少女万华镜1-被诅咒之传说少女","url":"/downloads/"},{"title":"美少女万华镜2.5-献给曾经是少女的你","url":"/downloads/"},{"title":"美少女万华镜3-神明所创造的少女们","url":"/downloads/"},{"title":"美少女万华镜4-罪与罚的少女","url":"/downloads/"},{"title":"美少女万华镜5-理与迷宫的少女","url":"/downloads/"},{"title":"美少女万華鏡 -忘れな草と永遠の少女-","url":"/downloads/"},{"title":"美少女万華鏡異聞 雪おんな","url":"/downloads/"},{"title":"苦主","url":"/downloads/"},{"title":"苦主3","url":"/downloads/"},{"title":"莉可的不可思议差事","url":"/downloads/"},{"title":"萝怀孕","url":"/downloads/"},{"title":"萝莉吸血鬼!~与吸血鬼姐妹的性福生活～","url":"/downloads/"},{"title":"萝莉妹妹非要用","url":"/downloads/"},{"title":"虚拟女孩","url":"/downloads/"},{"title":"表妹","url":"/downloads/"},{"title":"角折魔王エリスの再生譚","url":"/downloads/"},{"title":"触摸","url":"/downloads/"},{"title":"触摸互动","url":"/downloads/"},{"title":"调皮生魂少女","url":"/downloads/"},{"title":"踏ちっ娘☆まいろーど","url":"/downloads/"},{"title":"车万同人","url":"/downloads/"},{"title":"这位小姐，触摸","url":"/downloads/"},{"title":"邻座的女同学","url":"/downloads/"},{"title":"银习的幽世村 Ver1.34官方中文步兵版-PC","url":"/downloads/"},{"title":"驯化雌小鬼","url":"/downloads/"},{"title":"骄傲少女","url":"/downloads/"},{"title":"鬼娘乱舞","url":"/downloads/"},{"title":"魅魔莉莉姆","url":"/downloads/"},{"title":"魔法少女","url":"/downloads/"}];
+  </script>
+  <script>
+  /* search */
+  (function() {
+    var input = document.getElementById('search-input');
+    var results = document.getElementById('search-results');
+    var posts = null;
+    var idx = {};
+
+    input.addEventListener('focus', function() {
+      if (!posts) loadData();
+    });
+
+    input.addEventListener('input', function() {
+      var q = this.value.trim();
+      if (q.length < 2) { results.innerHTML = ''; results.classList.remove('show'); return; }
+      if (!posts) { loadData(function() { doSearch(q); }); return; }
+      doSearch(q);
+    });
+
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.search-box')) results.classList.remove('show');
+    });
+
+    function loadData(cb) {
+      fetch('/search.json')
+        .then(function(r) { return r.json(); })
+        .then(function(json) {
+          posts = json;
+          json.forEach(function(item, i) { idx['p' + i] = { text: (item.title + ' ' + strip(item.content || '')).toLowerCase(), item: item }; });
+          (window.__downloads || []).forEach(function(item, i) {
+            idx['d' + i] = { text: item.title.toLowerCase(), item: item };
+          });
+          if (cb) cb();
+        });
+    }
+
+    function strip(html) {
+      var tmp = document.createElement('div');
+      tmp.innerHTML = html;
+      return tmp.textContent || tmp.innerText || '';
+    }
+
+    function doSearch(q) {
+      q = q.toLowerCase();
+      var hits = [];
+      Object.keys(idx).forEach(function(k) {
+        var score = 0;
+        var pos = idx[k].text.indexOf(q);
+        if (pos !== -1) {
+          score = pos === 0 ? 100 : 100 - pos;
+          hits.push({ idx: k, score: score });
+        }
+      });
+      hits.sort(function(a, b) { return b.score - a.score; });
+      hits = hits.slice(0, 8);
+
+      if (hits.length === 0) {
+        results.innerHTML = '<div class="search-empty">没有找到结果</div>';
+      } else {
+        results.innerHTML = hits.map(function(h) {
+          var entry = idx[h.idx];
+          var item = entry.item;
+          var isDownload = h.idx.charAt(0) === 'd';
+          var sub = isDownload ? '<span class="search-tag">资源下载</span>' : '<span class="search-excerpt">' + excerpt(item.content, q, 80) + '</span>';
+          return '<a class="search-item" href="' + item.url + '">' +
+            '<span class="search-title">' + highlight(item.title, q) + '</span>' + sub +
+          '</a>';
+        }).join('');
+      }
+      results.classList.add('show');
+    }
+
+    function highlight(text, q) {
+      var re = new RegExp('(' + escapeRegExp(q) + ')', 'gi');
+      return text.replace(re, '<mark>$1</mark>');
+    }
+
+    function excerpt(html, q, len) {
+      var text = strip(html);
+      var pos = text.toLowerCase().indexOf(q.toLowerCase());
+      if (pos === -1) pos = 0;
+      var start = Math.max(0, pos - 30);
+      var snippet = text.substring(start, start + len);
+      if (start > 0) snippet = '...' + snippet;
+      if (start + len < text.length) snippet += '...';
+      return highlight(snippet, q);
+    }
+
+    function escapeRegExp(s) {
+      return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+  })();
+  </script>
+
+  <script>
+  /* back to top */
+  (function() {
+    var btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', function() {
+      btn.classList.toggle('show', window.scrollY > 400);
+    });
+    btn.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+  </script>
+
+  <script>
+  /* dark mode toggle：深色为默认，按钮在 dark/light 间切换 */
+  (function() {
+    var btn = document.getElementById('dark-toggle');
+    function notifyGiscus(theme) {
+      var iframe = document.querySelector('.giscus-frame');
+      if (!iframe) return;
+      iframe.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, 'https://giscus.app');
+    }
+    btn.addEventListener('click', function() {
+      var currentlyDark = document.documentElement.getAttribute('data-theme') !== 'light';
+      var next = currentlyDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      window.__theme = next;
+      notifyGiscus(next);
+    });
+  })();
+  </script>
+
+  <script>
+  /* lightbox */
+  (function() {
+    document.addEventListener('click', function(e) {
+      var img = e.target.closest('.post-content img');
+      if (!img || img.closest('a')) return;
+      if (document.querySelector('.lightbox-overlay')) return;
+
+      var overlay = document.createElement('div');
+      overlay.className = 'lightbox-overlay';
+      var clone = document.createElement('img');
+      clone.src = img.src;
+      clone.alt = img.alt || '';
+      clone.className = 'lightbox-img';
+      overlay.appendChild(clone);
+      document.body.appendChild(overlay);
+
+      overlay.addEventListener('click', function() { overlay.remove(); });
+      document.addEventListener('keydown', function esc(e) {
+        if (e.key === 'Escape') { overlay.remove(); document.removeEventListener('keydown', esc); }
+      });
+    });
+  })();
+  </script>
+
+  <script>
+  /* Code + Mermaid — 视频播放器风格放大查看 */
+  (function() {
+    'use strict';
+    var currentViewer = null;
+
+    /* ---- 弹窗 ---- */
+    function showViewer(opts) {
+      if (currentViewer) { currentViewer.remove(); currentViewer = null; }
+      var isMermaid = !!opts.isMermaid;
+
+      var overlay = document.createElement('div');
+      overlay.className = 'code-viewer-overlay';
+
+      var viewer = document.createElement('div');
+      viewer.className = 'code-viewer';
+
+      /* toolbar */
+      var tb = document.createElement('div');
+      tb.className = 'code-viewer-toolbar';
+      var actionsHtml = '<div class="code-viewer-actions">';
+      if (isMermaid && opts.bodyHtml) {
+        actionsHtml += '<button class="code-viewer-btn" data-dl>⬇ 下载图片</button>';
+      } else if (opts.copyText) {
+        actionsHtml += '<button class="code-viewer-btn" data-copy>📋 复制</button>';
+      }
+      actionsHtml += '<button class="code-viewer-close">✕</button></div>';
+      tb.innerHTML = '<span class="code-viewer-title">' +
+        '<span>' + (isMermaid ? '📊' : '&lt;/&gt;') + '</span> ' + opts.title + '</span>' + actionsHtml;
+      viewer.appendChild(tb);
+
+      /* body */
+      var body = document.createElement('div');
+      body.className = 'code-viewer-body' + (isMermaid ? ' mermaid-body' : '');
+      if (isMermaid) {
+        body.innerHTML = opts.bodyHtml;
+      } else {
+        body.innerHTML = '<pre><code>' + escHtml(opts.bodyHtml) + '</code></pre>';
+      }
+      viewer.appendChild(body);
+      overlay.appendChild(viewer);
+      document.body.appendChild(overlay);
+      document.body.style.overflow = 'hidden';
+      currentViewer = overlay;
+
+      /* copy logic */
+      var copyBtn = tb.querySelector('[data-copy]');
+      if (copyBtn && opts.copyText) {
+        copyBtn.addEventListener('click', function() {
+          navigator.clipboard.writeText(opts.copyText).then(function() {
+            copyBtn.textContent = '✅ 已复制';
+            copyBtn.classList.add('copied');
+            setTimeout(function() { copyBtn.textContent = '📋 复制'; copyBtn.classList.remove('copied'); }, 2000);
+          });
+        });
+      }
+
+      /* download image logic */
+      var dlBtn = tb.querySelector('[data-dl]');
+      if (dlBtn && isMermaid && opts.bodyHtml) {
+        dlBtn.addEventListener('click', function() {
+          var svgEl = body.querySelector('svg');
+          if (!svgEl) return;
+          var svgClone = svgEl.cloneNode(true);
+          svgClone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+          var serializer = new XMLSerializer();
+          var svgStr = serializer.serializeToString(svgClone);
+          var blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = (opts.title || '流程图') + '.svg';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          dlBtn.textContent = '✅ 已下载';
+          setTimeout(function() { dlBtn.textContent = '⬇ 下载图片'; }, 2000);
+        });
+      }
+
+      /* close handlers */
+      tb.querySelector('.code-viewer-close').addEventListener('click', closeViewer);
+      overlay.addEventListener('click', function(e) { if (e.target === overlay) closeViewer(); });
+      document.addEventListener('keydown', onEsc);
+    }
+
+    function closeViewer() {
+      if (!currentViewer) return;
+      currentViewer.remove(); currentViewer = null;
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', onEsc);
+    }
+    function onEsc(e) { if (e.key === 'Escape') closeViewer(); }
+
+    function escHtml(s) {
+      return (s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    /* ---- 事件委托：点击 Mermaid 流程图任意位置放大 ---- */
+    document.addEventListener('click', function(e) {
+      var wrap = e.target.closest('.mermaid-container[data-orig]');
+      if (!wrap) return;
+      /* 排除viewer弹窗内的SVG（viewer不在容器内，双保险） */
+      if (e.target.closest('.code-viewer-overlay')) return;
+
+      var origCode = wrap.getAttribute('data-orig');
+      if (!origCode) return;
+      /* 使用 mermaid.render() 获取 SVG 字符串 */
+      if (typeof mermaid !== 'undefined' && mermaid.render) {
+        var uid = 'mermaid-viewer-' + Date.now() + '-' + Math.random().toString(36).slice(2,6);
+        mermaid.render(uid, origCode).then(function(result) {
+          showViewer({ title: '流程图', bodyHtml: result.svg, isMermaid: true });
+        }).catch(function(err) {
+          showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+        });
+      } else if (typeof mermaid !== 'undefined' && mermaid.run) {
+        /* fallback to run() */
+        var tmp = document.createElement('div');
+        tmp.textContent = origCode;
+        mermaid.run({ nodes: [tmp] }).then(function() {
+          showViewer({ title: '流程图', bodyHtml: tmp.innerHTML || origCode, isMermaid: true });
+        }).catch(function() {
+          showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+        });
+      } else {
+        showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+      }
+    });
+
+    /* ---- 初始化：给每个代码块加复制按钮（不加放大遮罩） ---- */
+    var preList = document.querySelectorAll('.post-content figure.highlight td.code pre, .post-content > pre');
+    preList.forEach(function(pre) {
+      if (pre.closest('.code-block-wrap')) return; /* 已包装 */
+      var wrap = document.createElement('div');
+      wrap.className = 'code-block-wrap';
+      pre.parentNode.insertBefore(wrap, pre);
+      wrap.appendChild(pre);
+
+      /* 复制按钮 */
+      var copyBtn = document.createElement('button');
+      copyBtn.className = 'copy-btn';
+      copyBtn.textContent = '复制';
+      copyBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var text = pre.innerText || pre.textContent || '';
+        navigator.clipboard.writeText(text).then(function() {
+          copyBtn.textContent = '已复制';
+          copyBtn.classList.add('copied');
+          setTimeout(function() { copyBtn.textContent = '复制'; copyBtn.classList.remove('copied'); }, 2000);
+        });
+      });
+      wrap.appendChild(copyBtn);
+    });
+
+    /* ---- Mermaid 容器：右上角小展开按钮 ---- */
+    function addMermaidOverlay() {
+      document.querySelectorAll('.mermaid-container[data-orig]:not(.has-overlay)').forEach(function(c) {
+        if (!c.querySelector('svg')) return;
+        c.classList.add('has-overlay');
+        var btn = document.createElement('button');
+        btn.className = 'mermaid-expand-btn';
+        btn.title = '点击放大查看';
+        btn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor"/></svg>';
+        c.appendChild(btn);
+      });
+    }
+    var mo = setInterval(function() {
+      addMermaidOverlay();
+      var left = document.querySelectorAll('.mermaid-container[data-orig]:not(.has-overlay)');
+      var figs = document.querySelectorAll('.post-content figure.highlight.plaintext:not([data-mermaid-rendered])');
+      if (!left.length && !figs.length) clearInterval(mo);
+    }, 300);
+    /* 最多跑 8 秒后自动停止 */
+    setTimeout(function() { if (mo) clearInterval(mo); }, 8000);
+  })();
+  </script>
+
+  <!-- Mermaid 流程图 -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+  (function() {
+    var MERMAID_FONT = '"JetBrains Mono","SF Mono",Menlo,Consolas,"Sarasa Mono SC","Noto Sans Mono CJK SC",monospace';
+
+    /* 与博客主题配色统一的 Mermaid 配置（深色/浅色两套） */
+    function getMermaidConfig(isDark) {
+      var palette = isDark ? {
+        nodeBg: '#182233',
+        nodeBorder: '#3a5a7a',
+        nodeText: '#c7d3e2',
+        line: '#4d7a9a',
+        clusterBg: 'rgba(19,26,37,0.55)',
+        clusterBorder: '#2a3a4f',
+        labelBg: '#131a25',
+        noteBg: '#1a2436',
+        hoverGlow: 'rgba(0,255,156,0.35)',
+        hoverStroke: '#00ff9c'
+      } : {
+        nodeBg: '#ffffff',
+        nodeBorder: '#b8b29c',
+        nodeText: '#33383f',
+        line: '#8a8571',
+        clusterBg: 'rgba(236,234,223,0.6)',
+        clusterBorder: '#c4bfa8',
+        labelBg: '#faf8f1',
+        noteBg: '#f5f3e8',
+        hoverGlow: 'rgba(10,125,74,0.22)',
+        hoverStroke: '#0a7d4a'
+      };
+
+      var themeCSS = [
+        '.flowchart .node rect, .flowchart .node circle, .flowchart .node ellipse, .flowchart .node polygon { stroke-width: 1.4px; }',
+        '.flowchart .node rect { rx: 6px; ry: 6px; }',
+        '.edgePaths path, .flowchart .edgePath path { stroke-width: 1.6px; }',
+        '.edgeLabel { background-color: ' + palette.labelBg + '; border-radius: 4px; padding: 2px 6px; }',
+        '.edgeLabel rect { fill: ' + palette.labelBg + ' !important; rx: 4px; ry: 4px; }',
+        '.edgeLabel p { background-color: ' + palette.labelBg + ' !important; }',
+        '.cluster rect { rx: 8px; ry: 8px; stroke-dasharray: 5 4; }',
+        '.flowchart .node { transition: filter .18s; }',
+        '.flowchart .node:hover rect, .flowchart .node:hover circle, .flowchart .node:hover ellipse, .flowchart .node:hover polygon { stroke: ' + palette.hoverStroke + '; filter: drop-shadow(0 0 6px ' + palette.hoverGlow + '); }'
+      ].join('\n');
+
+      return {
+        startOnLoad: false,
+        theme: 'base',
+        securityLevel: 'loose',
+        fontFamily: MERMAID_FONT,
+        themeVariables: {
+          fontFamily: MERMAID_FONT,
+          fontSize: '14px',
+          primaryColor: palette.nodeBg,
+          primaryTextColor: palette.nodeText,
+          primaryBorderColor: palette.nodeBorder,
+          lineColor: palette.line,
+          textColor: palette.nodeText,
+          mainBkg: palette.nodeBg,
+          nodeBorder: palette.nodeBorder,
+          secondaryColor: isDark ? '#131a25' : '#eceadf',
+          tertiaryColor: isDark ? '#0d1219' : '#f2f0e8',
+          clusterBkg: palette.clusterBg,
+          clusterBorder: palette.clusterBorder,
+          edgeLabelBackground: palette.labelBg,
+          noteBkgColor: palette.noteBg,
+          noteTextColor: palette.nodeText,
+          noteBorderColor: palette.nodeBorder,
+          actorBorder: palette.nodeBorder,
+          actorBkg: palette.nodeBg,
+          actorTextColor: palette.nodeText,
+          signalColor: palette.nodeText,
+          signalTextColor: palette.nodeText,
+          labelTextColor: palette.nodeText
+        },
+        themeCSS: themeCSS,
+        flowchart: {
+          curve: 'basis',
+          htmlLabels: true,
+          padding: 10,
+          nodeSpacing: 45,
+          rankSpacing: 55,
+          useMaxWidth: true
+        }
+      };
+    }
+
+    var isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+    mermaid.initialize(getMermaidConfig(isDark));
+
+    /* 匹配 mermaid 图表的关键词（首行判断） */
+    var MERMAID_RE = /^(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|gantt|pie|erDiagram|journey|gitgraph|mindmap|timeline|zenuml|sankey|xychart|block|packet)/i;
+
+    /**
+     * Hexo 默认高亮插件将 markdown 代码块渲染为：
+     *   <figure class="highlight plaintext">
+     *     <table><tr><td class="code"><pre><span class="line">...</span>...</pre></td></tr></table>
+     * 因此无法通过 code.language-mermaid 选择器定位。
+     * 改为：匹配所有 figure.highlight.plaintext，提取其文本内容并检查首行是否为 mermaid 关键字。
+     */
+    function findMermaidBlocks() {
+      var blocks = [];
+      var figs = document.querySelectorAll('.post-content figure.highlight.plaintext');
+      for (var i = 0; i < figs.length; i++) {
+        var fig = figs[i];
+        if (fig.dataset.mermaidRendered) continue;
+
+        var lines = fig.querySelectorAll('.line');
+        if (!lines.length) continue;
+
+        var code = '';
+        for (var j = 0; j < lines.length; j++) {
+          code += lines[j].textContent + '\n';
+        }
+        code = code.trim();
+
+        /* 只处理首行为 mermaid 关键词的块 */
+        var firstLine = code.split('\n')[0].trim();
+        if (!MERMAID_RE.test(firstLine)) continue;
+
+        blocks.push({ fig: fig, code: code });
+      }
+      return blocks;
+    }
+
+    async function renderMermaid() {
+      var blocks = findMermaidBlocks();
+      for (var i = 0; i < blocks.length; i++) {
+        var fig = blocks[i].fig;
+        var origCode = blocks[i].code;
+        fig.dataset.mermaidRendered = '1';
+
+        var container = document.createElement('div');
+        container.className = 'mermaid-container';
+        container.setAttribute('data-orig', origCode);
+        container.textContent = origCode;
+        fig.parentNode.replaceChild(container, fig);
+
+        try {
+          await mermaid.run({ nodes: [container] });
+        } catch(e) {
+          container.innerHTML = '<pre class="mermaid-error">Mermaid 图表语法错误: ' + e.message + '</pre>';
+          container.removeAttribute('data-orig');
+        }
+      }
+    }
+
+    renderMermaid();
+
+    /* 主题切换时重新渲染 mermaid */
+    var darkToggle = document.getElementById('dark-toggle');
+    if (darkToggle) {
+      darkToggle.addEventListener('click', function() {
+        setTimeout(async function() {
+          var containers = document.querySelectorAll('.mermaid-container[data-orig]');
+          for (var i = 0; i < containers.length; i++) {
+            var el = containers[i];
+            el.removeAttribute('data-processed');
+            el.innerHTML = '';
+            el.textContent = el.getAttribute('data-orig');
+          }
+          var isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+          mermaid.initialize(getMermaidConfig(isDark));
+          if (containers.length > 0) {
+            try { await mermaid.run({ nodes: Array.from(containers) }); } catch(e) {}
+          }
+        }, 150);
+      });
+    }
+  })();
+  </script>
+
+  <script>
+  /* Matrix 字符雨背景：全屏 canvas 垫底，跟随主题色，空闲/隐藏时暂停 */
+  (function() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var cv = document.createElement('canvas');
+    cv.id = 'matrix-bg';
+    cv.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:-1;';
+    cv.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(cv);
+    var ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx) return;
+
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var fontSize = 16, cols, drops;
+    var CHARS = '0123456789abcdef{}[]()<>/\\$#*+=;:constfnlet=>';
+    var fontFamily = getComputedStyle(document.body).fontFamily;
+
+    function resize() {
+      cv.width = innerWidth * dpr;
+      cv.height = innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      cols = Math.ceil(innerWidth / fontSize);
+      drops = [];
+      for (var i = 0; i < cols; i++) drops[i] = Math.random() * -60;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    function themeColors() {
+      var s = getComputedStyle(document.documentElement);
+      var green = s.getPropertyValue('--green').trim() || '#00ff9c';
+      var bg = s.getPropertyValue('--bg').trim() || '#0a0e14';
+      return { green: green, bg: bg };
+    }
+    var colors = themeColors();
+    /* 主题切换时更新颜色 */
+    var toggle = document.getElementById('dark-toggle');
+    if (toggle) toggle.addEventListener('click', function() {
+      setTimeout(function() { colors = themeColors(); }, 50);
+    });
+
+    function hexToRgb(hex) {
+      var m = hex.replace('#', '');
+      if (m.length === 3) m = m[0]+m[0]+m[1]+m[1]+m[2]+m[2];
+      var n = parseInt(m, 16);
+      return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    }
+
+    var running = true, last = 0;
+    function tick(ts) {
+      if (!running) return;
+      /* 限流 ~20fps，字符雨不需要高帧率 */
+      if (ts - last < 50) { requestAnimationFrame(tick); return; }
+      last = ts;
+
+      var rgb = hexToRgb(colors.bg);
+      ctx.fillStyle = 'rgba(' + rgb[0] + ',' + rgb[1] + ',' + rgb[2] + ',0.09)';
+      ctx.fillRect(0, 0, innerWidth, innerHeight);
+      ctx.font = fontSize + 'px ' + fontFamily;
+
+      var g = hexToRgb(colors.green);
+      for (var i = 0; i < cols; i++) {
+        var ch = CHARS[Math.floor(Math.random() * CHARS.length)];
+        /* 头部亮、尾部暗：每列首字符高亮 */
+        var head = Math.random() > 0.96;
+        ctx.fillStyle = 'rgba(' + g[0] + ',' + g[1] + ',' + g[2] + ',' + (head ? 0.9 : 0.45) + ')';
+        ctx.fillText(ch, i * fontSize, drops[i] * fontSize);
+        drops[i]++;
+        if (drops[i] * fontSize > innerHeight && Math.random() > 0.975) drops[i] = 0;
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+
+    document.addEventListener('visibilitychange', function() {
+      if (document.hidden) {
+        running = false;
+      } else if (!running) {
+        running = true;
+        last = 0;
+        requestAnimationFrame(tick);
+      }
+    });
+  })();
+  </script>
+
+  <script>
+  /* 点击字符爆裂动效：终端字形 + 重力 + 淡出，颜色跟随主题主色 */
+  (function() {
+    var cv = document.createElement('canvas');
+    cv.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:9999;';
+    document.body.appendChild(cv);
+    var ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx) return;
+
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    function resize() {
+      cv.width = innerWidth * dpr;
+      cv.height = innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    var GLYPHS = '01<>/#$*{}[];=+';
+    var parts = [];
+    var raf = null;
+    var fontFamily = getComputedStyle(document.body).fontFamily;
+
+    function burst(x, y) {
+      var color = getComputedStyle(document.documentElement)
+        .getPropertyValue('--green').trim() || '#00ff9c';
+      for (var i = 0; i < 16; i++) {
+        var a = Math.random() * Math.PI * 2;
+        var sp = 2 + Math.random() * 5;
+        parts.push({
+          x: x, y: y,
+          vx: Math.cos(a) * sp,
+          vy: Math.sin(a) * sp - 2.5,
+          ch: GLYPHS[Math.floor(Math.random() * GLYPHS.length)],
+          life: 1,
+          size: 11 + Math.random() * 7,
+          color: color
+        });
+      }
+      if (!raf) raf = requestAnimationFrame(tick);
+    }
+
+    function tick() {
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      for (var i = parts.length - 1; i >= 0; i--) {
+        var p = parts[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.22;           /* 重力 */
+        p.vx *= 0.985;
+        p.life -= 0.018;
+        if (p.life <= 0) { parts.splice(i, 1); continue; }
+        ctx.globalAlpha = Math.max(p.life, 0);
+        ctx.fillStyle = p.color;
+        ctx.font = p.size + 'px ' + fontFamily;
+        ctx.fillText(p.ch, p.x, p.y);
+      }
+      ctx.globalAlpha = 1;
+      raf = parts.length ? requestAnimationFrame(tick) : (ctx.clearRect(0, 0, innerWidth, innerHeight), null);
+    }
+
+    document.addEventListener('pointerdown', function(e) {
+      burst(e.clientX, e.clientY);
+    }, { passive: true });
+  })();
+  </script>
+
+  <!-- 访问量统计（counter-api · Vercel KV） -->
+  <script>
+  (function() {
+    /* TODO(一次性): 部署 counter-api 到 Vercel 后，把下面的地址改成实际域名 */
+    var COUNTER_API = 'https://blog-counter-api.vercel.app/api/counter';
+    if (!COUNTER_API) return;
+
+    /* 访客 ID：localStorage 持久化，用于 UV 去重 */
+    var vid = localStorage.getItem('visitor-id');
+    if (!vid) {
+      vid = 'v-' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+      localStorage.setItem('visitor-id', vid);
+    }
+
+    fetch(COUNTER_API, { headers: { 'x-visitor-id': vid } })
+      .then(function(r) { return r.json(); })
+      .then(function(d) {
+        if (d && d.uv != null) document.getElementById('site-uv').textContent = d.uv;
+        if (d && d.pv != null) document.getElementById('site-pv').textContent = d.pv;
+      })
+      .catch(function() { /* 统计不可用时静默，保持 '-' */ });
+  })();
+  </script>
+
+  <script>
+  /* 按 / 聚焦搜索框，Esc 取消焦点（终端式快捷键） */
+  (function() {
+    document.addEventListener('keydown', function(e) {
+      var typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+      if (e.key === '/' && !typing) {
+        e.preventDefault();
+        document.getElementById('search-input').focus();
+      } else if (e.key === 'Escape' && typing) {
+        document.activeElement.blur();
+      }
+    });
+  })();
+  </script>
+</body>
+</html>

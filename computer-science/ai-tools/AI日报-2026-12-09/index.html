@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%230a0e14'/%3E%3Ctext x='18' y='68' font-size='52' fill='%2300ff9c' font-family='monospace'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+  <title>AI 日报 2026-12-09 | 沉鱼的博客</title>
+  
+  <meta name="description" content="编程笔记 &amp; 资料分享">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="沉鱼的博客">
+  <meta property="og:title" content="AI 日报 2026-12-09 | 沉鱼的博客">
+  <meta property="og:description" content="编程笔记 &amp; 资料分享">
+  <meta property="og:url" content="https://scottalive.github.io/computer-science/ai-tools/AI日报-2026-12-09/">
+  <meta property="og:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI 日报 2026-12-09 | 沉鱼的博客">
+  <meta name="twitter:description" content="编程笔记 &amp; 资料分享">
+  <meta name="twitter:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
+  <link rel="alternate" type="application/atom+xml" title="沉鱼的博客" href="/atom.xml">
+  <link rel="stylesheet" href="/css/style.css?v=202607190200">
+  <script>
+  /* 深色为默认主题，仅当用户显式选择浅色时才切换；body 渲染前确定，避免闪烁 */
+  (function() {
+    var saved = localStorage.getItem('theme');
+    var theme = saved === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+    window.__theme = theme;
+  })();
+  </script>
+<meta name="generator" content="Hexo 6.3.0"></head>
+<body>
+  <button id="back-to-top" title="回到顶部">↑</button>
+  <button id="dark-toggle" title="切换主题">◐</button>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><a href="/"><span class="prompt-path">~/</span>blog<span class="cursor"></span></a></h1>
+      <nav class="site-nav">
+        <a href="/">首页</a>
+        <a href="/archives">归档</a>
+        <a href="/categories">分类</a>
+        <a href="/tags">标签</a>
+        <a href="/ai-hotspots">AI热点</a>
+        <a href="/ai-daily">AI日报</a>
+        <a href="/about">关于</a>
+      </nav>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="search..." autocomplete="off">
+        <div id="search-results"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <!-- 文章详情页 -->
+
+
+
+<article class="post-full">
+  <header class="post-header">
+    <div class="post-path">
+      <a href="/">~</a>/<a href="/archives">posts</a>/<span class="pd">computer-science/ai-tools/AI日报-2026-12-09.md</span>
+    </div>
+    <h1 class="post-title">AI 日报 2026-12-09</h1>
+    <div class="post-meta">
+      <span>2026-12-09 22:00</span>
+      <span>3632 字 · 约 11 分钟</span>
+      
+        
+        <a class="bkt" href="/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/">计算机科学</a>
+        
+        <a class="bkt" href="/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/AI%E5%B7%A5%E5%85%B7/">AI工具</a>
+        
+      
+      
+        
+        <a class="bkt cyan" href="/tags/AI%E6%97%A5%E6%8A%A5/">#AI日报</a>
+        
+        <a class="bkt cyan" href="/tags/AI/">#AI</a>
+        
+        <a class="bkt cyan" href="/tags/GitHub%E7%83%AD%E9%97%A8/">#GitHub热门</a>
+        
+        <a class="bkt cyan" href="/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/">#人工智能</a>
+        
+        <a class="bkt cyan" href="/tags/%E6%8A%80%E6%9C%AF%E8%B6%8B%E5%8A%BF/">#技术趋势</a>
+        
+      
+    </div>
+  </header>
+
+  
+  <details class="toc-wrap" open>
+    <summary class="toc-title">目录</summary>
+    <nav class="toc">
+      
+      <a class="toc-level-2" href="#今日热点">今日热点</a>
+      
+      <a class="toc-level-2" href="#github-热门-ai-项目">GitHub 热门 AI 项目</a>
+      
+      <a class="toc-level-3" href="#1-magnitudedevx2fmagnitude-把大模型摊在-gpuramssd-上">🚀 1. magnitudedev&amp;#x2F;magnitude — 把大模型摊在 GPU、RAM、SSD 上</a>
+      
+      <a class="toc-level-3" href="#2-hindsightaix2fhindsight-会学习的-agent-记忆">🧠 2. hindsightai&amp;#x2F;hindsight — 会学习的 Agent 记忆</a>
+      
+      <a class="toc-level-3" href="#3-chromedevtoolsx2fchrome-devtools-mcp-给-agent-一双看浏览器的眼睛">🛠️ 3. ChromeDevTools&amp;#x2F;chrome-devtools-mcp — 给 Agent 一双看浏览器的眼睛</a>
+      
+      <a class="toc-level-3" href="#4-ruvnetx2fruflo-老牌-agent-harness-的虫群路线">🌊 4. ruvnet&amp;#x2F;ruflo — 老牌 Agent Harness 的”虫群”路线</a>
+      
+      <a class="toc-level-3" href="#5-bittersecurityx2fdecepticon-红队自主渗透-agent">🥷 5. BitterSecurity&amp;#x2F;Decepticon — 红队自主渗透 Agent</a>
+      
+      <a class="toc-level-3" href="#6-mksglux2fcontext-mode-把工具输出挡在上下文之外">🧹 6. mksglu&amp;#x2F;context-mode — 把工具输出挡在上下文之外</a>
+      
+      <a class="toc-level-3" href="#其他值得一提">其他值得一提</a>
+      
+      <a class="toc-level-2" href="#新工具-x2f-产品速览">新工具 &amp;#x2F; 产品速览</a>
+      
+      <a class="toc-level-2" href="#行业动态">行业动态</a>
+      
+      <a class="toc-level-2" href="#技术洞见">技术洞见</a>
+      
+      <a class="toc-level-3" href="#洞见一上下文工程正在从技巧变成基础设施">洞见一：上下文工程正在从”技巧”变成”基础设施”</a>
+      
+      <a class="toc-level-3" href="#洞见二本地推理的竞争点从能不能跑转向跑得舒不舒服">洞见二：本地推理的竞争点，从”能不能跑”转向”跑得舒不舒服”</a>
+      
+      <a class="toc-level-3" href="#一句提醒">一句提醒</a>
+      
+    </nav>
+  </details>
+  
+
+  <div class="post-content">
+    <h2 id="今日热点"><a href="#今日热点" class="headerlink" title="今日热点"></a>今日热点</h2><p>今天 GitHub Trending 的主线异常清晰：<strong>Agent 正在从”能跑一次”走向”能长期跑”</strong>。<code>magnitudedev/magnitude</code>（今日 +1,585）把大模型拆散摊在 GPU、内存和 SSD 上跑；<code>hindsightai/hindsight</code>（+1,563）把”会学习的记忆”做成了独立组件；<code>mksglu/context-mode</code> 干脆把工具输出挡在上下文窗口之外。产品侧，OpenAI 给 Dots 配了邮箱，Meta 用 Muse Ember 1.1 把每任务成本砍掉约一半。而监管侧，NSA 与”AI 破解密码学”的传闻把议题直接推上台面。</p>
+<p>本地化、记忆化、可监管——这是今天的三条暗线。</p>
+<hr>
+<h2 id="github-热门-ai-项目"><a href="#GitHub-热门-AI-项目" class="headerlink" title="GitHub 热门 AI 项目"></a>GitHub 热门 AI 项目</h2><h3 id="1-magnitudedevx2fmagnitude-把大模型摊在-gpuramssd-上"><a href="#🚀-1-magnitudedev-magnitude-—-把大模型摊在-GPU、RAM、SSD-上" class="headerlink" title="🚀 1. magnitudedev&#x2F;magnitude — 把大模型摊在 GPU、RAM、SSD 上"></a>🚀 1. <a target="_blank" rel="noopener" href="https://github.com/magnitudedev/magnitude">magnitudedev&#x2F;magnitude</a> — 把大模型摊在 GPU、RAM、SSD 上</h3><ul>
+<li><strong>Star</strong>：14,150（今日 +1,585，今日第一）</li>
+<li><strong>语言</strong>：Rust</li>
+</ul>
+<p><strong>是什么</strong>：一个开源推理引擎，把模型权重分散到 GPU 显存、系统内存和 SSD 三级存储中，让普通 Mac 和 PC 也能跑起大模型。支持 Apple Silicon、NVIDIA、AMD、Intel，甚至纯 CPU；一键接入 Pi、OpenCode、Hermes、Codex 等你已经在用的 Agent。</p>
+<p><strong>为什么它今天爆了</strong>：2026 年本地推理的瓶颈早就不是算力，而是<strong>显存容量</strong>。一张 24GB 卡跑得动 30B 的量化模型，却跑不动 70B；而 70B 的权重摊进系统内存后，速度又掉到不可用的程度。Magnitude 的思路是把”存储层次”当成一等公民来调度：热层常驻显存，冷层留在内存，极端情况内存映射到 SSD 按需换入。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">flowchart TB</span><br><span class="line">    A[模型权重与 KV Cache] --&gt; B&#123;VRAM 是否够用&#125;</span><br><span class="line">    B --&gt;|够用| C[显存直跑&lt;br/&gt;吞吐最高]</span><br><span class="line">    B --&gt;|不够| D[按层切分热权重]</span><br><span class="line">    D --&gt; E[RAM 常驻冷权重]</span><br><span class="line">    E --&gt; F&#123;内存仍不够&#125;</span><br><span class="line">    F --&gt;|不够| G[SSD 内存映射&lt;br/&gt;按需换入]</span><br><span class="line">    F --&gt;|够用| H[CPU 与 GPU 混合推理]</span><br><span class="line">    G --&gt; H</span><br><span class="line">    C --&gt; I[OpenAI 兼容接口]</span><br><span class="line">    H --&gt; I</span><br><span class="line">    I --&gt; J[Pi / Codex / Hermes 等既有 Agent]</span><br></pre></td></tr></table></figure>
+
+<p><strong>真正的差异点有三个</strong>：</p>
+<ol>
+<li><strong>不绑定 Agent</strong>。市面上多数本地推理方案自带一套前端，等于逼你换掉工作流；Magnitude 反过来做，只提供 OpenAI 兼容接口，让你继续用顺手的客户端。</li>
+<li><strong>异构成分容忍度高</strong>。Apple Silicon 的统一内存、NVIDIA 的显存、AMD 的 ROCm 都在支持列表里，这在本地推理软件中并不常见。</li>
+<li><strong>Rust 实现</strong>。内存拷贝与页表管理是这个方案的核心成本，用 Rust 写这类调度逻辑是合理选择——毕竟每次跨层搬运都是一次可能拖垮延迟的操作。</li>
+</ol>
+<p><strong>适合谁</strong>：想在本地跑 70B 级别模型、又不想为一张 H100 付账的开发者；以及需要数据完全不出本机的团队。</p>
+<hr>
+<h3 id="2-hindsightaix2fhindsight-会学习的-agent-记忆"><a href="#🧠-2-hindsightai-hindsight-—-会学习的-Agent-记忆" class="headerlink" title="🧠 2. hindsightai&#x2F;hindsight — 会学习的 Agent 记忆"></a>🧠 2. <a target="_blank" rel="noopener" href="https://github.com/hindsightai/hindsight">hindsightai&#x2F;hindsight</a> — 会学习的 Agent 记忆</h3><ul>
+<li><strong>Star</strong>：66,993（今日 +1,563）</li>
+<li><strong>语言</strong>：Python（MIT）</li>
+<li><strong>论文</strong>：arXiv 2512.12818</li>
+</ul>
+<p><strong>是什么</strong>：一套面向 Agent 的记忆系统。项目方把话说得很直白：<strong>大多数记忆系统只解决”回忆对话历史”，Hindsight 解决的是”从历史里学到东西”</strong>。它声称在长期记忆任务上优于 RAG 和知识图谱方案。</p>
+<p><strong>它的记忆模型值得单独拿出来讲</strong>。传统做法是”把对话切片、向量化、检索 top-k”，问题在于：切片切断了因果，向量相似度不等于语义相关，而且旧记忆永远不会过期——三年前的一句吐槽可能今天还在污染上下文。Hindsight 的处理链条是：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">flowchart LR</span><br><span class="line">    A[交互轨迹] --&gt; B[事实抽取]</span><br><span class="line">    B --&gt; C[记忆写入&lt;br/&gt;附时间戳与置信度]</span><br><span class="line">    C --&gt; D[检索时多路召回]</span><br><span class="line">    D --&gt; E[冲突消解与时效衰减]</span><br><span class="line">    E --&gt; F[注入上下文]</span><br><span class="line">    F --&gt; A</span><br><span class="line">    F --&gt; G[偏好与教训沉淀]</span><br><span class="line">    G --&gt; C</span><br></pre></td></tr></table></figure>
+
+<p>关键在 <code>冲突消解与时效衰减</code> 这一环：当”用户偏好 Python”和”用户已迁移到 Rust”两条记忆并存时，系统需要判断后者覆盖前者，而不是把两条一起塞给模型。这是记忆系统最容易翻车的地方，也是最难工程化的地方。</p>
+<p><strong>顺带一提</strong>：这背后是 Vectorize 改名 Hindsight AI 后的首个大动作，项目保持 MIT 协议、独立仓库，商业部分走托管云服务——典型的”开源核心 + 云增值”路线。</p>
+<hr>
+<h3 id="3-chromedevtoolsx2fchrome-devtools-mcp-给-agent-一双看浏览器的眼睛"><a href="#🛠️-3-ChromeDevTools-chrome-devtools-mcp-—-给-Agent-一双看浏览器的眼睛" class="headerlink" title="🛠️ 3. ChromeDevTools&#x2F;chrome-devtools-mcp — 给 Agent 一双看浏览器的眼睛"></a>🛠️ 3. <a target="_blank" rel="noopener" href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools&#x2F;chrome-devtools-mcp</a> — 给 Agent 一双看浏览器的眼睛</h3><ul>
+<li><strong>Star</strong>：62,676（今日 +577）</li>
+<li><strong>语言</strong>：TypeScript</li>
+</ul>
+<p><strong>是什么</strong>：把 Chrome DevTools 包装成 MCP Server 和 CLI，让编程 Agent 能直接控制并检查一个真实的 Chrome 浏览器。支持 Antigravity、Claude、Cursor、Copilot 等客户端。</p>
+<p><strong>能力清单</strong>：录制 performance trace 并提炼可执行结论、分析网络请求、截图、读取控制台消息（带 source map 映射后的堆栈）、基于 puppeteer 做可靠的自动化并自动等待动作结果。</p>
+<p><strong>两个必须知道的细节</strong>：</p>
+<ul>
+<li>性能工具会把 trace URL 发给 Google 的 CrUX API 以获取真实用户数据，可用 <code>--no-performance-crux</code> 关闭。</li>
+<li><strong>使用统计默认开启</strong>，需要主动 opt-out。</li>
+</ul>
+<p>这不是玩具项目——它出自 Chrome DevTools 官方组织，意味着前端调试这条链路终于被官方正式接入 Agent 生态。对于一个”AI 写的代码谁来 debug”的老问题，这算是一个正面回答。</p>
+<hr>
+<h3 id="4-ruvnetx2fruflo-老牌-agent-harness-的虫群路线"><a href="#🌊-4-ruvnet-ruflo-—-老牌-Agent-Harness-的”虫群”路线" class="headerlink" title="🌊 4. ruvnet&#x2F;ruflo — 老牌 Agent Harness 的”虫群”路线"></a>🌊 4. <a target="_blank" rel="noopener" href="https://github.com/ruvnet/ruflo">ruvnet&#x2F;ruflo</a> — 老牌 Agent Harness 的”虫群”路线</h3><ul>
+<li><strong>Star</strong>：83,654（今日 +470）</li>
+<li><strong>语言</strong>：TypeScript</li>
+</ul>
+<p><strong>是什么</strong>：自称”the original agent harness”，主打多智能体 swarm、自主工作流编排、会话式 AI 系统。功能列得很满：自适应记忆、自学习、联邦、vector RAG，原生对接 Claude Code &#x2F; Codex &#x2F; Hermes 等。</p>
+<p><strong>怎么看</strong>：这是典型”大而全”路线。它的问题和优势是同一个——功能太多，学习曲线陡；但如果你需要的是一个能直接编排多个 Agent 协作的运行时，而不是从零搭 DAG，它省下的时间很可观。</p>
+<hr>
+<h3 id="5-bittersecurityx2fdecepticon-红队自主渗透-agent"><a href="#🥷-5-BitterSecurity-Decepticon-—-红队自主渗透-Agent" class="headerlink" title="🥷 5. BitterSecurity&#x2F;Decepticon — 红队自主渗透 Agent"></a>🥷 5. <a target="_blank" rel="noopener" href="https://github.com/BitterSecurity/Decepticon">BitterSecurity&#x2F;Decepticon</a> — 红队自主渗透 Agent</h3><ul>
+<li><strong>Star</strong>：9,561（今日 +602）</li>
+<li><strong>语言</strong>：Python</li>
+</ul>
+<p><strong>是什么</strong>：面向红队场景的自主 hacking agent。</p>
+<p><strong>为什么值得关注</strong>：安全领域正在经历和软件开发同样的”Copilot 时刻”。过去渗透测试 Agent 的定位是”辅助写 PoC”，现在开始往”自主侦察—尝试利用—输出报告”的闭环走。这类工具的双刃剑属性极强：它同时也是攻击者的加速器。红队工具与攻击工具的边界，本质上只取决于谁在按回车。</p>
+<hr>
+<h3 id="6-mksglux2fcontext-mode-把工具输出挡在上下文之外"><a href="#🧹-6-mksglu-context-mode-—-把工具输出挡在上下文之外" class="headerlink" title="🧹 6. mksglu&#x2F;context-mode — 把工具输出挡在上下文之外"></a>🧹 6. <a target="_blank" rel="noopener" href="https://github.com/mksglu/context-mode">mksglu&#x2F;context-mode</a> — 把工具输出挡在上下文之外</h3><ul>
+<li><strong>Star</strong>：35,244（今日 +117）</li>
+<li><strong>语言</strong>：JavaScript</li>
+</ul>
+<p><strong>是什么</strong>：一个本地插件，让编码 Agent 的工具输出不进上下文窗口。做法是本地沙箱执行 + SQLite FTS5 全文检索，Agent 需要细节时再去查。</p>
+<p><strong>官方基准数据</strong>（2026-11-01，36 条 10KB 以上原始输出的中位数）：<strong>省掉 99.4% 的字节</strong>。一次完整调试会话从 281,261 B 压到 3,266 B，约 70K tokens → 817 tokens；压缩后续跑的场景，442,893 B 的记录压到 2,019 B，约 111K → 505 tokens。</p>
+<p><strong>支持 11 个编码 Agent，零遥测。</strong> 这类工具的意义在于：当上下文窗口从 200K 涨到 1M，很多人以为”塞得下就不用管”，但成本和注意力稀释是同步上升的。上下文治理正在从技巧变成基础设施。</p>
+<hr>
+<h3 id="其他值得一提"><a href="#其他值得一提" class="headerlink" title="其他值得一提"></a>其他值得一提</h3><ul>
+<li><strong>unslothai&#x2F;unsloth</strong> — 82,715（+344）：本地运行与训练 LLM、扩散模型的 UI，支持 GGUF &#x2F; MLX &#x2F; Qwen4 &#x2F; DeepSeek-V4.1 &#x2F; MiniMax-H3 &#x2F; Gemma 4 &#x2F; FLUX。</li>
+<li><strong>PurpleDoubleD&#x2F;locally-uncensored</strong> — 5,852（+463）：桌面端一站式本地 AI 工作室，聊天、图像、视频、编码 Agent 打包，免 Docker 免终端。</li>
+<li><strong>langbot-app&#x2F;LangBot</strong> — 20,345（+282）：生产级 IM 机器人平台，覆盖 Discord &#x2F; Slack &#x2F; LINE &#x2F; Telegram &#x2F; 企微 &#x2F; 公众号 &#x2F; 飞书 &#x2F; 钉钉 &#x2F; QQ &#x2F; Matrix，后端可对接 ChatGPT、DeepSeek、Dify、n8n、Coze、Ollama 等。</li>
+<li><strong>ethanplusai&#x2F;sellbird</strong> — 9,434（+241）：跑在你 Claude 或 ChatGPT 订阅上的开源外呼平台，找公司、找决策人、验邮箱、写冷邮件、发信并处理回复一条龙。</li>
+<li><strong>XiaomingX&#x2F;ai-money-maker-handbook</strong> — 9,403（+217）：AI 副业项目合集。</li>
+</ul>
+<blockquote>
+<p>榜单里的 <code>rancher/rancher</code>（+168）和 <code>elastic/elasticsearch</code>（+196）虽然体量大，但与 AI 关系不大，本日报不作展开。</p>
+</blockquote>
+<hr>
+<h2 id="新工具-x2f-产品速览"><a href="#新工具-产品速览" class="headerlink" title="新工具 &#x2F; 产品速览"></a>新工具 &#x2F; 产品速览</h2><p><strong>OpenAI 给 Dots 发了邮箱。</strong> 新功能叫 Dotmails，Pro 和 Business 用户今天起可用，Plus 用户”很快”跟进。官方建议的用法很有意思：让 Dot 审一份邮件里的合同，或者把它 CC 进邮件线程帮你排会议。Agent 拿到一个独立身份标识，是从”聊天对象”变成”同事”的关键一步——你得能给它发邮件、抄送它、让它以自己名义回复。</p>
+<p><strong>Meta 发布 Muse Ember 1.1。</strong> 官方说法是在 agent、编码、多模态任务上更聪明，<strong>每任务成本约为原来的一半</strong>，今天起在 Muse Code 和 Meta Model API 中可用。小模型 + 高效率这条路线，正在成为大厂的第二战场。</p>
+<p><strong>Meta Muse 进入欧洲。</strong> 继上月英国上线后开始向更多欧洲国家铺开，不过官方只在 X 上发了条暧昧的推文，具体国家名单和定价都没公布。</p>
+<p><strong>Meta Muse Charm 上架官网。</strong> 这个电子宠物形态的 AI 硬件此前只能通过 Muse 应用购买，现在 Meta Labs 零售店和官网都能买了。</p>
+<p><strong>Suno 推出创作”原则”。</strong> 除了一系列即将落地的调整，最值得记的一条是：创作者可以给”有可验证的最低人类创作量”的歌曲打上<strong>人类创作徽章</strong>。在生成式音乐版权争议不断的当下，这是一次”用标识换信任”的尝试。</p>
+<hr>
+<h2 id="行业动态"><a href="#行业动态" class="headerlink" title="行业动态"></a>行业动态</h2><p><strong>NSA 与 AI 密码学：一场没有官方声明的监管。</strong> Axios 报道称，Anthropic、OpenAI 和 Google 曾告知 NSA，只要有足够算力，它们有潜力破解加密；随后该机构以一套”秘密监管机制”施加了控制。Anthropic 已上线防护措施，阻止 Claude 被用于寻找新的密码学破解路径。Sam Altman 在 a16z 播客上也确认，美国政府希望对 AI 实验室的密码学工作拥有监督权。</p>
+<p>这件事的分量在于：<strong>AI 能力首次被明确视为对现有加密体系的威胁</strong>，而不是对某个具体应用的增强。当”能不能破”变成”要不要让它破”，问题的性质就从技术变成了治理。</p>
+<p><strong>Meta 取消数据中心 NDA。</strong> 公司向《纽约时报》确认，将终止此前要求政府官员为其 AI 数据中心项目签署的保密协议，理由是”地方官员应当能公开分享这些信息，并回答他们代表的人民的提问”。近期多家 AI 基础设施项目因透明度问题遭遇地方阻力，这是直接回应。</p>
+<p><strong>Apple Watch 的”常听”功能被州司法部盯上。</strong> 新罕布什尔州司法部正在”积极审查”Apple 新的对话捕获 AI 功能，焦点是同意问题——在要求对话各方同意录音的州，一个持续在听的手表是否合规。这是可穿戴 AI 第一次撞上录音同意法。</p>
+<p><strong>影视圈的两种态度。</strong> Netflix 联席 CEO Ted Sarandos 说，David Fincher 在《Cliff Booth》里用 AI 做了”没有它根本做不到的事”，比如给演员减龄；但他同时强调”不可能输入几个 prompt 就吐出一部电影”。另一边，《哥斯拉-1.0》团队明确拒绝生成式 AI，制片人直言”为什么要把我们享受的事交给 AI 做”。</p>
+<p><strong>政府效率场景。</strong> 纽约州州长 Kathy Hochul 表示，她的团队用 AI 找出了过时且繁琐的法规、收费和罚款条目。这类”用 AI 清理存量制度垃圾”的用法，可能比任何宏大叙事都更容易产生实际收益。</p>
+<hr>
+<h2 id="技术洞见"><a href="#技术洞见" class="headerlink" title="技术洞见"></a>技术洞见</h2><h3 id="洞见一上下文工程正在从技巧变成基础设施"><a href="#洞见一：上下文工程正在从”技巧”变成”基础设施”" class="headerlink" title="洞见一：上下文工程正在从”技巧”变成”基础设施”"></a>洞见一：上下文工程正在从”技巧”变成”基础设施”</h3><p>今天榜单上有三个项目在做同一件事的不同切面：<code>context-mode</code> 管工具输出，<code>hindsight</code> 管长期记忆，<code>chrome-devtools-mcp</code> 管外部世界的观测输入。三者合起来，正好是 Agent 与外部世界之间的那道”接口层”。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">flowchart TB</span><br><span class="line">    subgraph P1[&quot;2024-2025：拼模型能力&quot;]</span><br><span class="line">        A1[更大参数] --&gt; A2[更长上下文]</span><br><span class="line">    end</span><br><span class="line">    subgraph P2[&quot;2026：拼系统工程&quot;]</span><br><span class="line">        B1[记忆层&lt;br/&gt;hindsight] --&gt; B4[可长期运行的 Agent]</span><br><span class="line">        B2[上下文治理&lt;br/&gt;context-mode] --&gt; B4</span><br><span class="line">        B3[观测与调试&lt;br/&gt;devtools-mcp] --&gt; B4</span><br><span class="line">    end</span><br><span class="line">    A2 --&gt; B2</span><br></pre></td></tr></table></figure>
+
+<p>一个反直觉的事实是：<strong>上下文变长并没有让上下文问题消失，反而让它更贵了</strong>。1M 窗口的模型能塞下整个仓库，但每一轮对话都在为历史付费，而且是线性付费。<code>context-mode</code> 那组”70K → 817 tokens”的数据之所以有说服力，正是因为它把成本问题摆在了准确率问题前面。</p>
+<h3 id="洞见二本地推理的竞争点从能不能跑转向跑得舒不舒服"><a href="#洞见二：本地推理的竞争点，从”能不能跑”转向”跑得舒不舒服”" class="headerlink" title="洞见二：本地推理的竞争点，从”能不能跑”转向”跑得舒不舒服”"></a>洞见二：本地推理的竞争点，从”能不能跑”转向”跑得舒不舒服”</h3><p><code>magnitude</code>、<code>unsloth</code>、<code>locally-uncensored</code> 三个项目同一天在榜，指向同一个变化：本地推理已经过了”炫技阶段”。能跑起来不再是新闻，<strong>能在你已有的工作流里无感运行</strong>才是。</p>
+<p>这也解释了一个看似矛盾的现象：云端模型越来越强，本地部署的热度反而在涨。原因是两者的目标函数不同——云端优化的是能力上限，本地优化的是<strong>可控性</strong>：数据不出机器、不被限流、不因定价策略调整而中断、不因服务条款变化而失效。当 Agent 从”玩一玩”变成”跑生产”，可控性的权重会自然上升。</p>
+<h3 id="一句提醒"><a href="#一句提醒" class="headerlink" title="一句提醒"></a>一句提醒</h3><p>今天榜单上还有 <code>Decepticon</code> 这类自主渗透 Agent。能力和风险在同一个仓库里，这不是第一次，也不会是最后一次。选工具的时候，除了看 star 数，也值得看一眼它默认开启的那些开关——<code>chrome-devtools-mcp</code> 默认上报使用统计这个细节，就是很好的例子。</p>
+<hr>
+<p><em>数据来源：GitHub Trending 2026-12-09 日榜、The Verge AI 频道。HN、TechCrunch、VentureBeat 等源本次抓取失败或内容滞后，未纳入。</em></p>
+
+  </div>
+</article>
+
+
+<nav class="post-nav">
+  
+  <a class="prev" href="/computer-science/ai-tools/AI%E6%97%A5%E6%8A%A5-2026-12-10/">AI 日报 2026-12-10</a>
+  
+  
+  <a class="next" href="/computer-science/ai-tools/AI%E6%97%A5%E6%8A%A5-2026-12-08/">AI 日报 2026-12-08</a>
+  
+</nav>
+
+
+
+<div class="post-comments" id="comments">
+  <script>
+  (function() {
+    var s = document.createElement('script');
+    s.src = 'https://giscus.app/client.js';
+    s.setAttribute('data-repo', 'Scottalive/scottalive.github.io');
+    s.setAttribute('data-repo-id', 'R_kgDOJOvmZg');
+    s.setAttribute('data-category', 'General');
+    s.setAttribute('data-category-id', 'DIC_kwDOJOvmZs4C7utF');
+    s.setAttribute('data-mapping', 'pathname');
+    s.setAttribute('data-strict', '0');
+    s.setAttribute('data-reactions-enabled', '1');
+    s.setAttribute('data-emit-metadata', '0');
+    s.setAttribute('data-input-position', 'bottom');
+    s.setAttribute('data-theme', window.__theme === 'dark' ? 'dark' : 'light');
+    s.setAttribute('data-lang', 'zh-CN');
+    s.setAttribute('data-loading', 'lazy');
+    s.setAttribute('crossorigin', 'anonymous');
+    document.getElementById('comments').appendChild(s);
+  })();
+  </script>
+</div>
+
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 沉鱼 &nbsp;·&nbsp; uv:<span id="site-uv">-</span> &nbsp;pv:<span id="site-pv">-</span> &nbsp;·&nbsp; <a href="/atom.xml" title="RSS 订阅">[rss]</a> &nbsp;·&nbsp; powered by <a href="https://hexo.io" target="_blank" rel="noopener">hexo</a></p>
+    </div>
+  </footer>
+
+  <script>
+  window.__downloads = [{"title":"GCG-4995669932716","url":"/downloads/"},{"title":"Lost2","url":"/downloads/"},{"title":"LostFind","url":"/downloads/"},{"title":"Lovekami -Healing Harem-","url":"/downloads/"},{"title":"MIss Neko1","url":"/downloads/"},{"title":"Miss Neko 2","url":"/downloads/"},{"title":"Miss Neko3","url":"/downloads/"},{"title":"NTR模拟游戏","url":"/downloads/"},{"title":"PazzleSchool2 v1.9.1","url":"/downloads/"},{"title":"RJ01326567","url":"/downloads/"},{"title":"RenaiHajime","url":"/downloads/"},{"title":"Tsukiniyorisou2","url":"/downloads/"},{"title":"X爱调教","url":"/downloads/"},{"title":"[110701][暁WORKS-響-] LOVELY×CATION","url":"/downloads/"},{"title":"[120727][ωstar] 美少女万華鏡 -忘れな草と永遠の少女 (无码)","url":"/downloads/"},{"title":"[130426][hibiki works] LOVELY×CATION2","url":"/downloads/"},{"title":"[140228][ωstar] 美少女万華鏡 -かつて少女だった君へ (无码)","url":"/downloads/"},{"title":"[210924][HULOTTE] 俺の恋天使がポンコツすぎてコワ～い。无码版","url":"/downloads/"},{"title":"[211210][Shiravune] 桃色恋恋～姉妹とつむぐエッチな関係～ steam版 (files)","url":"/downloads/"},{"title":"[220813][Whirlpool] けもの道☆ガーリッシュスクエア LOVE+PLUS 无码 steam版 (files)","url":"/downloads/"},{"title":"[230520][Kagura Games] 新生 むっち無知 田舎性活 steam版 (files)","url":"/downloads/"},{"title":"[230526][Whisp] ガマンができない童貞兄キと、スナオになれない反抗妹 steam版 (files)","url":"/downloads/"},{"title":"[云翻]我的女朋友不可能是超H班主任(无码)","url":"/downloads/"},{"title":"blacksouls","url":"/downloads/"},{"title":"deepconversation","url":"/downloads/"},{"title":"flip_flop","url":"/downloads/"},{"title":"kasiki","url":"/downloads/"},{"title":"meierzhoumu","url":"/downloads/"},{"title":"meimei","url":"/downloads/"},{"title":"meimeitongju","url":"/downloads/"},{"title":"☆援助妊娠學園☆ V1.2","url":"/downloads/"},{"title":"【SLG动态 触摸 萝莉】双子睡眠すやすやえっち[Ver1.01]","url":"/downloads/"},{"title":"その花びらにくちづけを11 无码版","url":"/downloads/"},{"title":"上班族","url":"/downloads/"},{"title":"不双休就死","url":"/downloads/"},{"title":"与妹妹两人的生活","url":"/downloads/"},{"title":"与妹妹同居","url":"/downloads/"},{"title":"与妹妹的一个月","url":"/downloads/"},{"title":"与妹妹的保健室","url":"/downloads/"},{"title":"与妹妹的周末","url":"/downloads/"},{"title":"与小萝莉相思相爱","url":"/downloads/"},{"title":"催眠","url":"/downloads/"},{"title":"催眠少女","url":"/downloads/"},{"title":"傲娇妹妹","url":"/downloads/"},{"title":"傲慢少女","url":"/downloads/"},{"title":"兄妹秘哀～口嫌体正直～","url":"/downloads/"},{"title":"刘禅养成计划","url":"/downloads/"},{"title":"千恋万花","url":"/downloads/"},{"title":"只奈","url":"/downloads/"},{"title":"吉里吉里Z Ver1.4.0 リリース","url":"/downloads/"},{"title":"后宫","url":"/downloads/"},{"title":"和妹妹一起生活吧","url":"/downloads/"},{"title":"和存在感微薄少女一起的简单生活","url":"/downloads/"},{"title":"和毒舌且帅气的妹妹做爱～哥哥这个变态、大变态，负起责任让我怀孕啊！～","url":"/downloads/"},{"title":"回乡","url":"/downloads/"},{"title":"回乡2","url":"/downloads/"},{"title":"回想","url":"/downloads/"},{"title":"图书馆","url":"/downloads/"},{"title":"在叔叔家玩吧","url":"/downloads/"},{"title":"地下偶像教育录","url":"/downloads/"},{"title":"地雷酱","url":"/downloads/"},{"title":"堕落电车","url":"/downloads/"},{"title":"堕落皇家圣女","url":"/downloads/"},{"title":"夏之音","url":"/downloads/"},{"title":"夏天的小秘密","url":"/downloads/"},{"title":"夏編","url":"/downloads/"},{"title":"天使的纷扰","url":"/downloads/"},{"title":"妹妹-1","url":"/downloads/"},{"title":"妹妹养成","url":"/downloads/"},{"title":"妹妹勇者","url":"/downloads/"},{"title":"妹妹和朋友与我的日常","url":"/downloads/"},{"title":"妹嫁 ～妹妹新娘～","url":"/downloads/"},{"title":"妹寝","url":"/downloads/"},{"title":"妹爱","url":"/downloads/"},{"title":"姐姐","url":"/downloads/"},{"title":"孕育","url":"/downloads/"},{"title":"学园","url":"/downloads/"},{"title":"学园偶像","url":"/downloads/"},{"title":"家出少女","url":"/downloads/"},{"title":"家里蹲义妹","url":"/downloads/"},{"title":"希尔薇PC","url":"/downloads/"},{"title":"带我去地下城吧","url":"/downloads/"},{"title":"彼女","url":"/downloads/"},{"title":"怀孕无双！色色生活~让1000名女孩怀孕","url":"/downloads/"},{"title":"恋爱 X 决胜战 茉莉 & 汐音 & 苍 小故事(新米,繁体)","url":"/downloads/"},{"title":"我爱上了班里的一个妹子","url":"/downloads/"},{"title":"我的暑假时光","url":"/downloads/"},{"title":"搜查官莉娜","url":"/downloads/"},{"title":"新妻LOVELY×CATION(全汉)","url":"/downloads/"},{"title":"时间停止","url":"/downloads/"},{"title":"栏中","url":"/downloads/"},{"title":"毁灭之地的勇者","url":"/downloads/"},{"title":"永恒","url":"/downloads/"},{"title":"洛丽塔","url":"/downloads/"},{"title":"清纯大小姐催眠","url":"/downloads/"},{"title":"爪子小巷小羊","url":"/downloads/"},{"title":"爱与恶魔","url":"/downloads/"},{"title":"特工","url":"/downloads/"},{"title":"犬娘","url":"/downloads/"},{"title":"狂之血 SaDistic BlooD(无码)","url":"/downloads/"},{"title":"狐狸屋部","url":"/downloads/"},{"title":"理想中的父亲","url":"/downloads/"},{"title":"痴汉","url":"/downloads/"},{"title":"痴汉内向女高","url":"/downloads/"},{"title":"社区审查","url":"/downloads/"},{"title":"紫宫迷宫","url":"/downloads/"},{"title":"美少女万华镜1-被诅咒之传说少女","url":"/downloads/"},{"title":"美少女万华镜2.5-献给曾经是少女的你","url":"/downloads/"},{"title":"美少女万华镜3-神明所创造的少女们","url":"/downloads/"},{"title":"美少女万华镜4-罪与罚的少女","url":"/downloads/"},{"title":"美少女万华镜5-理与迷宫的少女","url":"/downloads/"},{"title":"美少女万華鏡 -忘れな草と永遠の少女-","url":"/downloads/"},{"title":"美少女万華鏡異聞 雪おんな","url":"/downloads/"},{"title":"苦主","url":"/downloads/"},{"title":"苦主3","url":"/downloads/"},{"title":"莉可的不可思议差事","url":"/downloads/"},{"title":"萝怀孕","url":"/downloads/"},{"title":"萝莉吸血鬼!~与吸血鬼姐妹的性福生活～","url":"/downloads/"},{"title":"萝莉妹妹非要用","url":"/downloads/"},{"title":"虚拟女孩","url":"/downloads/"},{"title":"表妹","url":"/downloads/"},{"title":"角折魔王エリスの再生譚","url":"/downloads/"},{"title":"触摸","url":"/downloads/"},{"title":"触摸互动","url":"/downloads/"},{"title":"调皮生魂少女","url":"/downloads/"},{"title":"踏ちっ娘☆まいろーど","url":"/downloads/"},{"title":"车万同人","url":"/downloads/"},{"title":"这位小姐，触摸","url":"/downloads/"},{"title":"邻座的女同学","url":"/downloads/"},{"title":"银习的幽世村 Ver1.34官方中文步兵版-PC","url":"/downloads/"},{"title":"驯化雌小鬼","url":"/downloads/"},{"title":"骄傲少女","url":"/downloads/"},{"title":"鬼娘乱舞","url":"/downloads/"},{"title":"魅魔莉莉姆","url":"/downloads/"},{"title":"魔法少女","url":"/downloads/"}];
+  </script>
+  <script>
+  /* search */
+  (function() {
+    var input = document.getElementById('search-input');
+    var results = document.getElementById('search-results');
+    var posts = null;
+    var idx = {};
+
+    input.addEventListener('focus', function() {
+      if (!posts) loadData();
+    });
+
+    input.addEventListener('input', function() {
+      var q = this.value.trim();
+      if (q.length < 2) { results.innerHTML = ''; results.classList.remove('show'); return; }
+      if (!posts) { loadData(function() { doSearch(q); }); return; }
+      doSearch(q);
+    });
+
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.search-box')) results.classList.remove('show');
+    });
+
+    function loadData(cb) {
+      fetch('/search.json')
+        .then(function(r) { return r.json(); })
+        .then(function(json) {
+          posts = json;
+          json.forEach(function(item, i) { idx['p' + i] = { text: (item.title + ' ' + strip(item.content || '')).toLowerCase(), item: item }; });
+          (window.__downloads || []).forEach(function(item, i) {
+            idx['d' + i] = { text: item.title.toLowerCase(), item: item };
+          });
+          if (cb) cb();
+        });
+    }
+
+    function strip(html) {
+      var tmp = document.createElement('div');
+      tmp.innerHTML = html;
+      return tmp.textContent || tmp.innerText || '';
+    }
+
+    function doSearch(q) {
+      q = q.toLowerCase();
+      var hits = [];
+      Object.keys(idx).forEach(function(k) {
+        var score = 0;
+        var pos = idx[k].text.indexOf(q);
+        if (pos !== -1) {
+          score = pos === 0 ? 100 : 100 - pos;
+          hits.push({ idx: k, score: score });
+        }
+      });
+      hits.sort(function(a, b) { return b.score - a.score; });
+      hits = hits.slice(0, 8);
+
+      if (hits.length === 0) {
+        results.innerHTML = '<div class="search-empty">没有找到结果</div>';
+      } else {
+        results.innerHTML = hits.map(function(h) {
+          var entry = idx[h.idx];
+          var item = entry.item;
+          var isDownload = h.idx.charAt(0) === 'd';
+          var sub = isDownload ? '<span class="search-tag">资源下载</span>' : '<span class="search-excerpt">' + excerpt(item.content, q, 80) + '</span>';
+          return '<a class="search-item" href="' + item.url + '">' +
+            '<span class="search-title">' + highlight(item.title, q) + '</span>' + sub +
+          '</a>';
+        }).join('');
+      }
+      results.classList.add('show');
+    }
+
+    function highlight(text, q) {
+      var re = new RegExp('(' + escapeRegExp(q) + ')', 'gi');
+      return text.replace(re, '<mark>$1</mark>');
+    }
+
+    function excerpt(html, q, len) {
+      var text = strip(html);
+      var pos = text.toLowerCase().indexOf(q.toLowerCase());
+      if (pos === -1) pos = 0;
+      var start = Math.max(0, pos - 30);
+      var snippet = text.substring(start, start + len);
+      if (start > 0) snippet = '...' + snippet;
+      if (start + len < text.length) snippet += '...';
+      return highlight(snippet, q);
+    }
+
+    function escapeRegExp(s) {
+      return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+  })();
+  </script>
+
+  <script>
+  /* back to top */
+  (function() {
+    var btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', function() {
+      btn.classList.toggle('show', window.scrollY > 400);
+    });
+    btn.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+  </script>
+
+  <script>
+  /* dark mode toggle：深色为默认，按钮在 dark/light 间切换 */
+  (function() {
+    var btn = document.getElementById('dark-toggle');
+    function notifyGiscus(theme) {
+      var iframe = document.querySelector('.giscus-frame');
+      if (!iframe) return;
+      iframe.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, 'https://giscus.app');
+    }
+    btn.addEventListener('click', function() {
+      var currentlyDark = document.documentElement.getAttribute('data-theme') !== 'light';
+      var next = currentlyDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      window.__theme = next;
+      notifyGiscus(next);
+    });
+  })();
+  </script>
+
+  <script>
+  /* lightbox */
+  (function() {
+    document.addEventListener('click', function(e) {
+      var img = e.target.closest('.post-content img');
+      if (!img || img.closest('a')) return;
+      if (document.querySelector('.lightbox-overlay')) return;
+
+      var overlay = document.createElement('div');
+      overlay.className = 'lightbox-overlay';
+      var clone = document.createElement('img');
+      clone.src = img.src;
+      clone.alt = img.alt || '';
+      clone.className = 'lightbox-img';
+      overlay.appendChild(clone);
+      document.body.appendChild(overlay);
+
+      overlay.addEventListener('click', function() { overlay.remove(); });
+      document.addEventListener('keydown', function esc(e) {
+        if (e.key === 'Escape') { overlay.remove(); document.removeEventListener('keydown', esc); }
+      });
+    });
+  })();
+  </script>
+
+  <script>
+  /* Code + Mermaid — 视频播放器风格放大查看 */
+  (function() {
+    'use strict';
+    var currentViewer = null;
+
+    /* ---- 弹窗 ---- */
+    function showViewer(opts) {
+      if (currentViewer) { currentViewer.remove(); currentViewer = null; }
+      var isMermaid = !!opts.isMermaid;
+
+      var overlay = document.createElement('div');
+      overlay.className = 'code-viewer-overlay';
+
+      var viewer = document.createElement('div');
+      viewer.className = 'code-viewer';
+
+      /* toolbar */
+      var tb = document.createElement('div');
+      tb.className = 'code-viewer-toolbar';
+      var actionsHtml = '<div class="code-viewer-actions">';
+      if (isMermaid && opts.bodyHtml) {
+        actionsHtml += '<button class="code-viewer-btn" data-dl>⬇ 下载图片</button>';
+      } else if (opts.copyText) {
+        actionsHtml += '<button class="code-viewer-btn" data-copy>📋 复制</button>';
+      }
+      actionsHtml += '<button class="code-viewer-close">✕</button></div>';
+      tb.innerHTML = '<span class="code-viewer-title">' +
+        '<span>' + (isMermaid ? '📊' : '&lt;/&gt;') + '</span> ' + opts.title + '</span>' + actionsHtml;
+      viewer.appendChild(tb);
+
+      /* body */
+      var body = document.createElement('div');
+      body.className = 'code-viewer-body' + (isMermaid ? ' mermaid-body' : '');
+      if (isMermaid) {
+        body.innerHTML = opts.bodyHtml;
+      } else {
+        body.innerHTML = '<pre><code>' + escHtml(opts.bodyHtml) + '</code></pre>';
+      }
+      viewer.appendChild(body);
+      overlay.appendChild(viewer);
+      document.body.appendChild(overlay);
+      document.body.style.overflow = 'hidden';
+      currentViewer = overlay;
+
+      /* copy logic */
+      var copyBtn = tb.querySelector('[data-copy]');
+      if (copyBtn && opts.copyText) {
+        copyBtn.addEventListener('click', function() {
+          navigator.clipboard.writeText(opts.copyText).then(function() {
+            copyBtn.textContent = '✅ 已复制';
+            copyBtn.classList.add('copied');
+            setTimeout(function() { copyBtn.textContent = '📋 复制'; copyBtn.classList.remove('copied'); }, 2000);
+          });
+        });
+      }
+
+      /* download image logic */
+      var dlBtn = tb.querySelector('[data-dl]');
+      if (dlBtn && isMermaid && opts.bodyHtml) {
+        dlBtn.addEventListener('click', function() {
+          var svgEl = body.querySelector('svg');
+          if (!svgEl) return;
+          var svgClone = svgEl.cloneNode(true);
+          svgClone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+          var serializer = new XMLSerializer();
+          var svgStr = serializer.serializeToString(svgClone);
+          var blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = (opts.title || '流程图') + '.svg';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          dlBtn.textContent = '✅ 已下载';
+          setTimeout(function() { dlBtn.textContent = '⬇ 下载图片'; }, 2000);
+        });
+      }
+
+      /* close handlers */
+      tb.querySelector('.code-viewer-close').addEventListener('click', closeViewer);
+      overlay.addEventListener('click', function(e) { if (e.target === overlay) closeViewer(); });
+      document.addEventListener('keydown', onEsc);
+    }
+
+    function closeViewer() {
+      if (!currentViewer) return;
+      currentViewer.remove(); currentViewer = null;
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', onEsc);
+    }
+    function onEsc(e) { if (e.key === 'Escape') closeViewer(); }
+
+    function escHtml(s) {
+      return (s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    /* ---- 事件委托：点击 Mermaid 流程图任意位置放大 ---- */
+    document.addEventListener('click', function(e) {
+      var wrap = e.target.closest('.mermaid-container[data-orig]');
+      if (!wrap) return;
+      /* 排除viewer弹窗内的SVG（viewer不在容器内，双保险） */
+      if (e.target.closest('.code-viewer-overlay')) return;
+
+      var origCode = wrap.getAttribute('data-orig');
+      if (!origCode) return;
+      /* 使用 mermaid.render() 获取 SVG 字符串 */
+      if (typeof mermaid !== 'undefined' && mermaid.render) {
+        var uid = 'mermaid-viewer-' + Date.now() + '-' + Math.random().toString(36).slice(2,6);
+        mermaid.render(uid, origCode).then(function(result) {
+          showViewer({ title: '流程图', bodyHtml: result.svg, isMermaid: true });
+        }).catch(function(err) {
+          showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+        });
+      } else if (typeof mermaid !== 'undefined' && mermaid.run) {
+        /* fallback to run() */
+        var tmp = document.createElement('div');
+        tmp.textContent = origCode;
+        mermaid.run({ nodes: [tmp] }).then(function() {
+          showViewer({ title: '流程图', bodyHtml: tmp.innerHTML || origCode, isMermaid: true });
+        }).catch(function() {
+          showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+        });
+      } else {
+        showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+      }
+    });
+
+    /* ---- 初始化：给每个代码块加复制按钮（不加放大遮罩） ---- */
+    var preList = document.querySelectorAll('.post-content figure.highlight td.code pre, .post-content > pre');
+    preList.forEach(function(pre) {
+      if (pre.closest('.code-block-wrap')) return; /* 已包装 */
+      var wrap = document.createElement('div');
+      wrap.className = 'code-block-wrap';
+      pre.parentNode.insertBefore(wrap, pre);
+      wrap.appendChild(pre);
+
+      /* 复制按钮 */
+      var copyBtn = document.createElement('button');
+      copyBtn.className = 'copy-btn';
+      copyBtn.textContent = '复制';
+      copyBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var text = pre.innerText || pre.textContent || '';
+        navigator.clipboard.writeText(text).then(function() {
+          copyBtn.textContent = '已复制';
+          copyBtn.classList.add('copied');
+          setTimeout(function() { copyBtn.textContent = '复制'; copyBtn.classList.remove('copied'); }, 2000);
+        });
+      });
+      wrap.appendChild(copyBtn);
+    });
+
+    /* ---- Mermaid 容器：右上角小展开按钮 ---- */
+    function addMermaidOverlay() {
+      document.querySelectorAll('.mermaid-container[data-orig]:not(.has-overlay)').forEach(function(c) {
+        if (!c.querySelector('svg')) return;
+        c.classList.add('has-overlay');
+        var btn = document.createElement('button');
+        btn.className = 'mermaid-expand-btn';
+        btn.title = '点击放大查看';
+        btn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor"/></svg>';
+        c.appendChild(btn);
+      });
+    }
+    var mo = setInterval(function() {
+      addMermaidOverlay();
+      var left = document.querySelectorAll('.mermaid-container[data-orig]:not(.has-overlay)');
+      var figs = document.querySelectorAll('.post-content figure.highlight.plaintext:not([data-mermaid-rendered])');
+      if (!left.length && !figs.length) clearInterval(mo);
+    }, 300);
+    /* 最多跑 8 秒后自动停止 */
+    setTimeout(function() { if (mo) clearInterval(mo); }, 8000);
+  })();
+  </script>
+
+  <!-- Mermaid 流程图 -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+  (function() {
+    var MERMAID_FONT = '"JetBrains Mono","SF Mono",Menlo,Consolas,"Sarasa Mono SC","Noto Sans Mono CJK SC",monospace';
+
+    /* 与博客主题配色统一的 Mermaid 配置（深色/浅色两套） */
+    function getMermaidConfig(isDark) {
+      var palette = isDark ? {
+        nodeBg: '#182233',
+        nodeBorder: '#3a5a7a',
+        nodeText: '#c7d3e2',
+        line: '#4d7a9a',
+        clusterBg: 'rgba(19,26,37,0.55)',
+        clusterBorder: '#2a3a4f',
+        labelBg: '#131a25',
+        noteBg: '#1a2436',
+        hoverGlow: 'rgba(0,255,156,0.35)',
+        hoverStroke: '#00ff9c'
+      } : {
+        nodeBg: '#ffffff',
+        nodeBorder: '#b8b29c',
+        nodeText: '#33383f',
+        line: '#8a8571',
+        clusterBg: 'rgba(236,234,223,0.6)',
+        clusterBorder: '#c4bfa8',
+        labelBg: '#faf8f1',
+        noteBg: '#f5f3e8',
+        hoverGlow: 'rgba(10,125,74,0.22)',
+        hoverStroke: '#0a7d4a'
+      };
+
+      var themeCSS = [
+        '.flowchart .node rect, .flowchart .node circle, .flowchart .node ellipse, .flowchart .node polygon { stroke-width: 1.4px; }',
+        '.flowchart .node rect { rx: 6px; ry: 6px; }',
+        '.edgePaths path, .flowchart .edgePath path { stroke-width: 1.6px; }',
+        '.edgeLabel { background-color: ' + palette.labelBg + '; border-radius: 4px; padding: 2px 6px; }',
+        '.edgeLabel rect { fill: ' + palette.labelBg + ' !important; rx: 4px; ry: 4px; }',
+        '.edgeLabel p { background-color: ' + palette.labelBg + ' !important; }',
+        '.cluster rect { rx: 8px; ry: 8px; stroke-dasharray: 5 4; }',
+        '.flowchart .node { transition: filter .18s; }',
+        '.flowchart .node:hover rect, .flowchart .node:hover circle, .flowchart .node:hover ellipse, .flowchart .node:hover polygon { stroke: ' + palette.hoverStroke + '; filter: drop-shadow(0 0 6px ' + palette.hoverGlow + '); }'
+      ].join('\n');
+
+      return {
+        startOnLoad: false,
+        theme: 'base',
+        securityLevel: 'loose',
+        fontFamily: MERMAID_FONT,
+        themeVariables: {
+          fontFamily: MERMAID_FONT,
+          fontSize: '14px',
+          primaryColor: palette.nodeBg,
+          primaryTextColor: palette.nodeText,
+          primaryBorderColor: palette.nodeBorder,
+          lineColor: palette.line,
+          textColor: palette.nodeText,
+          mainBkg: palette.nodeBg,
+          nodeBorder: palette.nodeBorder,
+          secondaryColor: isDark ? '#131a25' : '#eceadf',
+          tertiaryColor: isDark ? '#0d1219' : '#f2f0e8',
+          clusterBkg: palette.clusterBg,
+          clusterBorder: palette.clusterBorder,
+          edgeLabelBackground: palette.labelBg,
+          noteBkgColor: palette.noteBg,
+          noteTextColor: palette.nodeText,
+          noteBorderColor: palette.nodeBorder,
+          actorBorder: palette.nodeBorder,
+          actorBkg: palette.nodeBg,
+          actorTextColor: palette.nodeText,
+          signalColor: palette.nodeText,
+          signalTextColor: palette.nodeText,
+          labelTextColor: palette.nodeText
+        },
+        themeCSS: themeCSS,
+        flowchart: {
+          curve: 'basis',
+          htmlLabels: true,
+          padding: 10,
+          nodeSpacing: 45,
+          rankSpacing: 55,
+          useMaxWidth: true
+        }
+      };
+    }
+
+    var isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+    mermaid.initialize(getMermaidConfig(isDark));
+
+    /* 匹配 mermaid 图表的关键词（首行判断） */
+    var MERMAID_RE = /^(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|gantt|pie|erDiagram|journey|gitgraph|mindmap|timeline|zenuml|sankey|xychart|block|packet)/i;
+
+    /**
+     * Hexo 默认高亮插件将 markdown 代码块渲染为：
+     *   <figure class="highlight plaintext">
+     *     <table><tr><td class="code"><pre><span class="line">...</span>...</pre></td></tr></table>
+     * 因此无法通过 code.language-mermaid 选择器定位。
+     * 改为：匹配所有 figure.highlight.plaintext，提取其文本内容并检查首行是否为 mermaid 关键字。
+     */
+    function findMermaidBlocks() {
+      var blocks = [];
+      var figs = document.querySelectorAll('.post-content figure.highlight.plaintext');
+      for (var i = 0; i < figs.length; i++) {
+        var fig = figs[i];
+        if (fig.dataset.mermaidRendered) continue;
+
+        var lines = fig.querySelectorAll('.line');
+        if (!lines.length) continue;
+
+        var code = '';
+        for (var j = 0; j < lines.length; j++) {
+          code += lines[j].textContent + '\n';
+        }
+        code = code.trim();
+
+        /* 只处理首行为 mermaid 关键词的块 */
+        var firstLine = code.split('\n')[0].trim();
+        if (!MERMAID_RE.test(firstLine)) continue;
+
+        blocks.push({ fig: fig, code: code });
+      }
+      return blocks;
+    }
+
+    async function renderMermaid() {
+      var blocks = findMermaidBlocks();
+      for (var i = 0; i < blocks.length; i++) {
+        var fig = blocks[i].fig;
+        var origCode = blocks[i].code;
+        fig.dataset.mermaidRendered = '1';
+
+        var container = document.createElement('div');
+        container.className = 'mermaid-container';
+        container.setAttribute('data-orig', origCode);
+        container.textContent = origCode;
+        fig.parentNode.replaceChild(container, fig);
+
+        try {
+          await mermaid.run({ nodes: [container] });
+        } catch(e) {
+          container.innerHTML = '<pre class="mermaid-error">Mermaid 图表语法错误: ' + e.message + '</pre>';
+          container.removeAttribute('data-orig');
+        }
+      }
+    }
+
+    renderMermaid();
+
+    /* 主题切换时重新渲染 mermaid */
+    var darkToggle = document.getElementById('dark-toggle');
+    if (darkToggle) {
+      darkToggle.addEventListener('click', function() {
+        setTimeout(async function() {
+          var containers = document.querySelectorAll('.mermaid-container[data-orig]');
+          for (var i = 0; i < containers.length; i++) {
+            var el = containers[i];
+            el.removeAttribute('data-processed');
+            el.innerHTML = '';
+            el.textContent = el.getAttribute('data-orig');
+          }
+          var isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+          mermaid.initialize(getMermaidConfig(isDark));
+          if (containers.length > 0) {
+            try { await mermaid.run({ nodes: Array.from(containers) }); } catch(e) {}
+          }
+        }, 150);
+      });
+    }
+  })();
+  </script>
+
+  <script>
+  /* Matrix 字符雨背景：全屏 canvas 垫底，跟随主题色，空闲/隐藏时暂停 */
+  (function() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var cv = document.createElement('canvas');
+    cv.id = 'matrix-bg';
+    cv.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:-1;';
+    cv.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(cv);
+    var ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx) return;
+
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var fontSize = 16, cols, drops;
+    var CHARS = '0123456789abcdef{}[]()<>/\\$#*+=;:constfnlet=>';
+    var fontFamily = getComputedStyle(document.body).fontFamily;
+
+    function resize() {
+      cv.width = innerWidth * dpr;
+      cv.height = innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      cols = Math.ceil(innerWidth / fontSize);
+      drops = [];
+      for (var i = 0; i < cols; i++) drops[i] = Math.random() * -60;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    function themeColors() {
+      var s = getComputedStyle(document.documentElement);
+      var green = s.getPropertyValue('--green').trim() || '#00ff9c';
+      var bg = s.getPropertyValue('--bg').trim() || '#0a0e14';
+      return { green: green, bg: bg };
+    }
+    var colors = themeColors();
+    /* 主题切换时更新颜色 */
+    var toggle = document.getElementById('dark-toggle');
+    if (toggle) toggle.addEventListener('click', function() {
+      setTimeout(function() { colors = themeColors(); }, 50);
+    });
+
+    function hexToRgb(hex) {
+      var m = hex.replace('#', '');
+      if (m.length === 3) m = m[0]+m[0]+m[1]+m[1]+m[2]+m[2];
+      var n = parseInt(m, 16);
+      return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    }
+
+    var running = true, last = 0;
+    function tick(ts) {
+      if (!running) return;
+      /* 限流 ~20fps，字符雨不需要高帧率 */
+      if (ts - last < 50) { requestAnimationFrame(tick); return; }
+      last = ts;
+
+      var rgb = hexToRgb(colors.bg);
+      ctx.fillStyle = 'rgba(' + rgb[0] + ',' + rgb[1] + ',' + rgb[2] + ',0.09)';
+      ctx.fillRect(0, 0, innerWidth, innerHeight);
+      ctx.font = fontSize + 'px ' + fontFamily;
+
+      var g = hexToRgb(colors.green);
+      for (var i = 0; i < cols; i++) {
+        var ch = CHARS[Math.floor(Math.random() * CHARS.length)];
+        /* 头部亮、尾部暗：每列首字符高亮 */
+        var head = Math.random() > 0.96;
+        ctx.fillStyle = 'rgba(' + g[0] + ',' + g[1] + ',' + g[2] + ',' + (head ? 0.9 : 0.45) + ')';
+        ctx.fillText(ch, i * fontSize, drops[i] * fontSize);
+        drops[i]++;
+        if (drops[i] * fontSize > innerHeight && Math.random() > 0.975) drops[i] = 0;
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+
+    document.addEventListener('visibilitychange', function() {
+      if (document.hidden) {
+        running = false;
+      } else if (!running) {
+        running = true;
+        last = 0;
+        requestAnimationFrame(tick);
+      }
+    });
+  })();
+  </script>
+
+  <script>
+  /* 点击字符爆裂动效：终端字形 + 重力 + 淡出，颜色跟随主题主色 */
+  (function() {
+    var cv = document.createElement('canvas');
+    cv.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:9999;';
+    document.body.appendChild(cv);
+    var ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx) return;
+
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    function resize() {
+      cv.width = innerWidth * dpr;
+      cv.height = innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    var GLYPHS = '01<>/#$*{}[];=+';
+    var parts = [];
+    var raf = null;
+    var fontFamily = getComputedStyle(document.body).fontFamily;
+
+    function burst(x, y) {
+      var color = getComputedStyle(document.documentElement)
+        .getPropertyValue('--green').trim() || '#00ff9c';
+      for (var i = 0; i < 16; i++) {
+        var a = Math.random() * Math.PI * 2;
+        var sp = 2 + Math.random() * 5;
+        parts.push({
+          x: x, y: y,
+          vx: Math.cos(a) * sp,
+          vy: Math.sin(a) * sp - 2.5,
+          ch: GLYPHS[Math.floor(Math.random() * GLYPHS.length)],
+          life: 1,
+          size: 11 + Math.random() * 7,
+          color: color
+        });
+      }
+      if (!raf) raf = requestAnimationFrame(tick);
+    }
+
+    function tick() {
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      for (var i = parts.length - 1; i >= 0; i--) {
+        var p = parts[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.22;           /* 重力 */
+        p.vx *= 0.985;
+        p.life -= 0.018;
+        if (p.life <= 0) { parts.splice(i, 1); continue; }
+        ctx.globalAlpha = Math.max(p.life, 0);
+        ctx.fillStyle = p.color;
+        ctx.font = p.size + 'px ' + fontFamily;
+        ctx.fillText(p.ch, p.x, p.y);
+      }
+      ctx.globalAlpha = 1;
+      raf = parts.length ? requestAnimationFrame(tick) : (ctx.clearRect(0, 0, innerWidth, innerHeight), null);
+    }
+
+    document.addEventListener('pointerdown', function(e) {
+      burst(e.clientX, e.clientY);
+    }, { passive: true });
+  })();
+  </script>
+
+  <!-- 访问量统计（counter-api · Vercel KV） -->
+  <script>
+  (function() {
+    /* TODO(一次性): 部署 counter-api 到 Vercel 后，把下面的地址改成实际域名 */
+    var COUNTER_API = 'https://blog-counter-api.vercel.app/api/counter';
+    if (!COUNTER_API) return;
+
+    /* 访客 ID：localStorage 持久化，用于 UV 去重 */
+    var vid = localStorage.getItem('visitor-id');
+    if (!vid) {
+      vid = 'v-' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+      localStorage.setItem('visitor-id', vid);
+    }
+
+    fetch(COUNTER_API, { headers: { 'x-visitor-id': vid } })
+      .then(function(r) { return r.json(); })
+      .then(function(d) {
+        if (d && d.uv != null) document.getElementById('site-uv').textContent = d.uv;
+        if (d && d.pv != null) document.getElementById('site-pv').textContent = d.pv;
+      })
+      .catch(function() { /* 统计不可用时静默，保持 '-' */ });
+  })();
+  </script>
+
+  <script>
+  /* 按 / 聚焦搜索框，Esc 取消焦点（终端式快捷键） */
+  (function() {
+    document.addEventListener('keydown', function(e) {
+      var typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+      if (e.key === '/' && !typing) {
+        e.preventDefault();
+        document.getElementById('search-input').focus();
+      } else if (e.key === 'Escape' && typing) {
+        document.activeElement.blur();
+      }
+    });
+  })();
+  </script>
+</body>
+</html>
