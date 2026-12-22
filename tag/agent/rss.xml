@@ -5,32 +5,37 @@
         <link>https://scottalive.github.io</link>
         <description>编程笔记 &amp; 资料分享</description>
         <language>zh-CN</language>
-        <pubDate>Sat, 12 Sep 2026 02:30:00 +0800</pubDate>
-        <lastBuildDate>Sat, 12 Sep 2026 02:30:00 +0800</lastBuildDate>
+        <pubDate>Tue, 22 Dec 2026 12:00:00 +0800</pubDate>
+        <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0800</lastBuildDate>
         <category>AI日报</category>
         <category>AI</category>
         <category>GitHub热门</category>
         <category>人工智能</category>
         <category>技术趋势</category>
-        <category>Kubernetes</category>
-        <category>k8s</category>
-        <category>kubeconfig</category>
-        <category>kubectl</category>
-        <category>Context</category>
-        <category>DevOps</category>
         <category>原则</category>
         <category>个人详情</category>
         <category>个人分享</category>
         <category>坏习惯</category>
+        <category>Kubernetes</category>
+        <category>k8s</category>
         <category>容器编排</category>
+        <category>DevOps</category>
         <category>运维</category>
+        <category>kubeconfig</category>
+        <category>kubectl</category>
+        <category>Context</category>
+        <category>Helm</category>
+        <category>学习计划</category>
         <category>OpenSRE</category>
         <category>Grafana</category>
         <category>SRE</category>
         <category>可观测性</category>
-        <category>心理学知识</category>
-        <category>Helm</category>
-        <category>学习计划</category>
+        <category>网络安全</category>
+        <category>SQL注入</category>
+        <category>XSS</category>
+        <category>CSRF</category>
+        <category>DDoS</category>
+        <category>渗透测试</category>
         <category>GPT-5.5</category>
         <category>OpenAI</category>
         <category>Codex</category>
@@ -46,18 +51,17 @@
         <category>编程助手</category>
         <category>DeepSeek</category>
         <category>Harness</category>
+        <category>DSH</category>
         <category>插件</category>
         <category>安装教程</category>
         <category>Hermes</category>
-        <category>v0.17</category>
-        <category>v0.20</category>
-        <category>语音交互</category>
-        <category>A2A</category>
-        <category>Webhook</category>
         <category>NousResearch</category>
         <category>进阶</category>
         <category>配置</category>
         <category>高阶</category>
+        <category>语音交互</category>
+        <category>A2A</category>
+        <category>Webhook</category>
         <category>LLM</category>
         <category>RAG</category>
         <category>知识库</category>
@@ -67,34 +71,230 @@
         <category>工作流</category>
         <category>OpenClaw</category>
         <category>网关</category>
-        <category>AI运维</category>
         <category>故障排查</category>
+        <category>AI运维</category>
         <category>根因分析</category>
         <category>SSE</category>
         <category>HTTP</category>
+        <category>心理学知识</category>
+        <category>阿德勒心理学</category>
+        <category>自卑与超越</category>
         <category>WorkBuddy</category>
         <category>腾讯</category>
         <category>办公自动化</category>
         <category>AI工具</category>
-        <category>阿德勒心理学</category>
-        <category>自卑与超越</category>
-        <category>网络安全</category>
-        <category>SQL注入</category>
-        <category>XSS</category>
-        <category>CSRF</category>
-        <category>DDoS</category>
-        <category>渗透测试</category>
-        <category>力扣算法题</category>
-        <category>算法</category>
-        <category>动态规划</category>
         <category>JavaSE</category>
         <category>Java开发面试题</category>
-        <category>Spring</category>
         <category>SpringBoot</category>
+        <category>力扣算法题</category>
+        <category>Spring</category>
+        <category>算法</category>
+        <category>动态规划</category>
         <category>接口开发</category>
         <category>开发注意事项</category>
         <category>微服务</category>
         <category>python</category>
+        <item>
+            <guid isPermalink="true">https://scottalive.github.io/computer-science/ai-tools/DSH-%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</guid>
+            <title>DSH 安装与使用指南（2026 最新版）</title>
+            <link>https://scottalive.github.io/computer-science/ai-tools/DSH-%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</link>
+            <category>AI</category>
+            <category>开发工具</category>
+            <category>Agent</category>
+            <category>DeepSeek</category>
+            <category>Harness</category>
+            <category>DSH</category>
+            <category>插件</category>
+            <category>安装教程</category>
+            <pubDate>Tue, 22 Dec 2026 12:00:00 +0800</pubDate>
+            <description><![CDATA[ &lt;p&gt;&lt;img src=&#34;/images/deepseek-harness/og-image.png&#34; alt=&#34;DeepSeek Harness 封面&#34;&gt;&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;DSH&lt;/strong&gt; 即 &lt;strong&gt;DeepSeek Harness&lt;/strong&gt;（&lt;code&gt;dsh&lt;/code&gt;），DeepSeek 官方开源的 Agent 框架。本文对应 &lt;strong&gt;2026-12 的最新版本&lt;/strong&gt;（约 v0.3.0-rc，迭代很快）；2026-08 那版开发者预览的教程见《DeepSeek Harness 安装与使用指南》。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;一句话记住它：&lt;strong&gt;模型是大脑，Harness 是身体&lt;/strong&gt;。DeepSeek 把 Agent 拆成 &lt;code&gt;Agent = Model + Harness&lt;/code&gt;——模型负责思考，Harness 负责工具调用、文件读写、命令执行、记忆、调度、UI。而 DSH 最特别的一点：&lt;strong&gt;身体的每一块都是插件，可自由拆卸替换，纯配置就能拼出你要的 Agent&lt;/strong&gt;。&lt;/p&gt;
+&lt;span id=&#34;more&#34;&gt;&lt;/span&gt;
+
+&lt;h2 id=&#34;一、DSH-是什么&#34;&gt;&lt;a href=&#34;#一、DSH-是什么&#34; class=&#34;headerlink&#34; title=&#34;一、DSH 是什么&#34;&gt;&lt;/a&gt;一、DSH 是什么&lt;/h2&gt;&lt;p&gt;DSH 是一个「一切皆插件（Everything is a Plugin）」的开源 Agent 框架，MIT 许可证、TypeScript 编写，内核由 &lt;a href=&#34;https://github.com/cordiverse/cordis&#34;&gt;Cordis&lt;/a&gt; 插件系统驱动。一个二进制 &lt;code&gt;dsh&lt;/code&gt; 同时启动 Web UI、TUI、Headless、SDK 四种界面：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;/images/dsh/dsh-architecture.svg&#34; alt=&#34;DSH 架构&#34;&gt;&lt;/p&gt;
+&lt;p&gt;相比 8 月预览版，这一版最大的变化是&lt;strong&gt;门槛更低&lt;/strong&gt;：Node 22 已不再支持（现在要求 24&amp;#x2F;26），但新增了桌面端、Python SDK、Ollama 三种&lt;strong&gt;免 Node&lt;/strong&gt; 的安装方式，CLI 也从「必须先学会 profile」变得更友好（&lt;code&gt;dsh doctor&lt;/code&gt; 一键体检、&lt;code&gt;-p&lt;/code&gt; 简写、TUI 默认启动）。&lt;/p&gt;
+&lt;h2 id=&#34;二、环境要求&#34;&gt;&lt;a href=&#34;#二、环境要求&#34; class=&#34;headerlink&#34; title=&#34;二、环境要求&#34;&gt;&lt;/a&gt;二、环境要求&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;项目&lt;/th&gt;
+&lt;th&gt;要求&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Node.js&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;^24.22.3&lt;/code&gt; 或 &lt;code&gt;&amp;gt;=26.13.1&lt;/code&gt;（Node 22 已不支持）&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;免 Node 替代&lt;/td&gt;
+&lt;td&gt;Python SDK &amp;#x2F; 桌面端 &amp;#x2F; Ollama&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;API Key&lt;/td&gt;
+&lt;td&gt;&lt;a href=&#34;https://platform.deepseek.com/&#34;&gt;platform.deepseek.com&lt;/a&gt; 申请，或使用兼容端点&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;系统&lt;/td&gt;
+&lt;td&gt;Linux &amp;#x2F; macOS &amp;#x2F; Windows 均可&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;blockquote&gt;
+&lt;p&gt;只跑 Python SDK 或桌面端时，完全不需要装 Node.js。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;三、安装（六种方式）&#34;&gt;&lt;a href=&#34;#三、安装（六种方式）&#34; class=&#34;headerlink&#34; title=&#34;三、安装（六种方式）&#34;&gt;&lt;/a&gt;三、安装（六种方式）&lt;/h2&gt;&lt;p&gt;先看决策图，按需选择：&lt;/p&gt;
+&lt;figure class=&#34;highlight plaintext&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;flowchart TD&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    A[要装 DSH] --&amp;gt; B&amp;#123;装 Node 24 / 26 了吗?&amp;#125;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    B -- 是 --&amp;gt; C[npx 临时 / npm 全局 / 源码构建]&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    B -- 否 --&amp;gt; D[桌面端 / pip SDK / Ollama]&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;方式&lt;/th&gt;
+&lt;th&gt;命令&lt;/th&gt;
+&lt;th&gt;适合谁&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;① npx 临时启动&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;npx @deepseek-ai/dsh web&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;想最快尝鲜，不装全局&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;② npm 全局&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;npm install -g @deepseek-ai/dsh&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;长期使用，之后任意目录敲 &lt;code&gt;dsh&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;③ Python SDK&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;pip install deepseek-harness-sdk&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;免 Node，附带原生运行时 + &lt;code&gt;dsh&lt;/code&gt; 命令&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;④ Ollama&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;ollama launch dsh&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;已有 Ollama，一键拉起&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;⑤ 桌面端&lt;/td&gt;
+&lt;td&gt;官网下载 &lt;code&gt;.exe&lt;/code&gt; &amp;#x2F; &lt;code&gt;.dmg&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;完全不想碰命令行&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;⑥ 源码构建&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;git clone&lt;/code&gt; 后 &lt;code&gt;pnpm install &amp;amp;&amp;amp; pnpm run build&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;二次开发 &amp;#x2F; 贡献&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;装完先验证：&lt;/p&gt;
+&lt;figure class=&#34;highlight bash&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;dsh --version      &lt;span class=&#34;comment&#34;&gt;# 或 npx @deepseek-ai/dsh --version&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh doctor         &lt;span class=&#34;comment&#34;&gt;# 一键体检：环境、Node 版本、插件、MCP 连接&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;blockquote&gt;
+&lt;p&gt;⚠️ 项目迭代很快（当前约 0.3.0-rc），升级前留意 changelog，可能发生破坏性变更。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id=&#34;四、配置与快速上手&#34;&gt;&lt;a href=&#34;#四、配置与快速上手&#34; class=&#34;headerlink&#34; title=&#34;四、配置与快速上手&#34;&gt;&lt;/a&gt;四、配置与快速上手&lt;/h2&gt;&lt;p&gt;DSH 的模型凭据走环境变量，比旧版更直接：&lt;/p&gt;
+&lt;figure class=&#34;highlight bash&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;built_in&#34;&gt;export&lt;/span&gt; DEEPSEEK_API_KEY=&lt;span class=&#34;string&#34;&gt;&amp;quot;sk-...&amp;quot;&lt;/span&gt;       &lt;span class=&#34;comment&#34;&gt;# DeepSeek 官方 key&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;built_in&#34;&gt;export&lt;/span&gt; DEEPSEEK_BASE_URL=&lt;span class=&#34;string&#34;&gt;&amp;quot;https://...&amp;quot;&lt;/span&gt; &lt;span class=&#34;comment&#34;&gt;# 可选：兼容代理 / 自建端点&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;h3 id=&#34;第-1-步：启动&#34;&gt;&lt;a href=&#34;#第-1-步：启动&#34; class=&#34;headerlink&#34; title=&#34;第 1 步：启动&#34;&gt;&lt;/a&gt;第 1 步：启动&lt;/h3&gt;&lt;figure class=&#34;highlight bash&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;dsh web    &lt;span class=&#34;comment&#34;&gt;# 浏览器仪表盘，默认 http://127.0.0.1:3080&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;h3 id=&#34;第-2-步：配置模型&#34;&gt;&lt;a href=&#34;#第-2-步：配置模型&#34; class=&#34;headerlink&#34; title=&#34;第 2 步：配置模型&#34;&gt;&lt;/a&gt;第 2 步：配置模型&lt;/h3&gt;&lt;p&gt;打开 &lt;strong&gt;设置 → 模型&lt;/strong&gt;，选提供方（DeepSeek 官方 &amp;#x2F; 百度千帆 &amp;#x2F; 火山方舟 &amp;#x2F; SiliconFlow &amp;#x2F; Ollama 等兼容 OpenAI、Anthropic 协议的接口），填 API Key 保存。密钥&lt;strong&gt;只写不读&lt;/strong&gt;，保存后页面只显示脱敏描述符。&lt;/p&gt;
+&lt;h3 id=&#34;第-3-步：选择工作区&#34;&gt;&lt;a href=&#34;#第-3-步：选择工作区&#34; class=&#34;headerlink&#34; title=&#34;第 3 步：选择工作区&#34;&gt;&lt;/a&gt;第 3 步：选择工作区&lt;/h3&gt;&lt;p&gt;点「选择工作区」，添加并选中你的&lt;strong&gt;项目目录&lt;/strong&gt;。建议用独立目录，别选整个家目录或盘符。&lt;strong&gt;选中工作区前输入框不可用&lt;/strong&gt;——先选目录再聊。&lt;/p&gt;
+&lt;h3 id=&#34;第-4-步：跑第一个任务&#34;&gt;&lt;a href=&#34;#第-4-步：跑第一个任务&#34; class=&#34;headerlink&#34; title=&#34;第 4 步：跑第一个任务&#34;&gt;&lt;/a&gt;第 4 步：跑第一个任务&lt;/h3&gt;&lt;p&gt;发一句：&lt;/p&gt;
+&lt;figure class=&#34;highlight text&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;Summarize this repository and identify its main packages.&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;p&gt;Agent 会自动检索文件、执行命令、规划并委派；涉及写入&amp;#x2F;执行的操作会先弹审批。主循环如下：&lt;/p&gt;
+&lt;figure class=&#34;highlight plaintext&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;sequenceDiagram&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    participant U as 用户&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    participant A as Agent 主循环&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    participant T as 工具（文件/Shell/检索）&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    participant P as 权限审批&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    A-&amp;gt;&amp;gt;A: 规划任务&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    loop 思考→行动→观察&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;        A-&amp;gt;&amp;gt;T: 调用工具&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;        T--&amp;gt;&amp;gt;A: 结果&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;        alt 需要审批的操作&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;            A-&amp;gt;&amp;gt;P: 请求审批&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;            P--&amp;gt;&amp;gt;U: 询问用户&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;            U--&amp;gt;&amp;gt;P: 允许/拒绝&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;            P--&amp;gt;&amp;gt;A: 放行&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;        end&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    end&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    A--&amp;gt;&amp;gt;U: 最终答案&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;h2 id=&#34;五、运行模式与命令&#34;&gt;&lt;a href=&#34;#五、运行模式与命令&#34; class=&#34;headerlink&#34; title=&#34;五、运行模式与命令&#34;&gt;&lt;/a&gt;五、运行模式与命令&lt;/h2&gt;&lt;p&gt;&lt;code&gt;dsh&lt;/code&gt; 是启动 &lt;strong&gt;profile&lt;/strong&gt; 的命令。一个 profile &amp;#x3D; 一组插件组合包 + 你自己的覆盖配置。六个内置 profile：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;/images/dsh/dsh-modes.svg&#34; alt=&#34;DSH 运行模式&#34;&gt;&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;模式&lt;/th&gt;
+&lt;th&gt;命令&lt;/th&gt;
+&lt;th&gt;说明&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;Web UI&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;dsh web&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;浏览器仪表盘，日常主力&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;TUI&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;dsh&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;终端全屏会话，&lt;code&gt;dsh --resume &amp;lt;id&amp;gt;&lt;/code&gt; 恢复&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Headless&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;dsh --profile headless &amp;quot;任务&amp;quot;&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;一次性任务，打印结果即退出（CI&amp;#x2F;脚本）&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;SDK&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;dsh --profile sdk&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;嵌进 Python &amp;#x2F; TS 应用&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;极简 SDK&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;dsh --profile sdk-minimal&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;双工具，模型基准测试&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;ACP&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;dsh --profile acp&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;供外部 Agent 客户端接入&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt;常用命令速查：&lt;/p&gt;
+&lt;figure class=&#34;highlight bash&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;dsh web                              &lt;span class=&#34;comment&#34;&gt;# 启动 Web UI&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh                                  &lt;span class=&#34;comment&#34;&gt;# 启动 TUI&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh -p &lt;span class=&#34;string&#34;&gt;&amp;quot;run the tests&amp;quot;&lt;/span&gt;               &lt;span class=&#34;comment&#34;&gt;# headless 一次性任务（-p 简写）&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh --profile web --port 8080        &lt;span class=&#34;comment&#34;&gt;# 指定端口&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh --profile web --&lt;span class=&#34;built_in&#34;&gt;help&lt;/span&gt;             &lt;span class=&#34;comment&#34;&gt;# 查看 web 应用的帮助&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh doctor                           &lt;span class=&#34;comment&#34;&gt;# 环境体检&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh plugin --profile web list        &lt;span class=&#34;comment&#34;&gt;# 查看插件（add / remove 增删）&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;dsh --profile web --dump-config      &lt;span class=&#34;comment&#34;&gt;# 打印最终生效配置&lt;/span&gt;&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;p&gt;配置是分层叠加的（下层被上层覆盖）：&lt;/p&gt;
+&lt;figure class=&#34;highlight plaintext&#34;&gt;&lt;table&gt;&lt;tr&gt;&lt;td class=&#34;code&#34;&gt;&lt;pre&gt;&lt;span class=&#34;line&#34;&gt;flowchart TD&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    A[空根配置] --&amp;gt; B[profile 组合包 patch]&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    B --&amp;gt; C[profile 自身 cordis.patch.yml]&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    C --&amp;gt; D[$DSH_HOME/cordis.patch.yml]&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    D --&amp;gt; E[--patch 指定覆盖层]&lt;/span&gt;&lt;br&gt;&lt;span class=&#34;line&#34;&gt;    E --&amp;gt; F[最终生效配置]&lt;/span&gt;&lt;br&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/figure&gt;
+
+&lt;h2 id=&#34;六、插件生态&#34;&gt;&lt;a href=&#34;#六、插件生态&#34; class=&#34;headerlink&#34; title=&#34;六、插件生态&#34;&gt;&lt;/a&gt;六、插件生态&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;社区插件打上 &lt;a href=&#34;https://github.com/topics/dsh-plugin&#34;&gt;&lt;code&gt;dsh-plugin&lt;/code&gt;&lt;/a&gt; 话题即可被发现，社区市场已收录 &lt;strong&gt;3,100+ 个插件&lt;/strong&gt;；&lt;/li&gt;
+&lt;li&gt;在 profile 里用 &lt;code&gt;dsh plugin --profile &amp;lt;name&amp;gt; add/remove&lt;/code&gt; 安装卸载；&lt;/li&gt;
+&lt;li&gt;官方组合包：&lt;code&gt;@deepseek-ai/dsh-base&lt;/code&gt;、&lt;code&gt;@deepseek-ai/dsh-web-app&lt;/code&gt;、&lt;code&gt;@deepseek-ai/dsh-headless&lt;/code&gt;。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;七、常见问题排查&#34;&gt;&lt;a href=&#34;#七、常见问题排查&#34; class=&#34;headerlink&#34; title=&#34;七、常见问题排查&#34;&gt;&lt;/a&gt;七、常见问题排查&lt;/h2&gt;&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;现象&lt;/th&gt;
+&lt;th&gt;处理&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;&lt;tr&gt;
+&lt;td&gt;启动报 Node 版本过低&lt;/td&gt;
+&lt;td&gt;升到 Node 24&amp;#x2F;26，或改用 Python SDK &amp;#x2F; 桌面端&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;MISSING_CREDENTIAL&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;在模型页存密钥，或补 &lt;code&gt;DEEPSEEK_API_KEY&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;模型列表返回 401&lt;/td&gt;
+&lt;td&gt;检查 key；某些端点不提供 &lt;code&gt;GET /models&lt;/code&gt;，手动输入模型名&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;网关拒绝每个请求&lt;/td&gt;
+&lt;td&gt;请求形状与 OpenAI 不同，在路由加兼容配置&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;只有推理模型失败&lt;/td&gt;
+&lt;td&gt;系统提示词以 &lt;code&gt;developer&lt;/code&gt; 角色被拒，关掉 &lt;code&gt;supportsDeveloperRole&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;h2 id=&#34;八、总结&#34;&gt;&lt;a href=&#34;#八、总结&#34; class=&#34;headerlink&#34; title=&#34;八、总结&#34;&gt;&lt;/a&gt;八、总结&lt;/h2&gt;&lt;p&gt;DSH 是目前少见的「全组件可替换」开源 Agent 框架：MIT、无遥测、模型无关、配置即定制。相比 8 月预览版，安装门槛大幅降低（桌面端 &amp;#x2F; Python SDK &amp;#x2F; Ollama 均免 Node），CLI 也更友好（&lt;code&gt;dsh doctor&lt;/code&gt;、&lt;code&gt;-p&lt;/code&gt; 简写、TUI 默认启动）。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;上手四步：&lt;/strong&gt; 装 Node 24+（或跳过）→ &lt;code&gt;dsh web&lt;/code&gt; → 填 key、选工作区 → 开聊。&lt;/p&gt;
+&lt;h3 id=&#34;相关资源&#34;&gt;&lt;a href=&#34;#相关资源&#34; class=&#34;headerlink&#34; title=&#34;相关资源&#34;&gt;&lt;/a&gt;相关资源&lt;/h3&gt;&lt;ul&gt;
+&lt;li&gt;官网：&lt;a href=&#34;https://www.deepseek.com/harness/&#34;&gt;https://www.deepseek.com/harness/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;GitHub：&lt;a href=&#34;https://github.com/deepseek-ai/deepseek-harness&#34;&gt;https://github.com/deepseek-ai/deepseek-harness&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;官方文档：&lt;a href=&#34;https://deepseek-harness.github.io/deepseek-harness/&#34;&gt;https://deepseek-harness.github.io/deepseek-harness/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;插件社区：&lt;a href=&#34;https://github.com/topics/dsh-plugin&#34;&gt;https://github.com/topics/dsh-plugin&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+ ]]></description>
+        </item>
         <item>
             <guid isPermalink="true">https://scottalive.github.io/computer-science/ai-tools/LangGraph-1.2-%E5%AE%89%E8%A3%85%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/</guid>
             <title>LangGraph 1.2 安装与使用指南 —— 从状态图到生产级有状态 Agent</title>
@@ -1739,7 +1939,6 @@
             <category>Agent</category>
             <category>自动化</category>
             <category>Hermes</category>
-            <category>v0.20</category>
             <category>语音交互</category>
             <category>A2A</category>
             <category>Webhook</category>
@@ -1951,7 +2150,6 @@
             <category>Agent</category>
             <category>自动化</category>
             <category>Hermes</category>
-            <category>v0.17</category>
             <pubDate>Sun, 21 Jun 2026 20:14:00 +0800</pubDate>
             <description><![CDATA[ &lt;p&gt;&lt;img src=&#34;/images/hermes-agent/og-image.png&#34;&gt;&lt;/p&gt;
 &lt;blockquote&gt;

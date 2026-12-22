@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%230a0e14'/%3E%3Ctext x='18' y='68' font-size='52' fill='%2300ff9c' font-family='monospace'%3E%26gt;_%3C/text%3E%3C/svg%3E">
-  <title>沉鱼的博客</title>
+  <title>DSH 安装与使用指南（2026 最新版） | 沉鱼的博客</title>
   
-  <meta name="description" content="编程笔记 &amp; 资料分享">
-  <meta property="og:type" content="website">
+  <meta name="description" content="DSH 即 DeepSeek Harness（dsh），DeepSeek 官方开源的 Agent 框架。本文对应 2026-12 的最新版本（约 v0.3.0-rc，迭代很快）；2026-08 那版开发者预览的教程见《DeepSeek Harness 安装与使用指南》。 一句话记住它：模型是大脑，Harness 是身体">
+  <meta property="og:type" content="article">
   <meta property="og:site_name" content="沉鱼的博客">
-  <meta property="og:title" content="沉鱼的博客">
-  <meta property="og:description" content="编程笔记 &amp; 资料分享">
-  <meta property="og:url" content="https://scottalive.github.io/tags/v0-17/index.html">
+  <meta property="og:title" content="DSH 安装与使用指南（2026 最新版） | 沉鱼的博客">
+  <meta property="og:description" content="DSH 即 DeepSeek Harness（dsh），DeepSeek 官方开源的 Agent 框架。本文对应 2026-12 的最新版本（约 v0.3.0-rc，迭代很快）；2026-08 那版开发者预览的教程见《DeepSeek Harness 安装与使用指南》。 一句话记住它：模型是大脑，Harness 是身体">
+  <meta property="og:url" content="https://scottalive.github.io/computer-science/ai-tools/DSH-安装与使用指南/">
   <meta property="og:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="沉鱼的博客">
-  <meta name="twitter:description" content="编程笔记 &amp; 资料分享">
+  <meta name="twitter:title" content="DSH 安装与使用指南（2026 最新版） | 沉鱼的博客">
+  <meta name="twitter:description" content="DSH 即 DeepSeek Harness（dsh），DeepSeek 官方开源的 Agent 框架。本文对应 2026-12 的最新版本（约 v0.3.0-rc，迭代很快）；2026-08 那版开发者预览的教程见《DeepSeek Harness 安装与使用指南》。 一句话记住它：模型是大脑，Harness 是身体">
   <meta name="twitter:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
   <link rel="alternate" type="application/atom+xml" title="沉鱼的博客" href="/atom.xml">
   <link rel="stylesheet" href="/css/style.css?v=202607190200">
@@ -54,41 +54,308 @@
 
   <main class="site-main">
     <div class="container">
-      <!-- 标签详情 -->
-<section class="page-hero">
-  <div class="term">
-    <div class="term-bar">
-      <span class="term-dots"></span>
-      <span class="term-title">~/blog/tags/v0.17 — zsh</span>
+      <!-- 文章详情页 -->
+
+
+
+<article class="post-full">
+  <header class="post-header">
+    <div class="post-path">
+      <a href="/">~</a>/<a href="/archives">posts</a>/<span class="pd">computer-science/ai-tools/DSH-安装与使用指南.md</span>
     </div>
-    <div class="term-body">
-      <div class="tl"><span class="ps">~ $</span> grep -r "<span class="pd">v0.17</span>" posts/ -l</div>
-      <div class="page-hero-stats"><span><strong>1</strong> matches</span></div>
+    <h1 class="post-title">DSH 安装与使用指南（2026 最新版）</h1>
+    <div class="post-meta">
+      <span>2026-12-22 12:00</span>
+      <span>1559 字 · 约 6 分钟</span>
+      
+        
+        <a class="bkt" href="/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/">计算机科学</a>
+        
+        <a class="bkt" href="/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6/AI%E5%B7%A5%E5%85%B7/">AI工具</a>
+        
+      
+      
+        
+        <a class="bkt cyan" href="/tags/AI/">#AI</a>
+        
+        <a class="bkt cyan" href="/tags/%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7/">#开发工具</a>
+        
+        <a class="bkt cyan" href="/tags/Agent/">#Agent</a>
+        
+        <a class="bkt cyan" href="/tags/DeepSeek/">#DeepSeek</a>
+        
+        <a class="bkt cyan" href="/tags/Harness/">#Harness</a>
+        
+        <a class="bkt cyan" href="/tags/DSH/">#DSH</a>
+        
+        <a class="bkt cyan" href="/tags/%E6%8F%92%E4%BB%B6/">#插件</a>
+        
+        <a class="bkt cyan" href="/tags/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B/">#安装教程</a>
+        
+      
     </div>
+  </header>
+
+  
+  <details class="toc-wrap" open>
+    <summary class="toc-title">目录</summary>
+    <nav class="toc">
+      
+      <a class="toc-level-2" href="#一dsh-是什么">一、DSH 是什么</a>
+      
+      <a class="toc-level-2" href="#二环境要求">二、环境要求</a>
+      
+      <a class="toc-level-2" href="#三安装六种方式">三、安装（六种方式）</a>
+      
+      <a class="toc-level-2" href="#四配置与快速上手">四、配置与快速上手</a>
+      
+      <a class="toc-level-3" href="#第-1-步启动">第 1 步：启动</a>
+      
+      <a class="toc-level-3" href="#第-2-步配置模型">第 2 步：配置模型</a>
+      
+      <a class="toc-level-3" href="#第-3-步选择工作区">第 3 步：选择工作区</a>
+      
+      <a class="toc-level-3" href="#第-4-步跑第一个任务">第 4 步：跑第一个任务</a>
+      
+      <a class="toc-level-2" href="#五运行模式与命令">五、运行模式与命令</a>
+      
+      <a class="toc-level-2" href="#六插件生态">六、插件生态</a>
+      
+      <a class="toc-level-2" href="#七常见问题排查">七、常见问题排查</a>
+      
+      <a class="toc-level-2" href="#八总结">八、总结</a>
+      
+      <a class="toc-level-3" href="#相关资源">相关资源</a>
+      
+    </nav>
+  </details>
+  
+
+  <div class="post-content">
+    <p><img src="/images/deepseek-harness/og-image.png" alt="DeepSeek Harness 封面"></p>
+<blockquote>
+<p><strong>DSH</strong> 即 <strong>DeepSeek Harness</strong>（<code>dsh</code>），DeepSeek 官方开源的 Agent 框架。本文对应 <strong>2026-12 的最新版本</strong>（约 v0.3.0-rc，迭代很快）；2026-08 那版开发者预览的教程见《DeepSeek Harness 安装与使用指南》。</p>
+</blockquote>
+<p>一句话记住它：<strong>模型是大脑，Harness 是身体</strong>。DeepSeek 把 Agent 拆成 <code>Agent = Model + Harness</code>——模型负责思考，Harness 负责工具调用、文件读写、命令执行、记忆、调度、UI。而 DSH 最特别的一点：<strong>身体的每一块都是插件，可自由拆卸替换，纯配置就能拼出你要的 Agent</strong>。</p>
+<span id="more"></span>
+
+<h2 id="一dsh-是什么"><a href="#一、DSH-是什么" class="headerlink" title="一、DSH 是什么"></a>一、DSH 是什么</h2><p>DSH 是一个「一切皆插件（Everything is a Plugin）」的开源 Agent 框架，MIT 许可证、TypeScript 编写，内核由 <a target="_blank" rel="noopener" href="https://github.com/cordiverse/cordis">Cordis</a> 插件系统驱动。一个二进制 <code>dsh</code> 同时启动 Web UI、TUI、Headless、SDK 四种界面：</p>
+<p><img src="/images/dsh/dsh-architecture.svg" alt="DSH 架构"></p>
+<p>相比 8 月预览版，这一版最大的变化是<strong>门槛更低</strong>：Node 22 已不再支持（现在要求 24&#x2F;26），但新增了桌面端、Python SDK、Ollama 三种<strong>免 Node</strong> 的安装方式，CLI 也从「必须先学会 profile」变得更友好（<code>dsh doctor</code> 一键体检、<code>-p</code> 简写、TUI 默认启动）。</p>
+<h2 id="二环境要求"><a href="#二、环境要求" class="headerlink" title="二、环境要求"></a>二、环境要求</h2><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>要求</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Node.js</td>
+<td><code>^24.22.3</code> 或 <code>&gt;=26.13.1</code>（Node 22 已不支持）</td>
+</tr>
+<tr>
+<td>免 Node 替代</td>
+<td>Python SDK &#x2F; 桌面端 &#x2F; Ollama</td>
+</tr>
+<tr>
+<td>API Key</td>
+<td><a target="_blank" rel="noopener" href="https://platform.deepseek.com/">platform.deepseek.com</a> 申请，或使用兼容端点</td>
+</tr>
+<tr>
+<td>系统</td>
+<td>Linux &#x2F; macOS &#x2F; Windows 均可</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>只跑 Python SDK 或桌面端时，完全不需要装 Node.js。</p>
+</blockquote>
+<h2 id="三安装六种方式"><a href="#三、安装（六种方式）" class="headerlink" title="三、安装（六种方式）"></a>三、安装（六种方式）</h2><p>先看决策图，按需选择：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">flowchart TD</span><br><span class="line">    A[要装 DSH] --&gt; B&#123;装 Node 24 / 26 了吗?&#125;</span><br><span class="line">    B -- 是 --&gt; C[npx 临时 / npm 全局 / 源码构建]</span><br><span class="line">    B -- 否 --&gt; D[桌面端 / pip SDK / Ollama]</span><br></pre></td></tr></table></figure>
+
+<table>
+<thead>
+<tr>
+<th>方式</th>
+<th>命令</th>
+<th>适合谁</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>① npx 临时启动</td>
+<td><code>npx @deepseek-ai/dsh web</code></td>
+<td>想最快尝鲜，不装全局</td>
+</tr>
+<tr>
+<td>② npm 全局</td>
+<td><code>npm install -g @deepseek-ai/dsh</code></td>
+<td>长期使用，之后任意目录敲 <code>dsh</code></td>
+</tr>
+<tr>
+<td>③ Python SDK</td>
+<td><code>pip install deepseek-harness-sdk</code></td>
+<td>免 Node，附带原生运行时 + <code>dsh</code> 命令</td>
+</tr>
+<tr>
+<td>④ Ollama</td>
+<td><code>ollama launch dsh</code></td>
+<td>已有 Ollama，一键拉起</td>
+</tr>
+<tr>
+<td>⑤ 桌面端</td>
+<td>官网下载 <code>.exe</code> &#x2F; <code>.dmg</code></td>
+<td>完全不想碰命令行</td>
+</tr>
+<tr>
+<td>⑥ 源码构建</td>
+<td><code>git clone</code> 后 <code>pnpm install &amp;&amp; pnpm run build</code></td>
+<td>二次开发 &#x2F; 贡献</td>
+</tr>
+</tbody></table>
+<p>装完先验证：</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">dsh --version      <span class="comment"># 或 npx @deepseek-ai/dsh --version</span></span><br><span class="line">dsh doctor         <span class="comment"># 一键体检：环境、Node 版本、插件、MCP 连接</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>⚠️ 项目迭代很快（当前约 0.3.0-rc），升级前留意 changelog，可能发生破坏性变更。</p>
+</blockquote>
+<h2 id="四配置与快速上手"><a href="#四、配置与快速上手" class="headerlink" title="四、配置与快速上手"></a>四、配置与快速上手</h2><p>DSH 的模型凭据走环境变量，比旧版更直接：</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">export</span> DEEPSEEK_API_KEY=<span class="string">&quot;sk-...&quot;</span>       <span class="comment"># DeepSeek 官方 key</span></span><br><span class="line"><span class="built_in">export</span> DEEPSEEK_BASE_URL=<span class="string">&quot;https://...&quot;</span> <span class="comment"># 可选：兼容代理 / 自建端点</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="第-1-步启动"><a href="#第-1-步：启动" class="headerlink" title="第 1 步：启动"></a>第 1 步：启动</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">dsh web    <span class="comment"># 浏览器仪表盘，默认 http://127.0.0.1:3080</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="第-2-步配置模型"><a href="#第-2-步：配置模型" class="headerlink" title="第 2 步：配置模型"></a>第 2 步：配置模型</h3><p>打开 <strong>设置 → 模型</strong>，选提供方（DeepSeek 官方 &#x2F; 百度千帆 &#x2F; 火山方舟 &#x2F; SiliconFlow &#x2F; Ollama 等兼容 OpenAI、Anthropic 协议的接口），填 API Key 保存。密钥<strong>只写不读</strong>，保存后页面只显示脱敏描述符。</p>
+<h3 id="第-3-步选择工作区"><a href="#第-3-步：选择工作区" class="headerlink" title="第 3 步：选择工作区"></a>第 3 步：选择工作区</h3><p>点「选择工作区」，添加并选中你的<strong>项目目录</strong>。建议用独立目录，别选整个家目录或盘符。<strong>选中工作区前输入框不可用</strong>——先选目录再聊。</p>
+<h3 id="第-4-步跑第一个任务"><a href="#第-4-步：跑第一个任务" class="headerlink" title="第 4 步：跑第一个任务"></a>第 4 步：跑第一个任务</h3><p>发一句：</p>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">Summarize this repository and identify its main packages.</span><br></pre></td></tr></table></figure>
+
+<p>Agent 会自动检索文件、执行命令、规划并委派；涉及写入&#x2F;执行的操作会先弹审批。主循环如下：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">sequenceDiagram</span><br><span class="line">    participant U as 用户</span><br><span class="line">    participant A as Agent 主循环</span><br><span class="line">    participant T as 工具（文件/Shell/检索）</span><br><span class="line">    participant P as 权限审批</span><br><span class="line">    A-&gt;&gt;A: 规划任务</span><br><span class="line">    loop 思考→行动→观察</span><br><span class="line">        A-&gt;&gt;T: 调用工具</span><br><span class="line">        T--&gt;&gt;A: 结果</span><br><span class="line">        alt 需要审批的操作</span><br><span class="line">            A-&gt;&gt;P: 请求审批</span><br><span class="line">            P--&gt;&gt;U: 询问用户</span><br><span class="line">            U--&gt;&gt;P: 允许/拒绝</span><br><span class="line">            P--&gt;&gt;A: 放行</span><br><span class="line">        end</span><br><span class="line">    end</span><br><span class="line">    A--&gt;&gt;U: 最终答案</span><br></pre></td></tr></table></figure>
+
+<h2 id="五运行模式与命令"><a href="#五、运行模式与命令" class="headerlink" title="五、运行模式与命令"></a>五、运行模式与命令</h2><p><code>dsh</code> 是启动 <strong>profile</strong> 的命令。一个 profile &#x3D; 一组插件组合包 + 你自己的覆盖配置。六个内置 profile：</p>
+<p><img src="/images/dsh/dsh-modes.svg" alt="DSH 运行模式"></p>
+<table>
+<thead>
+<tr>
+<th>模式</th>
+<th>命令</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Web UI</td>
+<td><code>dsh web</code></td>
+<td>浏览器仪表盘，日常主力</td>
+</tr>
+<tr>
+<td>TUI</td>
+<td><code>dsh</code></td>
+<td>终端全屏会话，<code>dsh --resume &lt;id&gt;</code> 恢复</td>
+</tr>
+<tr>
+<td>Headless</td>
+<td><code>dsh --profile headless &quot;任务&quot;</code></td>
+<td>一次性任务，打印结果即退出（CI&#x2F;脚本）</td>
+</tr>
+<tr>
+<td>SDK</td>
+<td><code>dsh --profile sdk</code></td>
+<td>嵌进 Python &#x2F; TS 应用</td>
+</tr>
+<tr>
+<td>极简 SDK</td>
+<td><code>dsh --profile sdk-minimal</code></td>
+<td>双工具，模型基准测试</td>
+</tr>
+<tr>
+<td>ACP</td>
+<td><code>dsh --profile acp</code></td>
+<td>供外部 Agent 客户端接入</td>
+</tr>
+</tbody></table>
+<p>常用命令速查：</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">dsh web                              <span class="comment"># 启动 Web UI</span></span><br><span class="line">dsh                                  <span class="comment"># 启动 TUI</span></span><br><span class="line">dsh -p <span class="string">&quot;run the tests&quot;</span>               <span class="comment"># headless 一次性任务（-p 简写）</span></span><br><span class="line">dsh --profile web --port 8080        <span class="comment"># 指定端口</span></span><br><span class="line">dsh --profile web --<span class="built_in">help</span>             <span class="comment"># 查看 web 应用的帮助</span></span><br><span class="line">dsh doctor                           <span class="comment"># 环境体检</span></span><br><span class="line">dsh plugin --profile web list        <span class="comment"># 查看插件（add / remove 增删）</span></span><br><span class="line">dsh --profile web --dump-config      <span class="comment"># 打印最终生效配置</span></span><br></pre></td></tr></table></figure>
+
+<p>配置是分层叠加的（下层被上层覆盖）：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">flowchart TD</span><br><span class="line">    A[空根配置] --&gt; B[profile 组合包 patch]</span><br><span class="line">    B --&gt; C[profile 自身 cordis.patch.yml]</span><br><span class="line">    C --&gt; D[$DSH_HOME/cordis.patch.yml]</span><br><span class="line">    D --&gt; E[--patch 指定覆盖层]</span><br><span class="line">    E --&gt; F[最终生效配置]</span><br></pre></td></tr></table></figure>
+
+<h2 id="六插件生态"><a href="#六、插件生态" class="headerlink" title="六、插件生态"></a>六、插件生态</h2><ul>
+<li>社区插件打上 <a target="_blank" rel="noopener" href="https://github.com/topics/dsh-plugin"><code>dsh-plugin</code></a> 话题即可被发现，社区市场已收录 <strong>3,100+ 个插件</strong>；</li>
+<li>在 profile 里用 <code>dsh plugin --profile &lt;name&gt; add/remove</code> 安装卸载；</li>
+<li>官方组合包：<code>@deepseek-ai/dsh-base</code>、<code>@deepseek-ai/dsh-web-app</code>、<code>@deepseek-ai/dsh-headless</code>。</li>
+</ul>
+<h2 id="七常见问题排查"><a href="#七、常见问题排查" class="headerlink" title="七、常见问题排查"></a>七、常见问题排查</h2><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>启动报 Node 版本过低</td>
+<td>升到 Node 24&#x2F;26，或改用 Python SDK &#x2F; 桌面端</td>
+</tr>
+<tr>
+<td><code>MISSING_CREDENTIAL</code></td>
+<td>在模型页存密钥，或补 <code>DEEPSEEK_API_KEY</code></td>
+</tr>
+<tr>
+<td>模型列表返回 401</td>
+<td>检查 key；某些端点不提供 <code>GET /models</code>，手动输入模型名</td>
+</tr>
+<tr>
+<td>网关拒绝每个请求</td>
+<td>请求形状与 OpenAI 不同，在路由加兼容配置</td>
+</tr>
+<tr>
+<td>只有推理模型失败</td>
+<td>系统提示词以 <code>developer</code> 角色被拒，关掉 <code>supportsDeveloperRole</code></td>
+</tr>
+</tbody></table>
+<h2 id="八总结"><a href="#八、总结" class="headerlink" title="八、总结"></a>八、总结</h2><p>DSH 是目前少见的「全组件可替换」开源 Agent 框架：MIT、无遥测、模型无关、配置即定制。相比 8 月预览版，安装门槛大幅降低（桌面端 &#x2F; Python SDK &#x2F; Ollama 均免 Node），CLI 也更友好（<code>dsh doctor</code>、<code>-p</code> 简写、TUI 默认启动）。</p>
+<p><strong>上手四步：</strong> 装 Node 24+（或跳过）→ <code>dsh web</code> → 填 key、选工作区 → 开聊。</p>
+<h3 id="相关资源"><a href="#相关资源" class="headerlink" title="相关资源"></a>相关资源</h3><ul>
+<li>官网：<a target="_blank" rel="noopener" href="https://www.deepseek.com/harness/">https://www.deepseek.com/harness/</a></li>
+<li>GitHub：<a target="_blank" rel="noopener" href="https://github.com/deepseek-ai/deepseek-harness">https://github.com/deepseek-ai/deepseek-harness</a></li>
+<li>官方文档：<a target="_blank" rel="noopener" href="https://deepseek-harness.github.io/deepseek-harness/">https://deepseek-harness.github.io/deepseek-harness/</a></li>
+<li>插件社区：<a target="_blank" rel="noopener" href="https://github.com/topics/dsh-plugin">https://github.com/topics/dsh-plugin</a></li>
+</ul>
+
   </div>
-</section>
+</article>
 
-<div class="post-list">
+
+<nav class="post-nav">
   
-  <a class="pl-item" href="/computer-science/ai-tools/Hermes-Agent-v0.17-%E6%96%B0%E7%89%B9%E6%80%A7%E4%B8%8E%E8%BF%9B%E9%98%B6%E7%94%A8%E6%B3%95/">
-    <div class="pl-top">
-      <span class="pl-title">Hermes Agent v0.17 &#34;The Reach Release&#34; —— 新特性与进阶用法全解析</span>
-      <span class="pl-date">2026-06-21</span>
-    </div>
-    <div class="pl-meta">
-      <span>2570 字 · 约 9 分钟</span>
-      
-        
-        <span class="bkt">计算机科学</span>
-        
-        <span class="bkt">AI工具</span>
-        
-      
-    </div>
-  </a>
+  <a class="prev" href="/computer-science/ai-tools/AI%E6%97%A5%E6%8A%A5-2026-12-22/">AI 日报 2026-12-22</a>
   
+  
+  <a class="next" href="/computer-science/ai-tools/AI%E6%97%A5%E6%8A%A5-2026-12-21/">AI 日报 2026-12-21</a>
+  
+</nav>
+
+
+
+<div class="post-comments" id="comments">
+  <script>
+  (function() {
+    var s = document.createElement('script');
+    s.src = 'https://giscus.app/client.js';
+    s.setAttribute('data-repo', 'Scottalive/scottalive.github.io');
+    s.setAttribute('data-repo-id', 'R_kgDOJOvmZg');
+    s.setAttribute('data-category', 'General');
+    s.setAttribute('data-category-id', 'DIC_kwDOJOvmZs4C7utF');
+    s.setAttribute('data-mapping', 'pathname');
+    s.setAttribute('data-strict', '0');
+    s.setAttribute('data-reactions-enabled', '1');
+    s.setAttribute('data-emit-metadata', '0');
+    s.setAttribute('data-input-position', 'bottom');
+    s.setAttribute('data-theme', window.__theme === 'dark' ? 'dark' : 'light');
+    s.setAttribute('data-lang', 'zh-CN');
+    s.setAttribute('data-loading', 'lazy');
+    s.setAttribute('crossorigin', 'anonymous');
+    document.getElementById('comments').appendChild(s);
+  })();
+  </script>
 </div>
-
 
 
     </div>
