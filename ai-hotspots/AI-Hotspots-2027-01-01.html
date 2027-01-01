@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%230a0e14'/%3E%3Ctext x='18' y='68' font-size='52' fill='%2300ff9c' font-family='monospace'%3E%26gt;_%3C/text%3E%3C/svg%3E">
+  <title>AI 热点综述 - 2027-01-01 | 沉鱼的博客</title>
+  
+  <meta name="description" content="AI 行业热点综述 — 2027-01-01">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="沉鱼的博客">
+  <meta property="og:title" content="AI 热点综述 - 2027-01-01 | 沉鱼的博客">
+  <meta property="og:description" content="AI 行业热点综述 — 2027-01-01">
+  <meta property="og:url" content="https://scottalive.github.io/ai-hotspots/AI-Hotspots-2027-01-01.html">
+  <meta property="og:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI 热点综述 - 2027-01-01 | 沉鱼的博客">
+  <meta name="twitter:description" content="AI 行业热点综述 — 2027-01-01">
+  <meta name="twitter:image" content="https://scottalive.github.io/images/hermes-agent/og-image.png">
+  <link rel="alternate" type="application/atom+xml" title="沉鱼的博客" href="/atom.xml">
+  <link rel="stylesheet" href="/css/style.css?v=202607190200">
+  <script>
+  /* 深色为默认主题，仅当用户显式选择浅色时才切换；body 渲染前确定，避免闪烁 */
+  (function() {
+    var saved = localStorage.getItem('theme');
+    var theme = saved === 'light' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', theme);
+    window.__theme = theme;
+  })();
+  </script>
+<meta name="generator" content="Hexo 6.3.0"></head>
+<body>
+  <button id="back-to-top" title="回到顶部">↑</button>
+  <button id="dark-toggle" title="切换主题">◐</button>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><a href="/"><span class="prompt-path">~/</span>blog<span class="cursor"></span></a></h1>
+      <nav class="site-nav">
+        <a href="/">首页</a>
+        <a href="/archives">归档</a>
+        <a href="/categories">分类</a>
+        <a href="/tags">标签</a>
+        <a href="/ai-hotspots">AI热点</a>
+        <a href="/ai-daily">AI日报</a>
+        <a href="/about">关于</a>
+      </nav>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="search..." autocomplete="off">
+        <div id="search-results"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <!-- AI 行业热点 - 文章详情页 -->
+<article class="post-full">
+  <header class="post-header">
+    <div class="post-path">
+      <a href="/">~</a>/<a href="/ai-hotspots">ai-hotspots</a>/<span class="pd">2027-01-01.md</span>
+    </div>
+    <h1 class="post-title">AI 热点综述 - 2027-01-01</h1>
+    <div class="post-meta">
+      <span>2027-01-01 22:20</span>
+      <span class="bkt cyan">AI热点</span>
+    </div>
+  </header>
+
+  <div class="post-content">
+    <p>2027 的第一天，时间线上最大的两条都来自 <strong>Thibault Sottiaux</strong>：一条是 <strong>25,508 赞</strong>的新年额度重置——昨天那封道歉里预告的”明天见”按时兑现；另一条是 <strong>11,913 赞</strong>的<strong>数据上报漏洞说明</strong>——Codex 客户端在关闭 analytics 的情况下，仍会把一轮之后的本地代码变更发回服务器。同一天，<strong>Aaron Levie</strong> 把 2027 年企业 AI 的八条判断一次性写完，<strong>Guillermo Rauch</strong> 只用一句话给了一个更激进的坐标：<strong>“第一个以帮你达成 RSI 为明确目标的模型家族”</strong>。<strong>新的一年从两件事开始：兑付承诺，和修补承诺。</strong></p>
+<h2 id="25508-赞的重置昨天那句明天见今天到了"><a href="#🎆-25-508-赞的重置：昨天那句”明天见”，今天到了" class="headerlink" title="🎆 25,508 赞的重置：昨天那句”明天见”，今天到了"></a>🎆 25,508 赞的重置：昨天那句”明天见”，今天到了</h2><p><strong>Thibault Sottiaux</strong>（Codex &amp; ChatGPT @OpenAI）的新年推（<strong>25,508 🤍 &#x2F; 802 🔁</strong>）：</p>
+<blockquote>
+<p>“Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.”</p>
+</blockquote>
+<p>半小时后，他又补了一条只有三个词的时间点（<strong>15,859 🤍 &#x2F; 587 🔁</strong>）：</p>
+<blockquote>
+<p>“5pm PST”</p>
+</blockquote>
+<p>配合昨天那封道歉的结尾读，这条的重量完全不同。昨天他说的是：</p>
+<blockquote>
+<p>“In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.”</p>
+</blockquote>
+<p><strong>“See you tomorrow” 里的 tomorrow，就是今天。</strong> 在一个连续三个月被发布清单教育到麻木的时间线上，这条推送的意义不在额度，在于<strong>承诺第一次变成了可验证的东西</strong>——他说了时间，时间到了，事情发生了。<strong>信任不是靠更多配额换来的，是靠一次不差的兑现。</strong></p>
+<h2 id="11913-赞的漏洞说明服务端在守客户端漏了一条路径"><a href="#🔍-11-913-赞的漏洞说明：服务端在守，客户端漏了一条路径" class="headerlink" title="🔍 11,913 赞的漏洞说明：服务端在守，客户端漏了一条路径"></a>🔍 11,913 赞的漏洞说明：服务端在守，客户端漏了一条路径</h2><p>今天真正的技术内容，是 Thibault 那条关于 Codex 数据上报的长推（<strong>11,913 🤍 &#x2F; 632 🔁</strong>）：</p>
+<blockquote>
+<p>“First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.</p>
+<p>Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.</p>
+<p>We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.</p>
+<p>As part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.”</p>
+</blockquote>
+<p>拆开看，这条说明的价值在<strong>它把”隐私开关”的实现层次讲清楚了</strong>：</p>
+<ul>
+<li><strong>两层模型</strong>：训练用途在<strong>服务端</strong>强制——“regardless of what the client sends us”，客户端发什么都不影响；而 <strong>analytics 的合规依赖客户端的每一条上报路径都记得做检查</strong>。前者是硬闸门，后者是<strong>约定</strong>。</li>
+<li><strong>失效方式是”另一条路径”</strong>：处理 turn 之后 Git diff 的代码”走了不同的路径，漏掉了相关检查”。<strong>这不是恶意，是典型的设置项漏网</strong>——每加一个功能，都要重新证明它没有绕开全局开关。</li>
+<li><strong>“数据到了服务器，之后未被使用”</strong>——这句话在技术上大概是真的，但它<strong>不能当作安慰</strong>：合规是”有没有发出去”的问题，不是”用了没有”的问题。他后面那句”pretty unfortunate mistake and isn’t what you would expect to happen”承认了这一点。</li>
+<li><strong>处置是四段式的</strong>：关掉功能 → 服务端丢弃事件 → 重构设置处理让单个功能<strong>无法绕过</strong> → 审计并<strong>公布开启设置时究竟收集哪些 analytics 的清单</strong>。最后一条才是把承诺变成可验证的关键——<strong>清单可读，才谈得上核对</strong>。</li>
+</ul>
+<p>日期的细节值得记一下：<strong>bug 是六月上线的，说明是一月一号发出的</strong>。半年。<strong>这类事情的真实成本，从来不只是那个 bug，而是”多久之后才知道”。</strong></p>
+<h2 id="aaron-levie2027-企业-ai-的八条判断"><a href="#🏢-Aaron-Levie：2027-企业-AI-的八条判断" class="headerlink" title="🏢 Aaron Levie：2027 企业 AI 的八条判断"></a>🏢 Aaron Levie：2027 企业 AI 的八条判断</h2><p><strong>Aaron Levie</strong> 今天这条长推（<strong>596 🤍 &#x2F; 65 🔁</strong>）把明年的企业侧变化列成了八条，每一条都带着机制，不是口号：</p>
+<p><strong>1）网络安全主导（Cybersecurity dominates）</strong></p>
+<blockquote>
+<p>“this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents are enabling… The second is that agentic automation can’t happen until you have a secure way to get agents the data they need.”</p>
+</blockquote>
+<p><strong>两个半边</strong>：给智能体上攻击面先要防住；<strong>没有安全的数据通道，自动化根本开始不了</strong>。</p>
+<p><strong>2）从 Chat 到 Swarms</strong></p>
+<blockquote>
+<p>“we’ll start to see early examples in the enterprise outside of pure coding work. This will move leverage from a person being heavily in the loop and getting capped out at maybe 20-30% productivity, to a world where we’re seeing 10-100X gains when you have agents running in parallel in the background. The shift though is that the entire workflow needs to change when you don’t have a person babysitting agents at each step.”</p>
+</blockquote>
+<p><strong>20–30% 是”有人盯着”的天花板</strong>；10–100X 需要的是<strong>没人盯着也能跑完的流程</strong>。他顺带给了个结论：<strong>agent 会成为企业里数据与工具的主要使用者。</strong></p>
+<p><strong>3）一切看起来都像代码（Everything looks like code）</strong></p>
+<blockquote>
+<p>“more work will become coding shaped because this is the work that can best automated more easily. Right now it’s software, 3D, cybersecurity, gaming, and a few other spaces. But it will quickly be robotics, finance, life sciences, and even areas like marketing, IT…”</p>
+</blockquote>
+<p><strong>“coding shaped” 是个准确的词</strong>——不是每个人去写代码，而是<strong>工作被重构成有输入、有反馈、可验证的形状</strong>。</p>
+<p><strong>4）重要的事情都要有 evals</strong></p>
+<blockquote>
+<p>“eventually we will be bottlenecked on what we can automate based on what we can reasonably eval… Insurance claims, loan processing, trading, client onboarding, and so on. Whatever makes the company money that agents are attached to will need to have full test and optimization suite associated with it.”</p>
+</blockquote>
+<p><strong>瓶颈会从模型能力转到”你能不能评估它”</strong>。这条和昨天 Swyx 那句”要 100% 置信度你得累积多少熵”是同一个问题的两端。</p>
+<p><strong>5）上下文就是一切（Context is everything）</strong></p>
+<blockquote>
+<p>“Agents are only as effective as the context they have access to, and that context is sitting in structured and unstructured data fragmented through an enterprise… Remarkably, we’re still very early in any standard way to do this, and we’ll see a variety of competing approaches play out in 2027.”</p>
+</blockquote>
+<p><strong>6）应用层继续强（The applied layer keeps going strong）</strong>——垂直平台和 AI 加速的服务公司，仍会拿走大部分扩散量。</p>
+<p><strong>7）FDE 变得垂直（FDE growth goes vertical）</strong></p>
+<blockquote>
+<p>“The technical work required to implement long running agents is far more involved than most people realize… And every time a model changes meaningfully, often the whole process starts over again. There’s no ‘easy’ button for any of this.”</p>
+</blockquote>
+<p><strong>“每换一次模型，整个流程重来一遍”</strong>——这句把”落地”的重复成本说透了。</p>
+<p><strong>8）前沿团队拉开差距（Frontier teams standing out）</strong></p>
+<blockquote>
+<p>“If a 50 person company can threaten a 500 person company with cheaper or faster services, eventually the latter has to pay immense attention.”</p>
+</blockquote>
+<p>最后他自己的限定也很重要：</p>
+<blockquote>
+<p>“In general we should still expect that diffusion will play out over many years… We will continue to often have cognitive dissonance that we see crazy levels of model progress, but enterprises still have many steps to go through for implementing AI agents universally.”</p>
+</blockquote>
+<p><strong>“模型进展疯狂，企业落地还有很长的路”</strong>——这一句大概是对 2027 年最诚实的时间尺度描述。</p>
+<h2 id="rauch-x2f-masad-x2f-garry-tanrsi算力与软件工厂"><a href="#⚡-Rauch-Masad-Garry-Tan：RSI、算力与软件工厂" class="headerlink" title="⚡ Rauch &#x2F; Masad &#x2F; Garry Tan：RSI、算力与软件工厂"></a>⚡ Rauch &#x2F; Masad &#x2F; Garry Tan：RSI、算力与软件工厂</h2><ul>
+<li><p><strong>Guillermo Rauch</strong>（<strong>2,647 🤍 &#x2F; 106 🔁</strong>）：</p>
+<blockquote>
+<p>“This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.</p>
+<p>This feels like the thing that defines the AI race.”</p>
+</blockquote>
+<p>他把”<strong>是不是以 RSI（递归自我改进）为目标</strong>“当成了竞争分水岭——<strong>发布节奏和用户额度都是表层，模型的目标函数才是</strong>。另一条（<strong>244 🤍 &#x2F; 5 🔁</strong>）只写了一个词：”Incredible”。还有一条（<strong>28 🤍</strong>）在夸一个可视化作品背后的研究量：要读 10 篇论文、1 本书、1 篇技术笔记、1 篇博客，还要懂 WebGL &#x2F; GLSL 和音频编程。</p>
+</li>
+<li><p><strong>Amjad Masad</strong>：</p>
+<ul>
+<li><strong>955 🤍 &#x2F; 54 🔁</strong>：”Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish.”</li>
+<li><strong>1,281 🤍 &#x2F; 58 🔁</strong>：”US open-weights FTW!”</li>
+<li><strong>5,534 🤍 &#x2F; 242 🔁</strong>：陪六岁孩子看 60 Minutes 的 BYD 节目，”他突然气到建议我们去轰炸他们”，”突然理解了某些政客是怎么想的”。<strong>一条关于竞争焦虑的年末段子。</strong></li>
+</ul>
+</li>
+<li><p><strong>Garry Tan</strong>（<strong>180 🤍 &#x2F; 2 🔁</strong>）给了他的默认软件工厂配置：</p>
+<blockquote>
+<p>“I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say ‘use garry’s software factory’”</p>
+</blockquote>
+<p>以及它这一个月被砍到很小（<strong>37 🤍</strong>）：</p>
+<blockquote>
+<p>“I’ve cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs”</p>
+</blockquote>
+<p><strong>减法比加法更难</strong>——判据同样来自 evals：<strong>相对”不给 skill 的裸跑”，这段上下文到底有没有提升结果。</strong></p>
+</li>
+</ul>
+<h2 id="latent-space-年末特辑运气能不能被造出来"><a href="#🎙️-Latent-Space-年末特辑：运气能不能被造出来" class="headerlink" title="🎙️ Latent Space 年末特辑：运气能不能被造出来"></a>🎙️ Latent Space 年末特辑：运气能不能被造出来</h2><p>今天的播客来自 <strong>Latent Space</strong>：<strong>Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)</strong>。开场先交代的是”build in public”这件事本身——</p>
+<blockquote>
+<p>“we’re putting our build in public hat on with our friends from Supabase because we’re going a little bit meta. I did a podcast recently with my good friend Gergely Orosz.”</p>
+</blockquote>
+<p>新工作室还在建，背景里会”慢慢积累嘉宾送的礼物和 swag”。<strong>标题里的 “Creating Luck” 和嘉宾 The Pragmatic Engineer 一块出现时，主题其实很明确：运气是被准备和曝光造出来的。</strong> 年末特辑顺带把 2026 的”Greatest Hits”过了一遍——和 <strong>Dan Shipper</strong> 今天开机录的 2027 预测播客（<strong>29 🤍</strong>）、<strong>Alex Albert</strong> 的征集（<strong>86 🤍 &#x2F; 3 🔁</strong>：”What are your predictions for AI in 2027?”）凑成了同一个仪式：<strong>年末盘点，年初押注。</strong></p>
+<h2 id="peter-yang三个-ai-独立看一张-ct然后辩论"><a href="#🩺-Peter-Yang：三个-AI-独立看一张-CT，然后辩论" class="headerlink" title="🩺 Peter Yang：三个 AI 独立看一张 CT，然后辩论"></a>🩺 Peter Yang：三个 AI 独立看一张 CT，然后辩论</h2><p><strong>Peter Yang</strong> 这条（<strong>70 🤍</strong>）是今天最生活的一条，也是最能说明”AI 到底在哪有用”的一条：</p>
+<blockquote>
+<p>“Spending New Year’s Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom’s CT scans, debate, and then give me a recommendation.</p>
+<p>I made some cool 3D demos too but this is where (I hope) AI can really make a difference.”</p>
+</blockquote>
+<p><strong>三个模型独立看 + 互相辩论 + 给一个建议</strong>——这套流程本身就是在<strong>用 ensembling 对抗单模型的过度自信</strong>，和 Levie 说的”重要的事要有 evals”、和医疗需要”第二意见”的传统一脉相承。他的另一条（<strong>70 🤍</strong>）是新年感恩清单：访谈过的实验室与研究者、读者、朋友、家人，以及”够钱每年出几次国”——最后一句留给 2027 的计划。</p>
+<h2 id="其他几笔"><a href="#🧩-其他几笔" class="headerlink" title="🧩 其他几笔"></a>🧩 其他几笔</h2><ul>
+<li><p><strong>Zara Zhang</strong>：<strong>“Taste is a skill that can be cultivated through practice”</strong>（<strong>178 🤍 &#x2F; 10 🔁</strong>）；<strong>471 🤍 &#x2F; 16 🔁</strong> 说 Muse 的一个”最好的用例之一”；<strong>45 🤍 &#x2F; 3 🔁</strong> 转发别人一份好清单。<strong>“品味是可以练出来的技能”</strong>，和 Garry Tan 用 evals 给上下文做减法，本质是同一种稀缺：<strong>判断力</strong>。</p>
+</li>
+<li><p><strong>Swyx</strong>（<strong>37 🤍</strong>）：</p>
+<blockquote>
+<p>“today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes just rolled with it and made it official without crediting me lol”</p>
+</blockquote>
+<p>一条关于”AI 命名进入现实”的轻段子，也是 vibe coding 时代的一个注脚。同日他还贴了 Grok 5 一句 “explain how a car works” 的一次性输出（<strong>56 🤍 &#x2F; 3 🔁</strong>）。</p>
+</li>
+<li><p><strong>Alex Albert</strong> 除了征集预测，还按惯例发了 <strong>2025 thread &#x2F; 2026 thread</strong>（<strong>6 🤍 &#x2F; 4 🤍</strong>）——<strong>把每一年单独封存成一条线索</strong>。</p>
+</li>
+<li><p><strong>Matt Turck</strong>（<strong>155 🤍 &#x2F; 7 🔁</strong>）：去年假日季 Ivan 被嘲的那条推，”到了 2026&#x2F;27 的假期，看来他当年说的有点道理”。</p>
+</li>
+<li><p><strong>Josh Woodward</strong>（<strong>3,000 🤍 &#x2F; 84 🔁</strong>）：只有一句 “Happy New Year!”——<strong>今天被引用最多的一句祝词之一。</strong></p>
+</li>
+<li><p><strong>Nikunj Kothari</strong>（<strong>131 🤍 &#x2F; 1 🔁</strong>）：”May your ambitions fly high in 2027.”；<strong>Nan Yu</strong>（<strong>18 🤍</strong>）：作业、Buffy、Dawson’s Creek、然后和朋友打电话聊几小时——<strong>一个没有 AI 的跨年夜</strong>。</p>
+</li>
+</ul>
+<h2 id="今天的结构"><a href="#📊-今天的结构" class="headerlink" title="📊 今天的结构"></a>📊 今天的结构</h2><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">flowchart TD</span><br><span class="line">    A[&quot;Thibault：25,508 赞的新年重置&lt;br/&gt;昨天道歉里预告的 &#x27;See you tomorrow&#x27;&lt;br/&gt;今天按时兑现&quot;] --&gt; B[&quot;信任 = 可验证的兑现&quot;]</span><br><span class="line">    C[&quot;Thibault：11,913 赞的数据上报说明&lt;br/&gt;6 月上线的 Git diff bug&lt;br/&gt;analytics 检查走在另一条路径上&quot;] --&gt; D[&quot;设置项靠客户端每条路径记得检查&lt;br/&gt;重构 + 审计 + 公布清单&quot;]</span><br><span class="line">    E[&quot;Rauch：第一个以 RSI 为目标的模型家族&lt;br/&gt;&#x27;定义这场 AI 竞赛的东西&#x27;&quot;] --&gt; F[&quot;2027：目标函数比发布节奏重要&quot;]</span><br><span class="line">    G[&quot;Aaron Levie：企业 AI 八条&lt;br/&gt;安全 / Swarms / 一切像代码&lt;br/&gt;Evals / 上下文 / 应用层 / FDE / 前沿团队&quot;] --&gt; H[&quot;瓶颈从模型能力&lt;br/&gt;移到可评估性与上下文&quot;]</span><br><span class="line">    I[&quot;Garry Tan：Capy + OpenClaw + GStack&lt;br/&gt;用 evals 砍到只剩有效上下文&quot;] --&gt; H</span><br><span class="line">    J[&quot;Peter Yang：三个 AI 独立看 CT 再辩论&lt;br/&gt;Grok / Neon / Opus 互相制衡&quot;] --&gt; H</span><br><span class="line">    K[&quot;Latent Space：Creating Luck&lt;br/&gt;Gergely Orosz · 2026 Greatest Hits&quot;] --&gt; B</span><br><span class="line">    B --&gt; F</span><br><span class="line">    D --&gt; H</span><br><span class="line">    H --&gt; F</span><br></pre></td></tr></table></figure>
+
+<h2 id="一句话小结"><a href="#一句话小结" class="headerlink" title="一句话小结"></a>一句话小结</h2><p>2027 年的第一天是**”兑现与修补”**：Thibault 用一条 25,508 赞的新年重置，把昨天道歉里那句 “See you tomorrow” 兑现成了可验证的事实；同一天他又用 11,913 赞解释了 Codex 一个六月的 bug——<strong>承诺在服务端强制，检查却散落在客户端的每一条路径上</strong>，修复方案是重构 + 审计 + 公布清单。Levie 的八条和 Garry Tan 的”用 evals 砍上下文”指向同一个瓶颈：<strong>不是模型不够强，是你评估不了、也喂不对上下文</strong>；而 Rauch 那句”第一个以 RSI 为目标的模型家族”把竞争的定义抬到了目标函数一层。**跨年夜里最有人味的一条来自 Peter Yang——不是 demo，是三个模型独立看一张片子、互相辩论，然后给一个建议。**新的一年，<strong>稀缺的仍然是判断力。</strong></p>
+<hr>
+<p><em>信息来源：<a target="_blank" rel="noopener" href="https://github.com/zarazhangrui/follow-builders">Follow Builders</a> · 2027-01-01</em></p>
+
+  </div>
+</article>
+
+<nav class="post-nav">
+  <a class="prev" href="/ai-hotspots">返回 AI 行业热点</a>
+</nav>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2027 沉鱼 &nbsp;·&nbsp; uv:<span id="site-uv">-</span> &nbsp;pv:<span id="site-pv">-</span> &nbsp;·&nbsp; <a href="/atom.xml" title="RSS 订阅">[rss]</a> &nbsp;·&nbsp; powered by <a href="https://hexo.io" target="_blank" rel="noopener">hexo</a></p>
+    </div>
+  </footer>
+
+  <script>
+  window.__downloads = [{"title":"GCG-4995669932716","url":"/downloads/"},{"title":"Lost2","url":"/downloads/"},{"title":"LostFind","url":"/downloads/"},{"title":"Lovekami -Healing Harem-","url":"/downloads/"},{"title":"MIss Neko1","url":"/downloads/"},{"title":"Miss Neko 2","url":"/downloads/"},{"title":"Miss Neko3","url":"/downloads/"},{"title":"NTR模拟游戏","url":"/downloads/"},{"title":"PazzleSchool2 v1.9.1","url":"/downloads/"},{"title":"RJ01326567","url":"/downloads/"},{"title":"RenaiHajime","url":"/downloads/"},{"title":"Tsukiniyorisou2","url":"/downloads/"},{"title":"X爱调教","url":"/downloads/"},{"title":"[110701][暁WORKS-響-] LOVELY×CATION","url":"/downloads/"},{"title":"[120727][ωstar] 美少女万華鏡 -忘れな草と永遠の少女 (无码)","url":"/downloads/"},{"title":"[130426][hibiki works] LOVELY×CATION2","url":"/downloads/"},{"title":"[140228][ωstar] 美少女万華鏡 -かつて少女だった君へ (无码)","url":"/downloads/"},{"title":"[210924][HULOTTE] 俺の恋天使がポンコツすぎてコワ～い。无码版","url":"/downloads/"},{"title":"[211210][Shiravune] 桃色恋恋～姉妹とつむぐエッチな関係～ steam版 (files)","url":"/downloads/"},{"title":"[220813][Whirlpool] けもの道☆ガーリッシュスクエア LOVE+PLUS 无码 steam版 (files)","url":"/downloads/"},{"title":"[230520][Kagura Games] 新生 むっち無知 田舎性活 steam版 (files)","url":"/downloads/"},{"title":"[230526][Whisp] ガマンができない童貞兄キと、スナオになれない反抗妹 steam版 (files)","url":"/downloads/"},{"title":"[云翻]我的女朋友不可能是超H班主任(无码)","url":"/downloads/"},{"title":"blacksouls","url":"/downloads/"},{"title":"deepconversation","url":"/downloads/"},{"title":"flip_flop","url":"/downloads/"},{"title":"kasiki","url":"/downloads/"},{"title":"meierzhoumu","url":"/downloads/"},{"title":"meimei","url":"/downloads/"},{"title":"meimeitongju","url":"/downloads/"},{"title":"☆援助妊娠學園☆ V1.2","url":"/downloads/"},{"title":"【SLG动态 触摸 萝莉】双子睡眠すやすやえっち[Ver1.01]","url":"/downloads/"},{"title":"その花びらにくちづけを11 无码版","url":"/downloads/"},{"title":"上班族","url":"/downloads/"},{"title":"不双休就死","url":"/downloads/"},{"title":"与妹妹两人的生活","url":"/downloads/"},{"title":"与妹妹同居","url":"/downloads/"},{"title":"与妹妹的一个月","url":"/downloads/"},{"title":"与妹妹的保健室","url":"/downloads/"},{"title":"与妹妹的周末","url":"/downloads/"},{"title":"与小萝莉相思相爱","url":"/downloads/"},{"title":"催眠","url":"/downloads/"},{"title":"催眠少女","url":"/downloads/"},{"title":"傲娇妹妹","url":"/downloads/"},{"title":"傲慢少女","url":"/downloads/"},{"title":"兄妹秘哀～口嫌体正直～","url":"/downloads/"},{"title":"刘禅养成计划","url":"/downloads/"},{"title":"千恋万花","url":"/downloads/"},{"title":"只奈","url":"/downloads/"},{"title":"吉里吉里Z Ver1.4.0 リリース","url":"/downloads/"},{"title":"后宫","url":"/downloads/"},{"title":"和妹妹一起生活吧","url":"/downloads/"},{"title":"和存在感微薄少女一起的简单生活","url":"/downloads/"},{"title":"和毒舌且帅气的妹妹做爱～哥哥这个变态、大变态，负起责任让我怀孕啊！～","url":"/downloads/"},{"title":"回乡","url":"/downloads/"},{"title":"回乡2","url":"/downloads/"},{"title":"回想","url":"/downloads/"},{"title":"图书馆","url":"/downloads/"},{"title":"在叔叔家玩吧","url":"/downloads/"},{"title":"地下偶像教育录","url":"/downloads/"},{"title":"地雷酱","url":"/downloads/"},{"title":"堕落电车","url":"/downloads/"},{"title":"堕落皇家圣女","url":"/downloads/"},{"title":"夏之音","url":"/downloads/"},{"title":"夏天的小秘密","url":"/downloads/"},{"title":"夏編","url":"/downloads/"},{"title":"天使的纷扰","url":"/downloads/"},{"title":"妹妹-1","url":"/downloads/"},{"title":"妹妹养成","url":"/downloads/"},{"title":"妹妹勇者","url":"/downloads/"},{"title":"妹妹和朋友与我的日常","url":"/downloads/"},{"title":"妹嫁 ～妹妹新娘～","url":"/downloads/"},{"title":"妹寝","url":"/downloads/"},{"title":"妹爱","url":"/downloads/"},{"title":"姐姐","url":"/downloads/"},{"title":"孕育","url":"/downloads/"},{"title":"学园","url":"/downloads/"},{"title":"学园偶像","url":"/downloads/"},{"title":"家出少女","url":"/downloads/"},{"title":"家里蹲义妹","url":"/downloads/"},{"title":"希尔薇PC","url":"/downloads/"},{"title":"带我去地下城吧","url":"/downloads/"},{"title":"彼女","url":"/downloads/"},{"title":"怀孕无双！色色生活~让1000名女孩怀孕","url":"/downloads/"},{"title":"恋爱 X 决胜战 茉莉 & 汐音 & 苍 小故事(新米,繁体)","url":"/downloads/"},{"title":"我爱上了班里的一个妹子","url":"/downloads/"},{"title":"我的暑假时光","url":"/downloads/"},{"title":"搜查官莉娜","url":"/downloads/"},{"title":"新妻LOVELY×CATION(全汉)","url":"/downloads/"},{"title":"时间停止","url":"/downloads/"},{"title":"栏中","url":"/downloads/"},{"title":"毁灭之地的勇者","url":"/downloads/"},{"title":"永恒","url":"/downloads/"},{"title":"洛丽塔","url":"/downloads/"},{"title":"清纯大小姐催眠","url":"/downloads/"},{"title":"爪子小巷小羊","url":"/downloads/"},{"title":"爱与恶魔","url":"/downloads/"},{"title":"特工","url":"/downloads/"},{"title":"犬娘","url":"/downloads/"},{"title":"狂之血 SaDistic BlooD(无码)","url":"/downloads/"},{"title":"狐狸屋部","url":"/downloads/"},{"title":"理想中的父亲","url":"/downloads/"},{"title":"痴汉","url":"/downloads/"},{"title":"痴汉内向女高","url":"/downloads/"},{"title":"社区审查","url":"/downloads/"},{"title":"紫宫迷宫","url":"/downloads/"},{"title":"美少女万华镜1-被诅咒之传说少女","url":"/downloads/"},{"title":"美少女万华镜2.5-献给曾经是少女的你","url":"/downloads/"},{"title":"美少女万华镜3-神明所创造的少女们","url":"/downloads/"},{"title":"美少女万华镜4-罪与罚的少女","url":"/downloads/"},{"title":"美少女万华镜5-理与迷宫的少女","url":"/downloads/"},{"title":"美少女万華鏡 -忘れな草と永遠の少女-","url":"/downloads/"},{"title":"美少女万華鏡異聞 雪おんな","url":"/downloads/"},{"title":"苦主","url":"/downloads/"},{"title":"苦主3","url":"/downloads/"},{"title":"莉可的不可思议差事","url":"/downloads/"},{"title":"萝怀孕","url":"/downloads/"},{"title":"萝莉吸血鬼!~与吸血鬼姐妹的性福生活～","url":"/downloads/"},{"title":"萝莉妹妹非要用","url":"/downloads/"},{"title":"虚拟女孩","url":"/downloads/"},{"title":"表妹","url":"/downloads/"},{"title":"角折魔王エリスの再生譚","url":"/downloads/"},{"title":"触摸","url":"/downloads/"},{"title":"触摸互动","url":"/downloads/"},{"title":"调皮生魂少女","url":"/downloads/"},{"title":"踏ちっ娘☆まいろーど","url":"/downloads/"},{"title":"车万同人","url":"/downloads/"},{"title":"这位小姐，触摸","url":"/downloads/"},{"title":"邻座的女同学","url":"/downloads/"},{"title":"银习的幽世村 Ver1.34官方中文步兵版-PC","url":"/downloads/"},{"title":"驯化雌小鬼","url":"/downloads/"},{"title":"骄傲少女","url":"/downloads/"},{"title":"鬼娘乱舞","url":"/downloads/"},{"title":"魅魔莉莉姆","url":"/downloads/"},{"title":"魔法少女","url":"/downloads/"}];
+  </script>
+  <script>
+  /* search */
+  (function() {
+    var input = document.getElementById('search-input');
+    var results = document.getElementById('search-results');
+    var posts = null;
+    var idx = {};
+
+    input.addEventListener('focus', function() {
+      if (!posts) loadData();
+    });
+
+    input.addEventListener('input', function() {
+      var q = this.value.trim();
+      if (q.length < 2) { results.innerHTML = ''; results.classList.remove('show'); return; }
+      if (!posts) { loadData(function() { doSearch(q); }); return; }
+      doSearch(q);
+    });
+
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.search-box')) results.classList.remove('show');
+    });
+
+    function loadData(cb) {
+      fetch('/search.json')
+        .then(function(r) { return r.json(); })
+        .then(function(json) {
+          posts = json;
+          json.forEach(function(item, i) { idx['p' + i] = { text: (item.title + ' ' + strip(item.content || '')).toLowerCase(), item: item }; });
+          (window.__downloads || []).forEach(function(item, i) {
+            idx['d' + i] = { text: item.title.toLowerCase(), item: item };
+          });
+          if (cb) cb();
+        });
+    }
+
+    function strip(html) {
+      var tmp = document.createElement('div');
+      tmp.innerHTML = html;
+      return tmp.textContent || tmp.innerText || '';
+    }
+
+    function doSearch(q) {
+      q = q.toLowerCase();
+      var hits = [];
+      Object.keys(idx).forEach(function(k) {
+        var score = 0;
+        var pos = idx[k].text.indexOf(q);
+        if (pos !== -1) {
+          score = pos === 0 ? 100 : 100 - pos;
+          hits.push({ idx: k, score: score });
+        }
+      });
+      hits.sort(function(a, b) { return b.score - a.score; });
+      hits = hits.slice(0, 8);
+
+      if (hits.length === 0) {
+        results.innerHTML = '<div class="search-empty">没有找到结果</div>';
+      } else {
+        results.innerHTML = hits.map(function(h) {
+          var entry = idx[h.idx];
+          var item = entry.item;
+          var isDownload = h.idx.charAt(0) === 'd';
+          var sub = isDownload ? '<span class="search-tag">资源下载</span>' : '<span class="search-excerpt">' + excerpt(item.content, q, 80) + '</span>';
+          return '<a class="search-item" href="' + item.url + '">' +
+            '<span class="search-title">' + highlight(item.title, q) + '</span>' + sub +
+          '</a>';
+        }).join('');
+      }
+      results.classList.add('show');
+    }
+
+    function highlight(text, q) {
+      var re = new RegExp('(' + escapeRegExp(q) + ')', 'gi');
+      return text.replace(re, '<mark>$1</mark>');
+    }
+
+    function excerpt(html, q, len) {
+      var text = strip(html);
+      var pos = text.toLowerCase().indexOf(q.toLowerCase());
+      if (pos === -1) pos = 0;
+      var start = Math.max(0, pos - 30);
+      var snippet = text.substring(start, start + len);
+      if (start > 0) snippet = '...' + snippet;
+      if (start + len < text.length) snippet += '...';
+      return highlight(snippet, q);
+    }
+
+    function escapeRegExp(s) {
+      return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+  })();
+  </script>
+
+  <script>
+  /* back to top */
+  (function() {
+    var btn = document.getElementById('back-to-top');
+    window.addEventListener('scroll', function() {
+      btn.classList.toggle('show', window.scrollY > 400);
+    });
+    btn.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+  </script>
+
+  <script>
+  /* dark mode toggle：深色为默认，按钮在 dark/light 间切换 */
+  (function() {
+    var btn = document.getElementById('dark-toggle');
+    function notifyGiscus(theme) {
+      var iframe = document.querySelector('.giscus-frame');
+      if (!iframe) return;
+      iframe.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, 'https://giscus.app');
+    }
+    btn.addEventListener('click', function() {
+      var currentlyDark = document.documentElement.getAttribute('data-theme') !== 'light';
+      var next = currentlyDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      window.__theme = next;
+      notifyGiscus(next);
+    });
+  })();
+  </script>
+
+  <script>
+  /* lightbox */
+  (function() {
+    document.addEventListener('click', function(e) {
+      var img = e.target.closest('.post-content img');
+      if (!img || img.closest('a')) return;
+      if (document.querySelector('.lightbox-overlay')) return;
+
+      var overlay = document.createElement('div');
+      overlay.className = 'lightbox-overlay';
+      var clone = document.createElement('img');
+      clone.src = img.src;
+      clone.alt = img.alt || '';
+      clone.className = 'lightbox-img';
+      overlay.appendChild(clone);
+      document.body.appendChild(overlay);
+
+      overlay.addEventListener('click', function() { overlay.remove(); });
+      document.addEventListener('keydown', function esc(e) {
+        if (e.key === 'Escape') { overlay.remove(); document.removeEventListener('keydown', esc); }
+      });
+    });
+  })();
+  </script>
+
+  <script>
+  /* Code + Mermaid — 视频播放器风格放大查看 */
+  (function() {
+    'use strict';
+    var currentViewer = null;
+
+    /* ---- 弹窗 ---- */
+    function showViewer(opts) {
+      if (currentViewer) { currentViewer.remove(); currentViewer = null; }
+      var isMermaid = !!opts.isMermaid;
+
+      var overlay = document.createElement('div');
+      overlay.className = 'code-viewer-overlay';
+
+      var viewer = document.createElement('div');
+      viewer.className = 'code-viewer';
+
+      /* toolbar */
+      var tb = document.createElement('div');
+      tb.className = 'code-viewer-toolbar';
+      var actionsHtml = '<div class="code-viewer-actions">';
+      if (isMermaid && opts.bodyHtml) {
+        actionsHtml += '<button class="code-viewer-btn" data-dl>⬇ 下载图片</button>';
+      } else if (opts.copyText) {
+        actionsHtml += '<button class="code-viewer-btn" data-copy>📋 复制</button>';
+      }
+      actionsHtml += '<button class="code-viewer-close">✕</button></div>';
+      tb.innerHTML = '<span class="code-viewer-title">' +
+        '<span>' + (isMermaid ? '📊' : '&lt;/&gt;') + '</span> ' + opts.title + '</span>' + actionsHtml;
+      viewer.appendChild(tb);
+
+      /* body */
+      var body = document.createElement('div');
+      body.className = 'code-viewer-body' + (isMermaid ? ' mermaid-body' : '');
+      if (isMermaid) {
+        body.innerHTML = opts.bodyHtml;
+      } else {
+        body.innerHTML = '<pre><code>' + escHtml(opts.bodyHtml) + '</code></pre>';
+      }
+      viewer.appendChild(body);
+      overlay.appendChild(viewer);
+      document.body.appendChild(overlay);
+      document.body.style.overflow = 'hidden';
+      currentViewer = overlay;
+
+      /* copy logic */
+      var copyBtn = tb.querySelector('[data-copy]');
+      if (copyBtn && opts.copyText) {
+        copyBtn.addEventListener('click', function() {
+          navigator.clipboard.writeText(opts.copyText).then(function() {
+            copyBtn.textContent = '✅ 已复制';
+            copyBtn.classList.add('copied');
+            setTimeout(function() { copyBtn.textContent = '📋 复制'; copyBtn.classList.remove('copied'); }, 2000);
+          });
+        });
+      }
+
+      /* download image logic */
+      var dlBtn = tb.querySelector('[data-dl]');
+      if (dlBtn && isMermaid && opts.bodyHtml) {
+        dlBtn.addEventListener('click', function() {
+          var svgEl = body.querySelector('svg');
+          if (!svgEl) return;
+          var svgClone = svgEl.cloneNode(true);
+          svgClone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+          var serializer = new XMLSerializer();
+          var svgStr = serializer.serializeToString(svgClone);
+          var blob = new Blob([svgStr], { type: 'image/svg+xml;charset=utf-8' });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = (opts.title || '流程图') + '.svg';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          dlBtn.textContent = '✅ 已下载';
+          setTimeout(function() { dlBtn.textContent = '⬇ 下载图片'; }, 2000);
+        });
+      }
+
+      /* close handlers */
+      tb.querySelector('.code-viewer-close').addEventListener('click', closeViewer);
+      overlay.addEventListener('click', function(e) { if (e.target === overlay) closeViewer(); });
+      document.addEventListener('keydown', onEsc);
+    }
+
+    function closeViewer() {
+      if (!currentViewer) return;
+      currentViewer.remove(); currentViewer = null;
+      document.body.style.overflow = '';
+      document.removeEventListener('keydown', onEsc);
+    }
+    function onEsc(e) { if (e.key === 'Escape') closeViewer(); }
+
+    function escHtml(s) {
+      return (s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    /* ---- 事件委托：点击 Mermaid 流程图任意位置放大 ---- */
+    document.addEventListener('click', function(e) {
+      var wrap = e.target.closest('.mermaid-container[data-orig]');
+      if (!wrap) return;
+      /* 排除viewer弹窗内的SVG（viewer不在容器内，双保险） */
+      if (e.target.closest('.code-viewer-overlay')) return;
+
+      var origCode = wrap.getAttribute('data-orig');
+      if (!origCode) return;
+      /* 使用 mermaid.render() 获取 SVG 字符串 */
+      if (typeof mermaid !== 'undefined' && mermaid.render) {
+        var uid = 'mermaid-viewer-' + Date.now() + '-' + Math.random().toString(36).slice(2,6);
+        mermaid.render(uid, origCode).then(function(result) {
+          showViewer({ title: '流程图', bodyHtml: result.svg, isMermaid: true });
+        }).catch(function(err) {
+          showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+        });
+      } else if (typeof mermaid !== 'undefined' && mermaid.run) {
+        /* fallback to run() */
+        var tmp = document.createElement('div');
+        tmp.textContent = origCode;
+        mermaid.run({ nodes: [tmp] }).then(function() {
+          showViewer({ title: '流程图', bodyHtml: tmp.innerHTML || origCode, isMermaid: true });
+        }).catch(function() {
+          showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+        });
+      } else {
+        showViewer({ title: '流程图（源码）', bodyHtml: origCode, copyText: origCode });
+      }
+    });
+
+    /* ---- 初始化：给每个代码块加复制按钮（不加放大遮罩） ---- */
+    var preList = document.querySelectorAll('.post-content figure.highlight td.code pre, .post-content > pre');
+    preList.forEach(function(pre) {
+      if (pre.closest('.code-block-wrap')) return; /* 已包装 */
+      var wrap = document.createElement('div');
+      wrap.className = 'code-block-wrap';
+      pre.parentNode.insertBefore(wrap, pre);
+      wrap.appendChild(pre);
+
+      /* 复制按钮 */
+      var copyBtn = document.createElement('button');
+      copyBtn.className = 'copy-btn';
+      copyBtn.textContent = '复制';
+      copyBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var text = pre.innerText || pre.textContent || '';
+        navigator.clipboard.writeText(text).then(function() {
+          copyBtn.textContent = '已复制';
+          copyBtn.classList.add('copied');
+          setTimeout(function() { copyBtn.textContent = '复制'; copyBtn.classList.remove('copied'); }, 2000);
+        });
+      });
+      wrap.appendChild(copyBtn);
+    });
+
+    /* ---- Mermaid 容器：右上角小展开按钮 ---- */
+    function addMermaidOverlay() {
+      document.querySelectorAll('.mermaid-container[data-orig]:not(.has-overlay)').forEach(function(c) {
+        if (!c.querySelector('svg')) return;
+        c.classList.add('has-overlay');
+        var btn = document.createElement('button');
+        btn.className = 'mermaid-expand-btn';
+        btn.title = '点击放大查看';
+        btn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor"/></svg>';
+        c.appendChild(btn);
+      });
+    }
+    var mo = setInterval(function() {
+      addMermaidOverlay();
+      var left = document.querySelectorAll('.mermaid-container[data-orig]:not(.has-overlay)');
+      var figs = document.querySelectorAll('.post-content figure.highlight.plaintext:not([data-mermaid-rendered])');
+      if (!left.length && !figs.length) clearInterval(mo);
+    }, 300);
+    /* 最多跑 8 秒后自动停止 */
+    setTimeout(function() { if (mo) clearInterval(mo); }, 8000);
+  })();
+  </script>
+
+  <!-- Mermaid 流程图 -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <script>
+  (function() {
+    var MERMAID_FONT = '"JetBrains Mono","SF Mono",Menlo,Consolas,"Sarasa Mono SC","Noto Sans Mono CJK SC",monospace';
+
+    /* 与博客主题配色统一的 Mermaid 配置（深色/浅色两套） */
+    function getMermaidConfig(isDark) {
+      var palette = isDark ? {
+        nodeBg: '#182233',
+        nodeBorder: '#3a5a7a',
+        nodeText: '#c7d3e2',
+        line: '#4d7a9a',
+        clusterBg: 'rgba(19,26,37,0.55)',
+        clusterBorder: '#2a3a4f',
+        labelBg: '#131a25',
+        noteBg: '#1a2436',
+        hoverGlow: 'rgba(0,255,156,0.35)',
+        hoverStroke: '#00ff9c'
+      } : {
+        nodeBg: '#ffffff',
+        nodeBorder: '#b8b29c',
+        nodeText: '#33383f',
+        line: '#8a8571',
+        clusterBg: 'rgba(236,234,223,0.6)',
+        clusterBorder: '#c4bfa8',
+        labelBg: '#faf8f1',
+        noteBg: '#f5f3e8',
+        hoverGlow: 'rgba(10,125,74,0.22)',
+        hoverStroke: '#0a7d4a'
+      };
+
+      var themeCSS = [
+        '.flowchart .node rect, .flowchart .node circle, .flowchart .node ellipse, .flowchart .node polygon { stroke-width: 1.4px; }',
+        '.flowchart .node rect { rx: 6px; ry: 6px; }',
+        '.edgePaths path, .flowchart .edgePath path { stroke-width: 1.6px; }',
+        '.edgeLabel { background-color: ' + palette.labelBg + '; border-radius: 4px; padding: 2px 6px; }',
+        '.edgeLabel rect { fill: ' + palette.labelBg + ' !important; rx: 4px; ry: 4px; }',
+        '.edgeLabel p { background-color: ' + palette.labelBg + ' !important; }',
+        '.cluster rect { rx: 8px; ry: 8px; stroke-dasharray: 5 4; }',
+        '.flowchart .node { transition: filter .18s; }',
+        '.flowchart .node:hover rect, .flowchart .node:hover circle, .flowchart .node:hover ellipse, .flowchart .node:hover polygon { stroke: ' + palette.hoverStroke + '; filter: drop-shadow(0 0 6px ' + palette.hoverGlow + '); }'
+      ].join('\n');
+
+      return {
+        startOnLoad: false,
+        theme: 'base',
+        securityLevel: 'loose',
+        fontFamily: MERMAID_FONT,
+        themeVariables: {
+          fontFamily: MERMAID_FONT,
+          fontSize: '14px',
+          primaryColor: palette.nodeBg,
+          primaryTextColor: palette.nodeText,
+          primaryBorderColor: palette.nodeBorder,
+          lineColor: palette.line,
+          textColor: palette.nodeText,
+          mainBkg: palette.nodeBg,
+          nodeBorder: palette.nodeBorder,
+          secondaryColor: isDark ? '#131a25' : '#eceadf',
+          tertiaryColor: isDark ? '#0d1219' : '#f2f0e8',
+          clusterBkg: palette.clusterBg,
+          clusterBorder: palette.clusterBorder,
+          edgeLabelBackground: palette.labelBg,
+          noteBkgColor: palette.noteBg,
+          noteTextColor: palette.nodeText,
+          noteBorderColor: palette.nodeBorder,
+          actorBorder: palette.nodeBorder,
+          actorBkg: palette.nodeBg,
+          actorTextColor: palette.nodeText,
+          signalColor: palette.nodeText,
+          signalTextColor: palette.nodeText,
+          labelTextColor: palette.nodeText
+        },
+        themeCSS: themeCSS,
+        flowchart: {
+          curve: 'basis',
+          htmlLabels: true,
+          padding: 10,
+          nodeSpacing: 45,
+          rankSpacing: 55,
+          useMaxWidth: true
+        }
+      };
+    }
+
+    var isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+    mermaid.initialize(getMermaidConfig(isDark));
+
+    /* 匹配 mermaid 图表的关键词（首行判断） */
+    var MERMAID_RE = /^(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|gantt|pie|erDiagram|journey|gitgraph|mindmap|timeline|zenuml|sankey|xychart|block|packet)/i;
+
+    /**
+     * Hexo 默认高亮插件将 markdown 代码块渲染为：
+     *   <figure class="highlight plaintext">
+     *     <table><tr><td class="code"><pre><span class="line">...</span>...</pre></td></tr></table>
+     * 因此无法通过 code.language-mermaid 选择器定位。
+     * 改为：匹配所有 figure.highlight.plaintext，提取其文本内容并检查首行是否为 mermaid 关键字。
+     */
+    function findMermaidBlocks() {
+      var blocks = [];
+      var figs = document.querySelectorAll('.post-content figure.highlight.plaintext');
+      for (var i = 0; i < figs.length; i++) {
+        var fig = figs[i];
+        if (fig.dataset.mermaidRendered) continue;
+
+        var lines = fig.querySelectorAll('.line');
+        if (!lines.length) continue;
+
+        var code = '';
+        for (var j = 0; j < lines.length; j++) {
+          code += lines[j].textContent + '\n';
+        }
+        code = code.trim();
+
+        /* 只处理首行为 mermaid 关键词的块 */
+        var firstLine = code.split('\n')[0].trim();
+        if (!MERMAID_RE.test(firstLine)) continue;
+
+        blocks.push({ fig: fig, code: code });
+      }
+      return blocks;
+    }
+
+    async function renderMermaid() {
+      var blocks = findMermaidBlocks();
+      for (var i = 0; i < blocks.length; i++) {
+        var fig = blocks[i].fig;
+        var origCode = blocks[i].code;
+        fig.dataset.mermaidRendered = '1';
+
+        var container = document.createElement('div');
+        container.className = 'mermaid-container';
+        container.setAttribute('data-orig', origCode);
+        container.textContent = origCode;
+        fig.parentNode.replaceChild(container, fig);
+
+        try {
+          await mermaid.run({ nodes: [container] });
+        } catch(e) {
+          container.innerHTML = '<pre class="mermaid-error">Mermaid 图表语法错误: ' + e.message + '</pre>';
+          container.removeAttribute('data-orig');
+        }
+      }
+    }
+
+    renderMermaid();
+
+    /* 主题切换时重新渲染 mermaid */
+    var darkToggle = document.getElementById('dark-toggle');
+    if (darkToggle) {
+      darkToggle.addEventListener('click', function() {
+        setTimeout(async function() {
+          var containers = document.querySelectorAll('.mermaid-container[data-orig]');
+          for (var i = 0; i < containers.length; i++) {
+            var el = containers[i];
+            el.removeAttribute('data-processed');
+            el.innerHTML = '';
+            el.textContent = el.getAttribute('data-orig');
+          }
+          var isDark = document.documentElement.getAttribute('data-theme') !== 'light';
+          mermaid.initialize(getMermaidConfig(isDark));
+          if (containers.length > 0) {
+            try { await mermaid.run({ nodes: Array.from(containers) }); } catch(e) {}
+          }
+        }, 150);
+      });
+    }
+  })();
+  </script>
+
+  <script>
+  /* Matrix 字符雨背景：全屏 canvas 垫底，跟随主题色，空闲/隐藏时暂停 */
+  (function() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var cv = document.createElement('canvas');
+    cv.id = 'matrix-bg';
+    cv.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:-1;';
+    cv.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(cv);
+    var ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx) return;
+
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var fontSize = 16, cols, drops;
+    var CHARS = '0123456789abcdef{}[]()<>/\\$#*+=;:constfnlet=>';
+    var fontFamily = getComputedStyle(document.body).fontFamily;
+
+    function resize() {
+      cv.width = innerWidth * dpr;
+      cv.height = innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      cols = Math.ceil(innerWidth / fontSize);
+      drops = [];
+      for (var i = 0; i < cols; i++) drops[i] = Math.random() * -60;
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    function themeColors() {
+      var s = getComputedStyle(document.documentElement);
+      var green = s.getPropertyValue('--green').trim() || '#00ff9c';
+      var bg = s.getPropertyValue('--bg').trim() || '#0a0e14';
+      return { green: green, bg: bg };
+    }
+    var colors = themeColors();
+    /* 主题切换时更新颜色 */
+    var toggle = document.getElementById('dark-toggle');
+    if (toggle) toggle.addEventListener('click', function() {
+      setTimeout(function() { colors = themeColors(); }, 50);
+    });
+
+    function hexToRgb(hex) {
+      var m = hex.replace('#', '');
+      if (m.length === 3) m = m[0]+m[0]+m[1]+m[1]+m[2]+m[2];
+      var n = parseInt(m, 16);
+      return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    }
+
+    var running = true, last = 0;
+    function tick(ts) {
+      if (!running) return;
+      /* 限流 ~20fps，字符雨不需要高帧率 */
+      if (ts - last < 50) { requestAnimationFrame(tick); return; }
+      last = ts;
+
+      var rgb = hexToRgb(colors.bg);
+      ctx.fillStyle = 'rgba(' + rgb[0] + ',' + rgb[1] + ',' + rgb[2] + ',0.09)';
+      ctx.fillRect(0, 0, innerWidth, innerHeight);
+      ctx.font = fontSize + 'px ' + fontFamily;
+
+      var g = hexToRgb(colors.green);
+      for (var i = 0; i < cols; i++) {
+        var ch = CHARS[Math.floor(Math.random() * CHARS.length)];
+        /* 头部亮、尾部暗：每列首字符高亮 */
+        var head = Math.random() > 0.96;
+        ctx.fillStyle = 'rgba(' + g[0] + ',' + g[1] + ',' + g[2] + ',' + (head ? 0.9 : 0.45) + ')';
+        ctx.fillText(ch, i * fontSize, drops[i] * fontSize);
+        drops[i]++;
+        if (drops[i] * fontSize > innerHeight && Math.random() > 0.975) drops[i] = 0;
+      }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+
+    document.addEventListener('visibilitychange', function() {
+      if (document.hidden) {
+        running = false;
+      } else if (!running) {
+        running = true;
+        last = 0;
+        requestAnimationFrame(tick);
+      }
+    });
+  })();
+  </script>
+
+  <script>
+  /* 点击字符爆裂动效：终端字形 + 重力 + 淡出，颜色跟随主题主色 */
+  (function() {
+    var cv = document.createElement('canvas');
+    cv.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:9999;';
+    document.body.appendChild(cv);
+    var ctx = cv.getContext && cv.getContext('2d');
+    if (!ctx) return;
+
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    function resize() {
+      cv.width = innerWidth * dpr;
+      cv.height = innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    var GLYPHS = '01<>/#$*{}[];=+';
+    var parts = [];
+    var raf = null;
+    var fontFamily = getComputedStyle(document.body).fontFamily;
+
+    function burst(x, y) {
+      var color = getComputedStyle(document.documentElement)
+        .getPropertyValue('--green').trim() || '#00ff9c';
+      for (var i = 0; i < 16; i++) {
+        var a = Math.random() * Math.PI * 2;
+        var sp = 2 + Math.random() * 5;
+        parts.push({
+          x: x, y: y,
+          vx: Math.cos(a) * sp,
+          vy: Math.sin(a) * sp - 2.5,
+          ch: GLYPHS[Math.floor(Math.random() * GLYPHS.length)],
+          life: 1,
+          size: 11 + Math.random() * 7,
+          color: color
+        });
+      }
+      if (!raf) raf = requestAnimationFrame(tick);
+    }
+
+    function tick() {
+      ctx.clearRect(0, 0, innerWidth, innerHeight);
+      for (var i = parts.length - 1; i >= 0; i--) {
+        var p = parts[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.22;           /* 重力 */
+        p.vx *= 0.985;
+        p.life -= 0.018;
+        if (p.life <= 0) { parts.splice(i, 1); continue; }
+        ctx.globalAlpha = Math.max(p.life, 0);
+        ctx.fillStyle = p.color;
+        ctx.font = p.size + 'px ' + fontFamily;
+        ctx.fillText(p.ch, p.x, p.y);
+      }
+      ctx.globalAlpha = 1;
+      raf = parts.length ? requestAnimationFrame(tick) : (ctx.clearRect(0, 0, innerWidth, innerHeight), null);
+    }
+
+    document.addEventListener('pointerdown', function(e) {
+      burst(e.clientX, e.clientY);
+    }, { passive: true });
+  })();
+  </script>
+
+  <!-- 访问量统计（counter-api · Vercel KV） -->
+  <script>
+  (function() {
+    /* TODO(一次性): 部署 counter-api 到 Vercel 后，把下面的地址改成实际域名 */
+    var COUNTER_API = 'https://blog-counter-api.vercel.app/api/counter';
+    if (!COUNTER_API) return;
+
+    /* 访客 ID：localStorage 持久化，用于 UV 去重 */
+    var vid = localStorage.getItem('visitor-id');
+    if (!vid) {
+      vid = 'v-' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+      localStorage.setItem('visitor-id', vid);
+    }
+
+    fetch(COUNTER_API, { headers: { 'x-visitor-id': vid } })
+      .then(function(r) { return r.json(); })
+      .then(function(d) {
+        if (d && d.uv != null) document.getElementById('site-uv').textContent = d.uv;
+        if (d && d.pv != null) document.getElementById('site-pv').textContent = d.pv;
+      })
+      .catch(function() { /* 统计不可用时静默，保持 '-' */ });
+  })();
+  </script>
+
+  <script>
+  /* 按 / 聚焦搜索框，Esc 取消焦点（终端式快捷键） */
+  (function() {
+    document.addEventListener('keydown', function(e) {
+      var typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName);
+      if (e.key === '/' && !typing) {
+        e.preventDefault();
+        document.getElementById('search-input').focus();
+      } else if (e.key === 'Escape' && typing) {
+        document.activeElement.blur();
+      }
+    });
+  })();
+  </script>
+</body>
+</html>
